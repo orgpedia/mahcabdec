@@ -1,0 +1,31 @@
+[project]
+name = "mahcabdec"
+version = "0.2.0"
+description = "The Maharashtra cabinet decisions: the listing on maharashtra.gov.in, the PDFs, and their copies on HuggingFace, archive.org and the Wayback Machine."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "internetarchive>=5.0",
+    "pypdfium2>=5.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+mahcabdec-import = "mahcabdec_import.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["import/src/mahcabdec_import"]
+
+[tool.pytest.ini_options]
+testpaths = ["import/tests"]
+pythonpath = ["import/src"]

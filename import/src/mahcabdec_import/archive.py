@@ -1,0 +1,274 @@
+"""``make archive``: an archive.org item for every decision whose file is here and checked; archiveinfos.
+
+The item is ``<identifier_prefix><record_key>`` (``in.gov.maharashtra.cabinet.25112026-1``), holding the file as
+``<record_key>.pdf`` and the decision's metadata: titles in both languages, date, meeting numbers, the source URL,
+``pdf_check``, and the Wayback URL when waybackinfo has one.
+
+**Until archive.org makes our collection** (settings.yml ``archive.collection`` is null), items go to
+``default_collection`` and at most ``max_items_without_collection`` (55) are made, newest first; then the run stops
+and says so. Once ``collection`` is set, new items go there, and the items made before are moved into it.
+
+For each decision, fewer than ``archive_attempts`` tries and not tried today:
+
+1. **An item of ours that lacks something** the infos now have: the Wayback URL; the collection, once set; the
+   ``pdf_check`` of its file (items made before it was recorded); or **a good PDF in place of an empty or corrupt
+   one** (uploaded into the same item under the same name; ``pdf_replaced_at_utc``).
+2. **No item yet:** looked up first (an item that exists is only recorded, ``found_existing: true``, and not counted
+   against the 55); otherwise made, from the file here: the valid PDF, else the empty or corrupt file as it came
+   (``.invalid.pdf``), its ``pdf_check`` saying so (IMPORT_SPEC.md §I7 rule 4). A file not yet read by ``pdfinfo``
+   waits.
+
+A try is one call that changes archive.org; a failed one waits for the next day. ``attempts`` counts the tries of
+the work at hand and starts again from 0 once it is done, so a later change (the Wayback URL, a good PDF) has its
+own tries.
+"""
+
+from __future__ import annotations
+
+import os
+import random
+import time
+from collections import Counter
+from pathlib import Path
+
+from mahcabdec_import.lib.hashes import sha1_b32_file
+from mahcabdec_import.lib.infos import InfoStore, may_try, next_day_utc, now_utc
+from mahcabdec_import.lib.paths import Paths
+from mahcabdec_import.lib.settings import attempts
+
+INVALID = ("empty", "corrupt")
+
+
+class IAClient:
+    """The few archive.org calls used, through the ``internetarchive`` library."""
+
+    def __init__(self, access: str, secret: str):
+        import internetarchive
+
+        self.session = internetarchive.get_session(config={"s3": {"access": access, "secret": secret}})
+
+    def exists(self, identifier: str) -> bool:
+        return bool(self.session.get_item(identifier).exists)
+
+    def upload(self, identifier: str, path: Path, name: str, metadata: dict) -> None:
+        item = self.session.get_item(identifier)
+        responses = item.upload({name: str(path)}, metadata=metadata, retries=3, retries_sleep=30,
+                                validate_identifier=True)
+        bad = [r for r in responses if getattr(r, "status_code", 200) != 200]
+        if bad:
+            raise RuntimeError(f"upload: http {bad[0].status_code} {bad[0].text[:120]}")
+
+    def modify(self, identifier: str, metadata: dict) -> None:
+        response = self.session.get_item(identifier).modify_metadata(metadata)
+        if getattr(response, "status_code", 200) != 200:
+            raise RuntimeError(f"metadata: http {response.status_code} {response.text[:120]}")
+
+
+def identifier(settings: dict, key: str) -> str:
+    return settings["archive"]["identifier_prefix"] + key
+
+
+def target_collection(settings: dict) -> str:
+    return settings["archive"].get("collection") or settings["archive"]["default_collection"]
+
+
+def metadata(settings: dict, url: dict, wayback_url: str | None, pdf_check: str) -> dict:
+    pub = settings["publisher"]
+    title = url.get("title_en") or url.get("title_mr") or f"{pub['name_en']} {url['listed_date']}"
+    lines = [t for t in (url.get("title_en"), url.get("title_mr")) if t]
+    lines.append(f"Published by the Government of Maharashtra on maharashtra.gov.in ({pub['name_en']}).")
+    lines.append(f"Source: {url['source_url']}")
+    if wayback_url:
+        lines.append(f"Wayback Machine: {wayback_url}")
+    if pdf_check in INVALID:
+        lines.append(f"The file is as the site served it: {pdf_check}, not a readable PDF.")
+    meta = {
+        "mediatype": "texts",
+        "collection": target_collection(settings),
+        "title": title,
+        "date": url["listed_date"],
+        "creator": "Government of Maharashtra",
+        "subject": ["Maharashtra", "Cabinet decisions", pub["name_mr"], "Government of Maharashtra"],
+        "description": "<br>".join(lines),
+        "source": url["source_url"],
+        "record_key": url["record_key"],
+        "pdf_check": pdf_check,
+    }
+    if url.get("title_mr"):
+        meta["title_mr"] = url["title_mr"]
+    if url.get("meeting_nos"):
+        meta["meeting_no"] = ", ".join(str(n) for n in url["meeting_nos"])
+    if wayback_url:
+        meta["wayback_url"] = wayback_url
+    return meta
+
+
+def file_here(paths: Paths, url: dict, dl: dict) -> tuple[Path | None, str]:
+    """The file to put on archive.org and its pdf_check: the valid PDF, else the invalid file; (None, '') if
+    neither is here or pdfinfo has not read it yet."""
+    check = dl.get("pdf_check") or ""
+    valid = paths.pdf(url["listed_date"], url["record_key"])
+    if check == "valid" and valid.exists():
+        return valid, "valid"
+    invalid = paths.invalid_pdf(url["listed_date"], url["record_key"])
+    if invalid.exists() and check in INVALID:
+        return invalid, check
+    return None, ""
+
+
+def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: float = 0, max_attempts: int = 0,
+        dry_run: bool = False, ia=None, sleep=time.sleep) -> Counter:
+    conf = settings["archive"]
+    collection = conf.get("collection")
+    cap = int(conf["max_items_without_collection"])
+    limit = attempts(settings, "archive", max_attempts)
+    store = InfoStore(paths.infos, paths).load(kinds=("urlinfos", "downloadinfos", "waybackinfos", "archiveinfos"))
+    now = now_utc()
+    counts: Counter = Counter()
+
+    def wayback_url(key):
+        wb = store.get("waybackinfos", key)
+        return wb.get("url") if wb["status"] == "success" else None
+
+    def changes(key: str, row: dict) -> tuple[dict, Path | None]:
+        """What an item of ours lacks: (metadata changes, a good PDF to put in place of a bad one)."""
+        url, dl = store.get("urlinfos", key), store.get("downloadinfos", key)
+        path, check = file_here(paths, url, dl)
+        change, replace = {}, None
+        if check == "valid" and row.get("pdf_check") in INVALID:
+            replace = path
+        elif check and not row.get("pdf_check") and row.get("sha1") == dl.get("sha1"):
+            change["pdf_check"] = check
+        wb = wayback_url(key)
+        if wb and not row.get("wayback_url_added"):
+            change["wayback_url"] = wb
+            change["description"] = metadata(settings, url, wb, check or row.get("pdf_check") or "")["description"]
+        if collection and row.get("collection") != collection:
+            change["collection"] = collection
+        return change, replace
+
+    updates, new = [], []
+    for key, row in store.rows["archiveinfos"].items():
+        if not may_try(row, limit, now):
+            continue
+        if row["status"] == "success":
+            if not row.get("found_existing") and any(changes(key, row)):
+                updates.append(key)
+            continue
+        if file_here(paths, store.get("urlinfos", key), store.get("downloadinfos", key))[0]:
+            new.append(key)
+    new.sort(key=lambda k: (store.get("urlinfos", k)["listed_date"], k), reverse=True)
+    made = sum(1 for r in store.rows["archiveinfos"].values() if r["status"] == "success" and not r.get("found_existing"))
+    room = len(new) if collection else max(cap - made, 0)
+    if max_records:
+        room = min(room, max_records)
+    counts.update(items_made_before=made, to_update=len(updates), waiting=len(new), to_make_now=min(room, len(new)))
+    print(f"archive: {made} items made so far; {len(updates)} to update; {len(new)} without an item, "
+          f"{min(room, len(new))} to make now{'' if collection else f' (at most {cap} before the collection exists)'}",
+          flush=True)
+    if dry_run or not (updates or new):
+        return counts
+
+    if ia is None:
+        access, secret = os.environ.get("IA_ACCESS_KEY", ""), os.environ.get("IA_SECRET_KEY", "")
+        if not (access and secret):
+            raise SystemExit("archive: IA_ACCESS_KEY and IA_SECRET_KEY are needed (.env)")
+        ia = IAClient(access, secret)
+    deadline = time.monotonic() + budget_seconds if budget_seconds else None
+    failures_in_a_row = 0
+
+    def pause():
+        sleep(random.uniform(*conf["pause_seconds"]))
+
+    def failed(row, exc):
+        nonlocal failures_in_a_row
+        row.update(attempts=row.get("attempts", 0) + 1, error=f"{type(exc).__name__}: {exc}",
+                   next_attempt_after_utc=next_day_utc(), updated_at_utc=now_utc())
+        failures_in_a_row += 1
+
+    def done_ok(row, **fields):
+        nonlocal failures_in_a_row
+        row.update(attempts=0, error="", next_attempt_after_utc=None, updated_at_utc=now_utc(), **fields)
+        failures_in_a_row = 0
+
+    for key in updates:
+        if failures_in_a_row >= settings["circuit_breaker"]:
+            counts["stopped: archive.org failed in a row"] += 1
+            break
+        row = store.get("archiveinfos", key)
+        change, replace = changes(key, row)
+        url, dl = store.get("urlinfos", key), store.get("downloadinfos", key)
+        pause()
+        try:
+            if replace is not None:
+                ia.upload(row["identifier"], replace, f"{key}.pdf",
+                          metadata(settings, url, wayback_url(key), "valid") | change | {"pdf_check": "valid"})
+            elif change:
+                ia.modify(row["identifier"], change)
+        except Exception as exc:
+            failed(row, exc)
+            counts["update failed"] += 1
+        else:
+            ts = now_utc()
+            fields = {"metadata_updated_at_utc": ts}
+            if replace is not None:
+                fields.update(pdf_check="valid", sha1=sha1_b32_file(replace), pdf_replaced_at_utc=ts,
+                              wayback_url_added=bool(wayback_url(key)), collection=target_collection(settings))
+                counts["bad file replaced by a good PDF"] += 1
+            if "pdf_check" in change:
+                fields["pdf_check"] = change["pdf_check"]
+            if "wayback_url" in change:
+                fields["wayback_url_added"] = True
+            if "collection" in change:
+                fields["collection"] = collection
+            done_ok(row, **fields)
+            counts["updated"] += 1
+        store.put("archiveinfos", row)
+
+    for done, key in enumerate(new, 1):
+        if room <= 0:
+            if not collection:
+                counts[f"stopped: {cap} items made; set archive.collection once archive.org has made it"] += 1
+                print(f"archive: {cap} items made without a collection; the rest wait for `archive.collection`",
+                      flush=True)
+            break
+        if deadline is not None and time.monotonic() > deadline:
+            counts["left for the next run (budget spent)"] += 1
+            break
+        if failures_in_a_row >= settings["circuit_breaker"]:
+            counts["stopped: archive.org failed in a row"] += 1
+            break
+        url, dl, row = store.get("urlinfos", key), store.get("downloadinfos", key), store.get("archiveinfos", key)
+        ident = identifier(settings, key)
+        path, check = file_here(paths, url, dl)
+        pause()
+        try:
+            if ia.exists(ident):
+                done_ok(row, status="success", identifier=ident, found_existing=True,
+                        url=f"https://archive.org/details/{ident}")
+                counts["found existing"] += 1
+                outcome = "found existing"
+            else:
+                wb = wayback_url(key)
+                pause()
+                ia.upload(ident, path, f"{key}.pdf", metadata(settings, url, wb, check))
+                ts = now_utc()
+                done_ok(row, status="success", identifier=ident, found_existing=False,
+                        url=f"https://archive.org/details/{ident}", collection=target_collection(settings),
+                        sha1=sha1_b32_file(path), pdf_check=check, wayback_url_added=bool(wb), uploaded_at_utc=ts)
+                room -= 1
+                counts["made"] += 1
+                if check != "valid":
+                    counts[f"made with a file {check}"] += 1
+                outcome = f"made ({check})"
+        except Exception as exc:
+            row["status"] = "failed"
+            failed(row, exc)
+            counts["failed"] += 1
+            outcome = f"failed: {row['error']}"
+        store.put("archiveinfos", row)
+        print(f"[{done}] {key} {ident}: {outcome}", flush=True)
+        if done % 20 == 0:
+            store.save()
+    counts["files written"] = store.save()
+    return counts
