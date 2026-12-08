@@ -1,7 +1,8 @@
-"""``make archive``: an archive.org item for every decision whose file is here and checked; archiveinfos.
+"""``make push_archive``: an archive.org item for every decision whose valid file is to hand; archiveinfos
+(import.md 1.1 §I6, §I7 rule 4, §I7b). ``make archive_metadata``: only the items' details written again.
 
-The item is ``<identifier_prefix><record_key>`` (``in.gov.maharashtra.cabinet.25112026-1``), holding the file as
-``<record_key>.pdf`` and the decision's metadata: titles in both languages, date, meeting numbers, the source URL,
+Nothing is done while ``archive.enabled`` is false. The item is ``<identifier_prefix><record_key>``
+(``in.gov.maharashtra.cabinet.25112026-1``), holding the file as ``<record_key>.<ext>`` and the decision's metadata: titles in both languages, date, meeting numbers, the source URL,
 ``pdf_check``, and the Wayback URL when waybackinfo has one.
 
 **Until archive.org makes our collection** (settings.yml ``archive.collection`` is null), items go to
@@ -14,9 +15,10 @@ For each decision, fewer than ``archive_attempts`` tries and not tried today:
    ``pdf_check`` of its file (items made before it was recorded); or **a good PDF in place of an empty or corrupt
    one** (uploaded into the same item under the same name; ``pdf_replaced_at_utc``).
 2. **No item yet:** looked up first (an item that exists is only recorded, ``found_existing: true``, and not counted
-   against the 55); otherwise made, from the file here: the valid PDF, else the empty or corrupt file as it came
-   (``.invalid.pdf``), its ``pdf_check`` saying so (IMPORT_SPEC.md §I7 rule 4). A file not yet read by ``pdfinfo``
-   waits.
+   against the 55); otherwise made from the valid file, read here, else from the dataset's local copy (brought from
+   the dataset by ``make push_archive`` first; never from the site again). A decision whose download is empty or
+   corrupt gets no item: archiveinfo ``skipped``, until a valid file comes. A file archive.org refuses ("Uploaded
+   content is unacceptable") is ``rejected``, final, and listed by ``make check``.
 
 A try is one call that changes archive.org; a failed one waits for the next day. ``attempts`` counts the tries of
 the work at hand and starts again from 0 once it is done, so a later change (the Wayback URL, a good PDF) has its
@@ -31,6 +33,7 @@ import time
 from collections import Counter
 from pathlib import Path
 
+from mahcabdec_import.lib.filecheck import ext_of
 from mahcabdec_import.lib.hashes import sha1_b32_file
 from mahcabdec_import.lib.infos import InfoStore, may_try, next_day_utc, now_utc
 from mahcabdec_import.lib.paths import Paths
@@ -74,7 +77,7 @@ def target_collection(settings: dict) -> str:
 
 def metadata(settings: dict, url: dict, wayback_url: str | None, pdf_check: str) -> dict:
     pub = settings["publisher"]
-    title = url.get("title_en") or url.get("title_mr") or f"{pub['name_en']} {url['listed_date']}"
+    title = url.get("title_en") or url.get("title_mr") or f"{pub['name_en']} {url['record_date']}"
     lines = [t for t in (url.get("title_en"), url.get("title_mr")) if t]
     lines.append(f"Published by the Government of Maharashtra on maharashtra.gov.in ({pub['name_en']}).")
     lines.append(f"Source: {url['source_url']}")
@@ -86,7 +89,7 @@ def metadata(settings: dict, url: dict, wayback_url: str | None, pdf_check: str)
         "mediatype": "texts",
         "collection": target_collection(settings),
         "title": title,
-        "date": url["listed_date"],
+        "date": url["record_date"],
         "creator": "Government of Maharashtra",
         "subject": ["Maharashtra", "Cabinet decisions", pub["name_mr"], "Government of Maharashtra"],
         "description": "<br>".join(lines),
@@ -104,21 +107,57 @@ def metadata(settings: dict, url: dict, wayback_url: str | None, pdf_check: str)
 
 
 def file_here(paths: Paths, url: dict, dl: dict) -> tuple[Path | None, str]:
-    """The file to put on archive.org and its pdf_check: the valid PDF, else the invalid file; (None, '') if
-    neither is here or pdfinfo has not read it yet."""
-    check = dl.get("pdf_check") or ""
-    valid = paths.pdf(url["listed_date"], url["record_key"])
-    if check == "valid" and valid.exists():
-        return valid, "valid"
-    invalid = paths.invalid_pdf(url["listed_date"], url["record_key"])
-    if invalid.exists() and check in INVALID:
-        return invalid, check
+    """The valid file to put on archive.org: here, else in the dataset's local copy (§I7b); (None, '') if neither."""
+    if dl.get("pdf_check") != "valid":
+        return None, ""
+    ext = ext_of(dl)
+    for valid in (paths.pdf(url["record_date"], url["record_key"], ext=ext),
+                  paths.lfs_pdf(url["record_date"], url["record_key"], ext=ext)):
+        if valid.exists():
+            return valid, "valid"
     return None, ""
 
 
-def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: float = 0, max_attempts: int = 0,
-        dry_run: bool = False, ia=None, sleep=time.sleep) -> Counter:
+def is_refusal(exc: Exception) -> bool:
+    """archive.org refusing the file itself, not failing: no try will change it."""
+    return "unacceptable" in str(exc).lower()
+
+
+def needed_from_dataset(paths: Paths, settings: dict) -> list[str]:
+    """The dataset's paths of the valid PDFs archive.org still needs that are neither here nor in the dataset's
+    local copy (pushed, then removed here; or another machine): ``make push_archive`` fetches them with ``hf download``
+    first (import.md §I7b: never from the publisher again). None while no new item may be made."""
     conf = settings["archive"]
+    store = InfoStore(paths.infos, paths).load(kinds=("urlinfos", "downloadinfos", "hfinfos", "archiveinfos"))
+    made = sum(1 for r in store.rows["archiveinfos"].values() if r["status"] == "success" and not r.get("found_existing"))
+    room = None if conf.get("collection") else max(int(conf["max_items_without_collection"]) - made, 0)
+    needed = []
+    if not conf.get("enabled", True):
+        return []
+    for key, url in sorted(store.rows["urlinfos"].items(), key=lambda kv: kv[1]["record_date"], reverse=True):
+        row, dl = store.get("archiveinfos", key), store.get("downloadinfos", key)
+        if store.get("hfinfos", key)["status"] != "success" or dl.get("pdf_check") != "valid":
+            continue
+        if row["status"] == "rejected":
+            continue
+        replacing = row["status"] == "success" and row.get("pdf_check") in INVALID
+        if row["status"] == "success" and not replacing:
+            continue
+        if file_here(paths, url, dl)[0] is not None:
+            continue
+        if not replacing:
+            if room is not None and len(needed) >= room:
+                continue
+        needed.append(paths.dataset_pdf(url["record_date"], key, ext=ext_of(dl)))
+    return needed
+
+
+def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: float = 0, max_attempts: int = 0,
+        dry_run: bool = False, ia=None, sleep=time.sleep, metadata_only: bool = False) -> Counter:
+    conf = settings["archive"]
+    if not conf.get("enabled", True):
+        print("push_archive: archive.enabled is false in settings.yml: nothing done", flush=True)
+        return Counter(disabled=1)
     collection = conf.get("collection")
     cap = int(conf["max_items_without_collection"])
     limit = attempts(settings, "archive", max_attempts)
@@ -148,16 +187,25 @@ def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: floa
         return change, replace
 
     updates, new = [], []
-    for key, row in store.rows["archiveinfos"].items():
-        if not may_try(row, limit, now):
+    for key in store.rows["urlinfos"]:
+        row = store.get("archiveinfos", key)  # no line yet: not_attempted
+        if row["status"] == "rejected" or not may_try(row, limit, now):
             continue
         if row["status"] == "success":
             if not row.get("found_existing") and any(changes(key, row)):
                 updates.append(key)
             continue
-        if file_here(paths, store.get("urlinfos", key), store.get("downloadinfos", key))[0]:
+        if metadata_only:
+            continue
+        dl = store.get("downloadinfos", key)
+        if file_here(paths, store.get("urlinfos", key), dl)[0]:
             new.append(key)
-    new.sort(key=lambda k: (store.get("urlinfos", k)["listed_date"], k), reverse=True)
+        elif dl.get("pdf_check") in INVALID and row["status"] != "skipped":
+            row.update(status="skipped", error=f"the file is {dl['pdf_check']}: nothing uploaded until a valid one "
+                                               f"comes", updated_at_utc=now)
+            store.put("archiveinfos", row)
+            counts["skipped: the download is empty or corrupt"] += 1
+    new.sort(key=lambda k: (store.get("urlinfos", k)["record_date"], k), reverse=True)
     made = sum(1 for r in store.rows["archiveinfos"].values() if r["status"] == "success" and not r.get("found_existing"))
     room = len(new) if collection else max(cap - made, 0)
     if max_records:
@@ -167,6 +215,8 @@ def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: floa
           f"{min(room, len(new))} to make now{'' if collection else f' (at most {cap} before the collection exists)'}",
           flush=True)
     if dry_run or not (updates or new):
+        if not dry_run:
+            counts["files written"] = store.save()
         return counts
 
     if ia is None:
@@ -201,7 +251,7 @@ def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: floa
         pause()
         try:
             if replace is not None:
-                ia.upload(row["identifier"], replace, f"{key}.pdf",
+                ia.upload(row["identifier"], replace, f"{key}.{ext_of(dl)}",
                           metadata(settings, url, wayback_url(key), "valid") | change | {"pdf_check": "valid"})
             elif change:
                 ia.modify(row["identifier"], change)
@@ -251,7 +301,7 @@ def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: floa
             else:
                 wb = wayback_url(key)
                 pause()
-                ia.upload(ident, path, f"{key}.pdf", metadata(settings, url, wb, check))
+                ia.upload(ident, path, f"{key}.{ext_of(dl)}", metadata(settings, url, wb, check))
                 ts = now_utc()
                 done_ok(row, status="success", identifier=ident, found_existing=False,
                         url=f"https://archive.org/details/{ident}", collection=target_collection(settings),
@@ -262,10 +312,14 @@ def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: floa
                     counts[f"made with a file {check}"] += 1
                 outcome = f"made ({check})"
         except Exception as exc:
-            row["status"] = "failed"
             failed(row, exc)
-            counts["failed"] += 1
-            outcome = f"failed: {row['error']}"
+            if is_refusal(exc):
+                row.update(status="rejected", next_attempt_after_utc=None)
+                counts["rejected by archive.org (final)"] += 1
+            else:
+                row["status"] = "failed"
+                counts["failed"] += 1
+            outcome = f"{row['status']}: {row['error']}"
         store.put("archiveinfos", row)
         print(f"[{done}] {key} {ident}: {outcome}", flush=True)
         if done % 20 == 0:

@@ -1,4 +1,4 @@
-"""One hash everywhere: SHA-1, written in base32 as the Wayback Machine gives it (IMPORT_SPEC.md §I7 rule 5).
+"""One hash everywhere: SHA-1, written in base32 as the Wayback Machine gives it (import.md §I7 rule 5).
 
 From mahgetNewGRs3 (``lib/hashes.py``).
 """

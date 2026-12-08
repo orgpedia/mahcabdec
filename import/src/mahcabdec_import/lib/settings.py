@@ -1,4 +1,4 @@
-"""import/config/settings.yml (IMPORT_SPEC.md §I7 rule 9), and the keys in .env."""
+"""import/config/settings.yml, in the shape of import.md 1.1 §I7d (§I7 rule 9), and the keys in .env."""
 
 from __future__ import annotations
 
@@ -9,8 +9,9 @@ from urllib.parse import quote
 import yaml
 
 SERVICES = ("download", "wayback", "archive")
-REQUIRED = ("domains", "layout", "publisher", "download_attempts", "wayback_attempts", "archive_attempts",
-            "pause_seconds", "second_go_pause_seconds", "circuit_breaker", "timeout_seconds", "wayback", "archive")
+REQUIRED = ("domains", "layout", "dataset", "publisher", "download_attempts", "wayback_attempts", "archive_attempts",
+            "pause_seconds", "second_go_pause_seconds", "circuit_breaker", "timeout_seconds", "crawl", "wayback",
+            "archive", "pdfinfo")
 
 
 def load(import_dir: str | Path = "import") -> dict:
@@ -26,7 +27,9 @@ def load(import_dir: str | Path = "import") -> dict:
         raise SystemExit(f"{path}: this repository has no domains (domains: none); the code does not read a "
                          f"domains file")
     settings["domains"] = "none"
-    settings.setdefault("legacy_fonts", [])
+    if not isinstance(settings["archive"].get("enabled"), bool):
+        raise SystemExit(f"{path}: archive.enabled must be true or false")
+    settings["pdfinfo"].setdefault("legacy_fonts", [])
     return settings
 
 
@@ -39,7 +42,8 @@ def attempts(settings: dict, service: str, override: int = 0) -> int:
 
 def is_legacy_font(settings: dict, font_name: str) -> bool:
     name = font_name.split("+", 1)[1] if "+" in font_name[:8] else font_name
-    return any(name.casefold().startswith(prefix.casefold()) for prefix in settings.get("legacy_fonts") or ())
+    fonts = (settings.get("pdfinfo") or {}).get("legacy_fonts") or ()
+    return any(name.casefold().startswith(prefix.casefold()) for prefix in fonts)
 
 
 def listing_url(settings: dict) -> str:

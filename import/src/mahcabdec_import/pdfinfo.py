@@ -1,12 +1,11 @@
-"""``make pdfinfo``: a quick, approximate picture of each PDF, and the check before the push (IMPORT_SPEC.md §I7
-rule 4). The measuring is mahgetNewGRs3's ``pdfinfo`` as it is (its SPEC.md §6.1); the program around it reads this
+"""``make pdfinfo`` (a step of ``make download``): a quick, approximate picture of each PDF (import.md 1.1 §I3).
+It measures only: whether a file may be pushed is decided by ``download``'s check (§I7 rule 4), never here. The measuring is mahgetNewGRs3's ``pdfinfo`` as it is (its SPEC.md §6.1); the program around it reads this
 repository's paths.
 
 Read with pypdfium2 only. For every PDF downloaded here and not yet measured in the current shape: pages, words,
 pages with images, pages whose images cover at least half the page, and the fonts that have words with their words
-by script. A PDF with no pages is ``empty``; one that does not open, or breaks while read, is ``corrupt``: its
-pdfinfo and its download become ``failed``, and the file is renamed ``<record_key>.invalid.pdf``, kept for
-archive.org and never pushed to the dataset. A good one gets ``pdf_check: valid`` in downloadinfos.
+by script. A file it cannot measure is ``failed`` in pdfinfos only, with the reason; the download is left as it is.
+Sources that are not PDFs (§I4a) are not measured.
 """
 
 from __future__ import annotations
@@ -20,7 +19,8 @@ from pathlib import Path
 import pypdfium2 as pdfium
 import pypdfium2.raw as raw
 
-from mahcabdec_import.lib.infos import InfoStore, next_day_utc, now_utc
+from mahcabdec_import.lib.filecheck import ext_of
+from mahcabdec_import.lib.infos import InfoStore, now_utc
 from mahcabdec_import.lib.paths import Paths
 
 SAVE_EVERY = 50
@@ -171,16 +171,16 @@ def run(paths: Paths, since: str = "", max_records: int = 0, budget_seconds: flo
     store = InfoStore(paths.infos, paths).load(kinds=("urlinfos", "downloadinfos", "pdfinfos", "hfinfos"))
     keys = []
     for key, url in store.rows["urlinfos"].items():
-        if since and (url.get("listed_date") or "") < since:
+        if since and (url.get("record_date") or "") < since:
             continue
         dl = store.get("downloadinfos", key)
-        if dl["status"] != "success" or store.get("hfinfos", key)["status"] == "success":
+        if dl["status"] != "success" or ext_of(dl) != "pdf":
             continue
-        if not paths.pdf(url["listed_date"], key).exists():
+        if not paths.pdf(url["record_date"], key).exists():
             continue
         if force or needs_measuring(store.get("pdfinfos", key), dl):
             keys.append(key)
-    keys.sort(key=lambda k: (store.get("urlinfos", k)["listed_date"], k), reverse=True)
+    keys.sort(key=lambda k: (store.get("urlinfos", k)["record_date"], k), reverse=True)
     if max_records:
         keys = keys[:max_records]
     counts: Counter = Counter(selected=len(keys))
@@ -191,25 +191,17 @@ def run(paths: Paths, since: str = "", max_records: int = 0, budget_seconds: flo
             counts["left for the next run (budget spent)"] = len(keys) - done + 1
             break
         url = store.get("urlinfos", key)
-        path = paths.pdf(url["listed_date"], key)
-        dl = store.get("downloadinfos", key)
+        path = paths.pdf(url["record_date"], key)
         ts = now_utc()
         try:
             fields = measure(path)
         except PdfProblem as problem:
             store.put("pdfinfos", {"record_key": key, "status": "failed", "error": str(problem), "updated_at_utc": ts})
-            dl.update(status="failed", error=problem.kind, pdf_check=problem.kind, updated_at_utc=ts,
-                      next_attempt_after_utc=next_day_utc())  # a failed try: downloaded again tomorrow
-            store.put("downloadinfos", dl)
-            path.replace(paths.invalid_pdf(url["listed_date"], key))
-            counts[f"invalid: {problem.kind}"] += 1
+            counts[f"not measured: {problem.kind}"] += 1
             print(f"[{done}/{len(keys)}] {key}: {problem}", flush=True)
         else:
             store.put("pdfinfos", {"record_key": key, "status": "success", "error": "", "updated_at_utc": ts, **fields})
-            if dl.get("pdf_check") != "valid":
-                dl.update(pdf_check="valid", updated_at_utc=ts)
-                store.put("downloadinfos", dl)
-            counts["valid"] += 1
+            counts["measured"] += 1
         if done % SAVE_EVERY == 0:
             store.save()
     counts["files written"] = store.save()

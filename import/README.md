@@ -25,24 +25,27 @@ Read December 2, 2026.
 
 ## The records
 
-`infos/<kind>/<YYYY>.jsonl` (IMPORT_SPEC.md §I3; no domain level, §I2a), the year from the listed date; the PDFs in
-`pdfs/<YYYY-MM>/<record_key>.pdf`, an empty or corrupt file as `<record_key>.invalid.pdf`. urlinfos has:
+`infos/<kind>/<YYYY>.jsonl` (import.md 1.1 §I3; no domain level, §I2a), the year from `record_date`; a line in a
+kind once its program has done something (no line: `not_attempted`). The files in `pdfs/<YYYY-MM>/<record_key>.pdf`
+(`.<ext>` for a file that is not a PDF, §I4a), valid ones only: an empty or corrupt download is not kept. urlinfos has:
 
 | Field | |
 |---|---|
 | `record_key` | `DDMMYYYY-n`: the listed date, and n from 1 for the decisions of that date, oldest first |
 | `source_url`, `file_name` | the PDF's URL (path percent-encoded, spaces as `%20`) and its file name |
 | `title_en`, `title_mr` | the Subject in each language |
-| `listed_date` | the Date column |
+| `record_date` | the listed date when first seen: it files the decision and made its key, never changed (SPEC.md C2) |
+| `listed_date` | the Date column, as the site shows it now |
+| `listed` | whether the listing shows it (true for every decision so far) |
 | `title_date`, `title_date_to`, `meeting_nos` | read from the Subject: its first date, its last if a range, the meeting numbers |
 | `size_listed` | the Size column as shown |
-| `first_seen_crawl_date`, `last_seen_crawl_date`, `first_seen_run` | when the crawl saw it |
+| `first_seen_utc`, `last_seen_utc`, `first_seen_run` | when the crawl saw it: the UTC time of the listing page's fetch; the day alone for decisions seen before December 8, 2026 |
 
 | Kind | Its own fields |
 |---|---|
-| downloadinfos | `http_status`, `size`, `sha1`, `pdf_check` (`valid`, `empty`, `corrupt`), `url_fetched`, `last_modified`, `etag`, `downloaded_at_utc`, `source` |
+| downloadinfos | `http_status`, `size`, `sha1`, `pdf_check` (`valid`, `empty`, `corrupt`, set by `download`), `format` (only when not `pdf`), `url_fetched`, `last_modified`, `etag`, `downloaded_at_utc`, `source` |
 | pdfinfos | `page_count`, `word_count`, `pages_with_images`, `pages_with_large_images`, `fonts` (as mahgetNewGRs3's SPEC §6.1) |
 | waybackinfos | `url` (the capture; its bytes with `id_` after the timestamp), `archive_time`, `sha1`, `length` (the archived record's, not the PDF's), `mimetype`, `status_code`, `job_id` (while pending), `found_existing` |
-| archiveinfos | `identifier`, `url`, `collection`, `sha1`, `pdf_check`, `wayback_url_added`, `uploaded_at_utc`, `metadata_updated_at_utc`, `pdf_replaced_at_utc`, `found_existing` |
+| archiveinfos (statuses also `skipped`, `rejected`) | `identifier`, `url`, `collection`, `sha1`, `pdf_check`, `wayback_url_added`, `uploaded_at_utc`, `metadata_updated_at_utc`, `pdf_replaced_at_utc`, `found_existing` |
 
 Every SHA-1 is base32, as the Wayback Machine gives it, so one field compares a file across the services.

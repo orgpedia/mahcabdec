@@ -1,10 +1,12 @@
-"""download, pdfinfo, wayback and archive, against fakes of the site, the Wayback Machine and archive.org."""
+"""download, pdfinfo, push_wayback and push_archive, against fakes of the site, the Wayback Machine and archive.org."""
 
 import json
 
 import pypdfium2 as pdfium
 
-from mahcabdec_import import archive, download, pdfinfo, wayback
+from mahcabdec_import import download, pdfinfo
+from mahcabdec_import import push_archive as archive
+from mahcabdec_import import push_wayback as wayback
 from mahcabdec_import.lib.hashes import sha1_b32_bytes, sha1_b32_file
 from mahcabdec_import.lib.http import Response
 from mahcabdec_import.lib.infos import STATUS_KINDS, InfoStore, new_status_row
@@ -23,11 +25,13 @@ def make_pdf(path, pages=1):
 
 
 def _decision(store, key, listed_date, **status):
-    store.put("urlinfos", {"record_key": key, "listed_date": listed_date, "source_url": f"{BASE}{key}.pdf",
-                           "title_en": f"Cabinet Decisions {key}", "title_mr": f"मंत्रिमंडळ निर्णय {key}",
-                           "meeting_nos": [1]}, listed_date[:4])
-    for kind in STATUS_KINDS:
-        store.put(kind, new_status_row(key, status.get(kind, "not_attempted")))
+    store.put("urlinfos", {"record_key": key, "record_date": listed_date, "listed_date": listed_date,
+                           "source_url": f"{BASE}{key}.pdf", "listed": True, "first_seen_utc": listed_date,
+                           "last_seen_utc": listed_date, "title_en": f"Cabinet Decisions {key}",
+                           "title_mr": f"मंत्रिमंडळ निर्णय {key}", "meeting_nos": [1]}, listed_date[:4])
+    for kind in STATUS_KINDS:  # no line means not_attempted (import.md 1.1 §I3)
+        if kind in status:
+            store.put(kind, new_status_row(key, status[kind]))
 
 
 class FakeClient:
@@ -67,7 +71,7 @@ def test_download_a_try_a_day_with_a_second_go(paths, settings, tmp_path):
     after = InfoStore(paths.infos, paths).load()
     ok = after.get("downloadinfos", "01022026-1")
     assert ok["status"] == "success" and ok["size"] == len(pdf) and ok["sha1"] == sha1_b32_bytes(pdf)
-    assert ok["pdf_check"] is None and ok["last_modified"] == "Tue, 01 Dec 2026 10:28:51 GMT"
+    assert ok["pdf_check"] == "valid" and "format" not in ok and ok["last_modified"] == "Tue, 01 Dec 2026 10:28:51 GMT"
     assert paths.pdf("2026-02-01", "01022026-1").exists()
     bad = after.get("downloadinfos", "01012026-1")
     assert bad["status"] == "failed" and bad["attempts"] == 1 and bad["http_status"] == 404
@@ -77,16 +81,31 @@ def test_download_a_try_a_day_with_a_second_go(paths, settings, tmp_path):
     assert download.run(paths, settings, dry_run=True, max_attempts=13)["selected"] == 0
 
 
-def test_download_keeps_an_invalid_file_for_archive_org(paths, settings):
+def test_download_keeps_no_invalid_file(paths, settings):
+    store = InfoStore(paths.infos, paths)
+    _decision(store, "01022026-1", "2026-02-01")
+    _decision(store, "01032026-1", "2026-03-01")
+    store.save()
+    bodies = {"01022026": b"<html>" * 500, "01032026": b"%PDF-1.4\nnot really a pdf\n" * 50}
+    download.run(paths, settings, client=FakeClient(lambda url, kw: Response(200, bodies[url[-14:-6]], url)),
+                 sleep=lambda s: None)
+    after = InfoStore(paths.infos, paths).load()
+    for key in ("01022026-1", "01032026-1"):
+        assert not list(paths.pdfs.rglob(f"{key}*"))  # nothing kept (import.md 1.1 §I7 rule 4)
+        dl = after.get("downloadinfos", key)
+        assert dl["status"] == "failed" and dl["pdf_check"] == "corrupt" and dl["error"] == "corrupt"
+        assert dl["sha1"] and dl["next_attempt_after_utc"]
+
+
+def test_download_keeps_an_image_as_it_came(paths, settings):
     store = InfoStore(paths.infos, paths)
     _decision(store, "01022026-1", "2026-02-01")
     store.save()
-    download.run(paths, settings, client=FakeClient(lambda url, kw: Response(200, b"<html>" * 500, url)),
-                 sleep=lambda s: None)
-    assert not paths.pdf("2026-02-01", "01022026-1").exists()
-    assert paths.invalid_pdf("2026-02-01", "01022026-1").exists()
+    png = b"\x89PNG\r\n\x1a\n" + b"\x00\x00\x00\rIHDR" + (10).to_bytes(4, "big") + (20).to_bytes(4, "big") + b"\x08" * 200
+    download.run(paths, settings, client=FakeClient(lambda url, kw: Response(200, png, url)), sleep=lambda s: None)
     dl = InfoStore(paths.infos, paths).load().get("downloadinfos", "01022026-1")
-    assert dl["status"] == "failed" and dl["pdf_check"] == "corrupt" and dl["error"] == "corrupt"
+    assert dl["status"] == "success" and dl["format"] == "png" and dl["pdf_check"] == "valid"
+    assert paths.pdf("2026-02-01", "01022026-1", ext="png").read_bytes() == png
 
 
 def test_download_limit_of_tries(paths, settings):
@@ -102,7 +121,7 @@ def test_download_limit_of_tries(paths, settings):
 
 # -- pdfinfo
 
-def test_pdfinfo_valid_and_corrupt(paths, settings):
+def test_pdfinfo_measures_and_decides_nothing(paths, settings):
     store = InfoStore(paths.infos, paths)
     _decision(store, "01012026-1", "2026-01-01", downloadinfos="success")
     _decision(store, "01022026-1", "2026-02-01", downloadinfos="success")
@@ -111,15 +130,12 @@ def test_pdfinfo_valid_and_corrupt(paths, settings):
     paths.pdf("2026-02-01", "01022026-1").parent.mkdir(parents=True)
     paths.pdf("2026-02-01", "01022026-1").write_bytes(b"%PDF-1.4\nnot really a pdf\n" * 50)
     counts = pdfinfo.run(paths)
-    assert counts["valid"] == 1 and counts["invalid: corrupt"] == 1
+    assert counts["measured"] == 1 and counts["not measured: corrupt"] == 1
     after = InfoStore(paths.infos, paths).load()
     assert after.get("pdfinfos", "01012026-1")["page_count"] == 2
-    assert after.get("downloadinfos", "01012026-1")["pdf_check"] == "valid"
-    bad = after.get("downloadinfos", "01022026-1")
-    assert bad["status"] == "failed" and bad["pdf_check"] == "corrupt" and bad["next_attempt_after_utc"]
-    assert paths.invalid_pdf("2026-02-01", "01022026-1").exists()
-    assert not paths.pdf("2026-02-01", "01022026-1").exists()
-    assert pdfinfo.run(paths)["selected"] == 0
+    assert after.get("pdfinfos", "01022026-1")["status"] == "failed"
+    assert after.get("downloadinfos", "01022026-1")["status"] == "success"  # the download is not pdfinfo's
+    assert paths.pdf("2026-02-01", "01022026-1").exists()
 
 
 # -- wayback
@@ -184,7 +200,8 @@ def test_wayback_without_keys_only_looks_up(paths, settings, monkeypatch):
     counts = wayback.run(paths, settings, client=client)
     assert counts["no copy; not asked for (no keys)"] == 1
     assert all(method == "GET" for method, _ in client.requests)
-    assert InfoStore(paths.infos, paths).load().get("waybackinfos", "01022026-1")["status"] == "not_attempted"
+    after = InfoStore(paths.infos, paths).load()
+    assert after.get("waybackinfos", "01022026-1")["status"] == "not_attempted"
 
 
 # -- archive
@@ -240,40 +257,49 @@ def test_archive_stops_at_the_limit_until_the_collection_is_set(paths, settings)
     assert all(change == {"collection": "mahcabdec"} for _, change in ia.changes)
 
 
-def test_archive_takes_an_invalid_file_and_replaces_it_later(paths, settings):
+def test_archive_skips_an_invalid_download_until_a_valid_one_comes(paths, settings):
     store = InfoStore(paths.infos, paths)
     _decision(store, "01022026-1", "2026-02-01", downloadinfos="failed")
     dl = store.get("downloadinfos", "01022026-1")
     dl.update(pdf_check="corrupt", sha1=sha1_b32_bytes(b"<html>"))
     store.put("downloadinfos", dl)
     store.save()
-    paths.invalid_pdf("2026-02-01", "01022026-1").parent.mkdir(parents=True, exist_ok=True)
-    paths.invalid_pdf("2026-02-01", "01022026-1").write_bytes(b"<html>")
     ia = FakeIA()
-    assert archive.run(paths, settings, ia=ia, sleep=lambda s: None)["made with a file corrupt"] == 1
-    assert ia.uploads[0][1] == "01022026-1.invalid.pdf" and ia.uploads[0][2] == "01022026-1.pdf"
-    assert ia.uploads[0][3]["pdf_check"] == "corrupt"
-    # a good PDF comes on a later try: it takes the bad one's place in the same item
+    assert archive.run(paths, settings, ia=ia, sleep=lambda s: None)["skipped: the download is empty or corrupt"] == 1
+    assert ia.uploads == []
+    assert InfoStore(paths.infos, paths).load().get("archiveinfos", "01022026-1")["status"] == "skipped"
+    # a valid file comes on a later try: it goes up
     store = InfoStore(paths.infos, paths).load()
     content = make_pdf(paths.pdf("2026-02-01", "01022026-1"))
     dl = store.get("downloadinfos", "01022026-1")
     dl.update(status="success", pdf_check="valid", sha1=sha1_b32_bytes(content))
     store.put("downloadinfos", dl)
     store.save()
-    counts = archive.run(paths, settings, ia=ia, sleep=lambda s: None)
-    assert counts["bad file replaced by a good PDF"] == 1
-    assert ia.uploads[-1][1] == "01022026-1.pdf" and ia.uploads[-1][3]["pdf_check"] == "valid"
-    row = InfoStore(paths.infos, paths).load().get("archiveinfos", "01022026-1")
-    assert row["pdf_check"] == "valid" and row["pdf_replaced_at_utc"] and row["sha1"] == sha1_b32_bytes(content)
+    assert archive.run(paths, settings, ia=ia, sleep=lambda s: None)["made"] == 1
+    assert ia.uploads[-1][2] == "01022026-1.pdf" and ia.uploads[-1][3]["pdf_check"] == "valid"
 
 
-def test_archive_waits_for_pdfinfo_and_counts_failed_tries(paths, settings):
-    store = InfoStore(paths.infos, paths)
-    _decision(store, "01022026-1", "2026-02-01", downloadinfos="success")
-    store.save()
-    make_pdf(paths.pdf("2026-02-01", "01022026-1"))
-    assert archive.run(paths, settings, ia=FakeIA(), dry_run=True)["waiting"] == 0  # not read by pdfinfo yet
-    pdfinfo.run(paths)
+def test_archive_refusal_is_final(paths, settings):
+    _downloaded(paths, [("01022026-1", "2026-02-01")])
+
+    class Refusing(FakeIA):
+        def upload(self, *args):
+            raise RuntimeError("Uploaded content is unacceptable")
+
+    assert archive.run(paths, settings, ia=Refusing(), sleep=lambda s: None)["rejected by archive.org (final)"] == 1
+    assert InfoStore(paths.infos, paths).load().get("archiveinfos", "01022026-1")["status"] == "rejected"
+    assert archive.run(paths, settings, ia=FakeIA(), dry_run=True)["waiting"] == 0
+
+
+def test_archive_does_nothing_when_disabled(paths, settings):
+    _downloaded(paths, [("01022026-1", "2026-02-01")])
+    settings["archive"]["enabled"] = False
+    assert archive.run(paths, settings, ia=FakeIA())["disabled"] == 1
+    assert archive.needed_from_dataset(paths, settings) == []
+
+
+def test_archive_counts_failed_tries(paths, settings):
+    _downloaded(paths, [("01022026-1", "2026-02-01")])
     counts = archive.run(paths, settings, ia=FakeIA(fail=True), sleep=lambda s: None)
     assert counts["failed"] == 1
     row = InfoStore(paths.infos, paths).load().get("archiveinfos", "01022026-1")

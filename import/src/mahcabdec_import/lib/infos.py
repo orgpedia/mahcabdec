@@ -1,9 +1,10 @@
-"""The six kinds of info (IMPORT_SPEC.md §I3), kept as the dataset keeps them.
+"""The six kinds of info (import.md §I3), kept as the dataset keeps them.
 
 From mahgetNewGRs3 (``lib/infos.py``), with its GR-only helpers left out, and its paths made by ``lib/paths.py``
-(§I2a): ``<root>/[<domain>/]<kind>/<YYYY>.jsonl``, one line a source, joined by ``record_key``. Every source has a
-line in every kind, in the same domain (if any) and year. A repository without domains files every source under
-the domain ``''``.
+(§I2a): ``<root>/[<domain>/]<kind>/<YYYY>.jsonl``, one line a source, joined by ``record_key``, in the year of the
+source's ``record_date`` (urlinfos). A source has a line in a kind once that kind's program has done something with
+it: no line means ``not_attempted`` (import.md 1.1 §I3), and ``get`` gives such a row, not yet written. Each kind
+has one writer. A repository without domains files every source under the domain ``''``.
 """
 
 from __future__ import annotations
@@ -18,7 +19,11 @@ from typing import Iterable, Iterator
 
 KINDS = ("urlinfos", "downloadinfos", "pdfinfos", "hfinfos", "waybackinfos", "archiveinfos")
 STATUS_KINDS = tuple(kind for kind in KINDS if kind != "urlinfos")
-STATUSES = ("not_attempted", "pending", "success", "failed")
+STATUSES = ("not_attempted", "pending", "success", "failed",
+            "packed",      # hfinfos: in a zip in LFS/, not pushed yet (zips only)
+            "to_remove",   # hfinfos: on the dataset but empty or corrupt there
+            "skipped",     # archiveinfos: the file is empty or corrupt; nothing uploaded until a good one comes
+            "rejected")    # archiveinfos: archive.org refused the file; final
 UNKNOWN = "unknown"
 IST = timezone(timedelta(hours=5, minutes=30))
 
@@ -30,22 +35,24 @@ def now_utc() -> str:
 
 
 def next_day_utc(now: datetime | None = None) -> str:
-    """The start of tomorrow in India, in UTC: a source tried today waits for it (IMPORT_SPEC.md §I7 rule 3)."""
+    """The start of tomorrow in India, in UTC: a source tried today waits for it (import.md §I7 rule 3)."""
     now = (now or datetime.now(timezone.utc)).astimezone(IST)
     tomorrow = (now + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
     return tomorrow.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def partition_year(listed_date: str | None) -> str:
-    return listed_date[:4] if listed_date and ISO_DATE_RE.match(listed_date) else UNKNOWN
+def partition_year(record_date: str | None) -> str:
+    """The year file of a source, from its record_date (import.md §I4); no date: unknown."""
+    return record_date[:4] if record_date and ISO_DATE_RE.match(record_date) else UNKNOWN
 
 
-def partition_month(listed_date: str | None) -> str:
-    return listed_date[:7] if listed_date and ISO_DATE_RE.match(listed_date) else UNKNOWN
+def partition_month(record_date: str | None) -> str:
+    """The month folder of a source's file, from its record_date; no date: unknown."""
+    return record_date[:7] if record_date and ISO_DATE_RE.match(record_date) else UNKNOWN
 
 
 def new_status_row(record_key: str, status: str = "not_attempted", updated_at_utc: str | None = None) -> dict:
-    """The fields every kind but urlinfos has (IMPORT_SPEC.md §I3)."""
+    """The fields every kind but urlinfos has (import.md §I3)."""
     return {
         "record_key": record_key,
         "status": status,
@@ -57,7 +64,7 @@ def new_status_row(record_key: str, status: str = "not_attempted", updated_at_ut
 
 
 def may_try(row: dict, limit: int, now: str | None = None) -> bool:
-    """Fewer tries than the limit, and not tried today (IMPORT_SPEC.md §I7 rule 3)."""
+    """Fewer tries than the limit, and not tried today (import.md §I7 rule 3)."""
     if row.get("attempts", 0) >= limit:
         return False
     after = row.get("next_attempt_after_utc")
@@ -117,7 +124,18 @@ class InfoStore:
         return self
 
     def get(self, kind: str, key: str) -> dict | None:
-        return self.rows[kind].get(key)
+        """The source's line in a kind. A source with no line in a kind other than urlinfos gets a fresh
+        ``not_attempted`` row (written only if ``put``); a key with no urlinfo gets None."""
+        row = self.rows[kind].get(key)
+        if row is None and kind != "urlinfos" and key in self.where:
+            row = new_status_row(key)
+            if kind == "pdfinfos":
+                row.pop("attempts"), row.pop("next_attempt_after_utc")
+        return row
+
+    def has(self, kind: str, key: str) -> bool:
+        """Whether the source has a line of its own in a kind."""
+        return key in self.rows[kind]
 
     def keys(self) -> list[str]:
         return list(self.where)

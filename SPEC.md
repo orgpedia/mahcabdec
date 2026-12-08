@@ -1,13 +1,17 @@
 # mahcabdec: the Maharashtra cabinet decisions
 
-**Version:** 0.2 (December 3, 2026) · @Mukund
-0.2: brought to `IMPORT_SPEC.md` 0.4: no domains, single files on the dataset, the package `mahcabdec_import`, a try
+**Version:** 0.3 (December 8, 2026) · @Mukund
+0.3: brought to `import.md` 1.1 (orgpedia/doc, `specs/import.md`): the targets renamed to the story (§2), the
+command `mahcabdec_import`, settings in blocks, `record_date` and the shared urlinfos fields, one writer a kind,
+files checked by `download` (empty and corrupt ones not kept), `pdfinfo` measuring only, archive.org `skipped` and
+`rejected`, `status`; the records of 0.4 converted (C11).
+0.2: brought to `import.md` 0.4: no domains, single files on the dataset, the package `mahcabdec_import`, a try
 a day with limits, files checked by `pdfinfo`, SHA-1 in base32; the records of 0.1 converted (C7 to C10).
 0.1 (December 2): the import part built; the first crawl, downloads, Wayback copies and 55 archive.org items.
 
-A repository of both kinds (IMPORT_SPEC.md §I1): it fetches its own sources, as a fetcher does, and processes
-them in `flow/`, as the repository is small. This spec says what it decides beyond `IMPORT_SPEC.md`; the site is
-described in `import/README.md`.
+**Builds on** `import.md` 1.1 (orgpedia/doc, `specs/import.md`). A processing repository (import.md §I1): it
+fetches its own sources and processes them in `flow/`. This spec says only what it decides beyond `import.md`; the
+site is described in `import/README.md`.
 
 ## 1. Sources
 
@@ -16,17 +20,22 @@ decisions of one meeting (sometimes two). The sources have no domain (C7).
 
 ## 2. The import part
 
+The targets are import.md §I6's, in `import/makefile`; `make help` lists them. What is this repository's own:
+
 | Target | Here |
 |---|---|
-| `crawl` | Plain HTTP (no browser): the language set, then page 1, then `>` until the last page. English then Marathi. Stops after 2 pages with nothing new, unless `FULL=1`; or at a page older than `SINCE`/`DAYS` |
-| `register` | One decision a PDF URL, both languages merged; `record_key` `DDMMYYYY-n` |
-| `download` | From the site only, 1-4 s before each request, a try a day with a second go, 10 tries |
-| `pdfinfo` | Every PDF downloaded opened (pypdfium2, as mahgetNewGRs3): `valid`, `empty` or `corrupt` |
-| `wayback` | The CDX index first; else Save Page Now 2 (with the archive.org keys), polled; 5 tries |
-| `archive` | An item a decision, `in.gov.maharashtra.cabinet.<record_key>`; at most 55 before the collection exists (C5); 3 tries |
-| `check` | The infos checked; for a person: past the limits, invalid files, Wayback copies that differ, 8-bit fonts; counts by month |
+| `crawl` | Plain HTTP (no browser): the language set, then page 1, then `>` until the last page. English then Marathi. Stops after 2 pages with nothing new, unless `FULL=1` (`make backfill WHAT=crawl`); or at a page older than `SINCE`/`DAYS`. Then `register`: one decision a PDF URL, both languages merged; `record_key` `DDMMYYYY-n` (C1) |
+| `download` | From the site only, 1-4 s before each request, a try a day with a second go, 10 tries; each file checked as it comes |
+| `push_hf` | Single files (no `hf_zip`): the valid files linked into `LFS/mahcabdec/pdfs/` and uploaded to `pdfs/<YYYY-MM>/`; the crawl runs into `crawl/<YYYY-MM>.zip`; the listing again, hfinfo, the pushed files removed from `import/pdfs/`; the infos uploaded to `infos/` |
+| `push_wayback` | The CDX index first; else Save Page Now 2 (with the archive.org keys), polled; 5 tries |
+| `push_archive` | An item a decision, `in.gov.maharashtra.cabinet.<record_key>`; at most 55 before the collection exists (C5); 3 tries |
+| `check` | The infos checked; for a person: past the limits, empty or corrupt downloads, archive.org's refusals, Wayback copies that differ, 8-bit fonts; counts by month |
 
-Still to come: `pull`/`hfinfo`, `pack`/`push` to `Orgpedia/mahcabdec` (single files, C8), `status`, the jobs (§I7a).
+Its own, beside them: `to_import_1_1` and `convert_0_4` (once). Still to come: the jobs' workflows (§I7a).
+
+**Every file is in one of three places:** in git (code, config, tests, docs, `import/infos/`); on the dataset at the
+same path (`pdfs/`, `infos/`, `crawl/<YYYY-MM>.zip`; their local copy in `LFS/mahcabdec/`); or made again by a target
+(`.venv`, `LFS/mahcabdec/files.json`, `import/pdfs.txt`, `import/logs/`). `.env` alone is kept by hand.
 
 ## 3. Decisions
 
@@ -38,7 +47,8 @@ Still to come: `pull`/`hfinfo`, `pack`/`push` to `Orgpedia/mahcabdec` (single fi
 | C4 | The Wayback Machine | In the first cut |
 | C5 | archive.org | At most 55 items in `opensource` until archive.org makes our collection; then `archive.collection` is set in `settings.yml`, new items go there and the 55 are moved into it |
 | C6 | Where it runs | On the Mac: the site is not reachable from the sandbox |
-| C7 | Domains (IMPORT_SPEC §I2a) | December 3: `domains: none`. The cabinet decisions have no department or other grouping: `import/pdfs/<YYYY-MM>/<key>.pdf`, `import/infos/<kind>/<YYYY>.jsonl`, and the same on the dataset |
+| C7 | Domains (import.md §I2a) | December 3: `domains: none`. The cabinet decisions have no department or other grouping: `import/pdfs/<YYYY-MM>/<key>.pdf`, `import/infos/<kind>/<YYYY>.jsonl`, and the same on the dataset |
 | C8 | The dataset's layout (§I7c) | December 3: `layout: files`, one file a PDF (`pdfs/<YYYY-MM>/<key>.pdf`): 596 PDFs, far under HuggingFace's advice |
-| C9 | The import package (§I2) | `mahcabdec_import`, command `mahcabdec-import`; `mahcabdec` is left for the flow |
+| C9 | The import package (§I2) | `mahcabdec_import`, its command the same (December 8; was `mahcabdec-import`); `mahcabdec` is left for the flow |
 | C10 | The records of 0.1 | Converted once by `make convert_0_4` (December 3): moved out of `cabinet/`, `domain_code` and `content_url` dropped, `sha256` replaced by SHA-1 in base32 from the PDFs; the 55 archive.org items given the SHA-1 of the PDF they were made from. The old infos kept in `import/logs/before-0.4/` |
+| C11 | The records of 0.4 | Converted once by `make to_import_1_1` (December 8): urlinfos given `record_date` (the listed date, C2), `listed`, and `first_seen_utc`, `last_seen_utc` from the crawl days (the day alone, no time); the `not_attempted` lines of the other kinds dropped (540 archiveinfos, 4 hfinfos, 4 pdfinfos); no `.invalid.pdf` file was kept |

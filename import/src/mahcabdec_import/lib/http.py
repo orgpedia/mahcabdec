@@ -1,5 +1,5 @@
 """One HTTP client a service: cookies kept (the site keeps the language in its session), a random pause before
-every request (IMPORT_SPEC.md §I7.1), and a failure returned, never raised."""
+every request (import.md §I7.1), and a failure returned, never raised."""
 
 from __future__ import annotations
 

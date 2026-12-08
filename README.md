@@ -3,21 +3,55 @@
 The Maharashtra cabinet decisions: every meeting's decisions as published on
 [maharashtra.gov.in](https://maharashtra.gov.in/Site/1603/Government-Decisions) (Cabinet Decisions), their PDFs,
 and their copies on HuggingFace (`Orgpedia/mahcabdec`), the Wayback Machine and archive.org. The import part follows
-`IMPORT_SPEC.md` (0.4); this repository's own decisions are in `SPEC.md`; the site is described in
-`import/README.md`. The import package is `mahcabdec_import`, its command `mahcabdec-import`.
+`import.md` 1.1 (orgpedia/doc, `specs/import.md`); this repository's own decisions are in `SPEC.md`; the site is
+described in `import/README.md`. The import package and its command are `mahcabdec_import`.
 
 ## Running
 
 ```
-make install     # uv sync
+make install            # uv sync
 make test
-cp .env.example .env   # archive.org keys, for `make wayback` (Save Page Now) and `make archive`
+cp .env.example .env    # archive.org keys (Save Page Now and archive.org), HF_TOKEN
 
-make update            # crawl (stops at known pages) register download pdfinfo wayback check
-make archive           # archive.org items: at most 55 until the collection exists (SPEC.md C5)
-make crawl FULL=1      # every page, English then Marathi (about 80 pages, ~3 minutes)
+make import             # the dataset's listing; hfinfos set from it
+make crawl              # the listing, English then Marathi (stops at known pages; FULL=1 every page), then register
+make download           # the files not here nor on the dataset, each checked as it comes; then pdfinfo
+make publish            # push_hf, push_wayback, push_archive (at most 55 items until the collection exists, SPEC.md C5)
+make daily              # crawl, download, publish, check, status over the last 7 days (weekly: 60 days)
+make backfill WHAT=crawl|download|wayback|archive
 ```
 
-Each program runs alone too (`make download MAX=5`, `uv run mahcabdec-import pdfinfo --force`). Variables:
-`SINCE=`/`DAYS=` (the window), `MAX=`, `BUDGET=`, `MAX_ATTEMPTS=` (this run's limit of tries), `DRY_RUN=1`.
+Each step runs alone too (`make push_wayback MAX=5`, `uv run mahcabdec_import pdfinfo --force`); `make help` lists
+them. Variables: `SINCE=`/`DAYS=` (the window), `MAX=`, `BUDGET=`, `MAX_ATTEMPTS=` (this run's limit of tries),
+`DRY_RUN=1`.
 The limits of tries, pauses and the rest are in `import/config/settings.yml`, each with its comment.
+
+## Status
+
+<!-- status: written by `make status` -->
+
+As of 2026-12-08T11:55:34Z.
+
+| year | decisions | downloaded | on the dataset | on the Wayback Machine | on archive.org | download failed | Wayback pending |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 2009 | 3 | 3 | 3 | 3 | 0 | 0 | 0 |
+| 2010 | 24 | 24 | 24 | 23 | 0 | 0 | 0 |
+| 2011 | 27 | 27 | 27 | 26 | 0 | 0 | 1 |
+| 2012 | 31 | 27 | 27 | 27 | 0 | 4 | 2 |
+| 2013 | 29 | 29 | 29 | 29 | 0 | 0 | 0 |
+| 2014 | 43 | 43 | 43 | 43 | 0 | 0 | 0 |
+| 2015 | 35 | 35 | 35 | 35 | 0 | 0 | 0 |
+| 2016 | 37 | 37 | 37 | 37 | 0 | 0 | 0 |
+| 2017 | 33 | 33 | 33 | 32 | 0 | 0 | 1 |
+| 2018 | 37 | 37 | 37 | 37 | 0 | 0 | 0 |
+| 2019 | 35 | 35 | 35 | 35 | 0 | 0 | 0 |
+| 2020 | 36 | 36 | 36 | 36 | 0 | 0 | 0 |
+| 2021 | 42 | 42 | 42 | 42 | 0 | 0 | 0 |
+| 2022 | 36 | 36 | 36 | 36 | 0 | 0 | 0 |
+| 2023 | 25 | 25 | 25 | 25 | 0 | 0 | 0 |
+| 2024 | 31 | 31 | 31 | 31 | 0 | 0 | 0 |
+| 2025 | 47 | 47 | 47 | 47 | 11 | 0 | 0 |
+| 2026 | 45 | 45 | 45 | 8 | 44 | 0 | 14 |
+| **all** | **596** | **592** | **592** | **552** | **55** | **4** | **18** |
+
+<!-- /status -->

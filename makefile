@@ -1,3 +1,3 @@
 .DEFAULT_GOAL := help
 
-include import/import.mk
+include import/makefile

@@ -3,16 +3,17 @@ name = "mahcabdec"
 version = "0.2.0"
 description = "The Maharashtra cabinet decisions: the listing on maharashtra.gov.in, the PDFs, and their copies on HuggingFace, archive.org and the Wayback Machine."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 dependencies = [
     "beautifulsoup4>=4.12",
+    "huggingface-hub>=2.6",  # the `hf` command line (`hf datasets ls -R --json`), used only by the makefile (import.md §I6)
     "internetarchive>=5.0",
     "pypdfium2>=5.0",
     "pyyaml>=6.0",
 ]
 
 [project.scripts]
-mahcabdec-import = "mahcabdec_import.cli:main"
+mahcabdec_import = "mahcabdec_import.cli:main"
 
 [dependency-groups]
 dev = [

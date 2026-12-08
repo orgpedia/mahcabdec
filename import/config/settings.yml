@@ -1,12 +1,12 @@
-# Settings a person changes. Read by every program (IMPORT_SPEC.md §I2, §I7 rule 9).
+# Settings a person changes. Read by every program; the shape of doc/specs/import.md 1.1 §I7d (§I7 rule 9).
 # Each value says what it counts, what happens at its limit, and how to change it for one run only.
 
 # --- The repository's shape (set once; changing either moves every path, here and on the dataset) -------------
-# The cabinet decisions are filed under no domain (IMPORT_SPEC.md §I2a): import/pdfs/<YYYY-MM>/<key>.pdf,
+# The cabinet decisions are filed under no domain (import.md §I2a): import/pdfs/<YYYY-MM>/<key>.pdf,
 # import/infos/<kind>/<YYYY>.jsonl. `DOMAIN=` is refused.
 domains: none
 # 596 PDFs on December 2, 2026, far under HuggingFace's advice: one file a PDF on the dataset,
-# pdfs/<YYYY-MM>/<key>.pdf (IMPORT_SPEC.md §I7c).
+# pdfs/<YYYY-MM>/<key>.pdf (import.md §I7c).
 layout: files
 dataset: Orgpedia/mahcabdec       # HuggingFace, reached only through `hf` in the makefile
 
@@ -58,8 +58,9 @@ timeout_seconds: 60
 # --- The crawl -------------------------------------------------------------------------------------------------
 # Without FULL=1, the crawl stops after this many pages in a row with no decision new to that language
 # (0: never). `max_pages` is a guard: the listing had 40 pages on December 2, 2026.
-stop_known: 2
-max_pages: 200
+crawl:
+  stop_known: 2
+  max_pages: 200
 
 # --- Windows ---------------------------------------------------------------------------------------------------
 # The daily job's window, in days (DAYS=); the weekly job's. Runs by hand give their own with SINCE=YYYY-MM-DD.
@@ -74,31 +75,35 @@ wayback:
 
 # --- archive.org -----------------------------------------------------------------------------------------------
 archive:
+  # false: no item made, no item changed (another repository still uploads these decisions). `make push_archive`
+  # then does nothing.
+  enabled: true
   identifier_prefix: in.gov.maharashtra.cabinet.   # the item is <prefix><record_key>
   # No collection of our own yet: items go to `default_collection`, and at most `max_items_without_collection`
   # are made. Once archive.org makes the collection, set `collection` here: new items go there, and the items made
-  # before are moved into it by the next `make archive`.
+  # before are moved into it by the next `make push_archive`.
   collection: null
   default_collection: opensource
   max_items_without_collection: 55
   pause_seconds: [2, 5]
 
 # --- Jobs ------------------------------------------------------------------------------------------------------
-# GitHub Actions artifacts that carry the PDFs between jobs (IMPORT_SPEC.md §I7b) are deleted as soon as their PDFs
-# are on the dataset and archive.org; this is only the safety net, in days, if a deletion is missed. No job yet.
+# Days a GitHub Actions artifact carrying the files between jobs is kept (import.md §I7b): two weekends to fix a
+# failed night. Artifacts expire; nothing deletes them. No job yet.
 artifact_retention_days: 14
 
-# --- Fonts -----------------------------------------------------------------------------------------------------
+# --- pdfinfo ----------------------------------------------------------------------------------------------------
 # Font families with an old 8-bit (pre-Unicode) encoding: their text extracts as wrong letters, so a PDF set in one
 # needs OCR or a converter. `check` matches each pdfinfo font name against these, case ignored and the subset
 # prefix (`ABCDEE+`) dropped; a name matches when it starts with an entry. Copied from mahgetNewGRs3; add a family
 # when a decision shows one.
-legacy_fonts:
-  - "DV-TT"            # C-DAC's DV-TT family (DV-TTSurekh, DV-TTYogesh...): 8-bit TrueType
-  - "Kruti Dev"
-  - "Shivaji"
-  - "Shree-Dev"
-  - "Akruti"
-  - "APS-DV"
-  - "Chanakya"
-  - "Walkman-Chanakya"
+pdfinfo:
+  legacy_fonts:
+    - "DV-TT"            # C-DAC's DV-TT family (DV-TTSurekh, DV-TTYogesh...): 8-bit TrueType
+    - "Kruti Dev"
+    - "Shivaji"
+    - "Shree-Dev"
+    - "Akruti"
+    - "APS-DV"
+    - "Chanakya"
+    - "Walkman-Chanakya"

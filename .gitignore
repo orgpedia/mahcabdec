@@ -1,4 +1,4 @@
-# data: the PDFs never in git, the rest made again (IMPORT_SPEC.md §I5); import/infos/ is in git
+# data: the PDFs never in git, the rest made again (import.md §I5); import/infos/ is in git
 /import/pdfs/
 /import/crawl/
 /import/logs/

@@ -1,5 +1,5 @@
-"""``mahcabdec-import <program> [options]``: one subcommand a program (IMPORT_SPEC.md §I6). Run from the
-repository's top."""
+"""``mahcabdec_import <program> [options]``: one subcommand a program, named as its make target (import.md 1.1 §I6).
+Run from the repository's top."""
 
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ def _window(args) -> str:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="mahcabdec-import", description=__doc__)
+    parser = argparse.ArgumentParser(prog="mahcabdec_import", description=__doc__)
     parser.add_argument("--import-dir", default="import", type=Path, help="the import part's folder")
     sub = parser.add_subparsers(dest="program", required=True)
 
@@ -51,20 +51,33 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("register", help="a crawl's rows into the infos and import/pdfs.txt")
     p.add_argument("--run-id", help="the crawl to register (default: the newest)")
 
-    common(sub.add_parser("download", help="the PDFs not yet here, a try a decision a day, newest first"))
-    p = sub.add_parser("pdfinfo", help="every PDF downloaded measured (pypdfium2): valid, empty or corrupt")
+    common(sub.add_parser("download", help="the files not yet here, a try a decision a day, each checked as it comes"))
+    p = sub.add_parser("pdfinfo", help="every PDF downloaded measured (pypdfium2); decides nothing")
     p.add_argument("--since", default="")
     p.add_argument("--days", type=int, default=0)
     p.add_argument("--max", type=int, default=0)
     p.add_argument("--budget", type=float, default=0)
     p.add_argument("--force", action="store_true", help="measure again PDFs already measured")
-    common(sub.add_parser("wayback", help="Wayback copies of the PDFs' URLs"), window=False)
-    common(sub.add_parser("archive", help="archive.org items (at most 55 before the collection exists)"), window=False)
+    common(sub.add_parser("push_wayback", help="Wayback copies of the files' URLs"), window=False)
+    p = sub.add_parser("push_archive", help="archive.org items (at most 55 before the collection exists)")
+    common(p, window=False)
+    p.add_argument("--list-needed", action="store_true",
+                   help="only print the dataset's paths of the files to bring from it first (for hf download)")
+    common(sub.add_parser("archive_metadata", help="archive.org items' details written again where they changed"),
+           window=False)
+
+    p = sub.add_parser("push_hf", help="the valid files not yet on the dataset into its local copy, for hf upload")
+    p.add_argument("--crawl-zips-needed", action="store_true",
+                   help="only print the month zips of crawl/ to bring from the dataset first (for hf download)")
+    p = sub.add_parser("hfinfo", help="hfinfos from the dataset's listing (after make import or the upload)")
+    p.add_argument("--remove-pushed", action="store_true", help="remove from import/pdfs the PDFs on the dataset")
 
     p = sub.add_parser("check", help="the infos checked; a report in import/logs/")
     p.add_argument("--report", type=Path)
+    sub.add_parser("status", help="the counts by year, into README.md")
 
-    sub.add_parser("convert_0_4", help="(once) the records and PDFs of IMPORT_SPEC 0.1 brought to 0.4")
+    sub.add_parser("to_import_1_1", help="(once) the infos and files of import.md 0.4 brought to 1.1")
+    sub.add_parser("convert_0_4", help="(once) the records and PDFs of import.md 0.1 brought to 0.4")
 
     args = parser.parse_args(argv)
     settings = settings_lib.load(args.import_dir)
@@ -86,12 +99,34 @@ def main(argv: list[str] | None = None) -> int:
     elif args.program == "pdfinfo":
         from mahcabdec_import import pdfinfo
         _print_counts("pdfinfo", pdfinfo.run(paths, _window(args), args.max, args.budget, args.force))
-    elif args.program == "wayback":
-        from mahcabdec_import import wayback
-        _print_counts("wayback", wayback.run(paths, settings, args.max, args.budget, args.max_attempts, args.dry_run))
-    elif args.program == "archive":
-        from mahcabdec_import import archive
-        _print_counts("archive", archive.run(paths, settings, args.max, args.budget, args.max_attempts, args.dry_run))
+    elif args.program == "push_wayback":
+        from mahcabdec_import import push_wayback
+        _print_counts("push_wayback", push_wayback.run(paths, settings, args.max, args.budget, args.max_attempts,
+                                                       args.dry_run))
+    elif args.program == "push_archive" and args.list_needed:
+        from mahcabdec_import import push_archive
+        for needed in push_archive.needed_from_dataset(paths, settings):  # nothing printed when none is needed
+            print(needed)
+    elif args.program in ("push_archive", "archive_metadata"):
+        from mahcabdec_import import push_archive
+        _print_counts(args.program, push_archive.run(paths, settings, args.max, args.budget, args.max_attempts,
+                                                     args.dry_run, metadata_only=args.program == "archive_metadata"))
+    elif args.program == "push_hf":
+        from mahcabdec_import import push_hf
+        if args.crawl_zips_needed:
+            for needed in push_hf.crawl_zips_needed(paths):
+                print(needed)
+        else:
+            _print_counts("push_hf", push_hf.run(paths))
+    elif args.program == "hfinfo":
+        from mahcabdec_import import hfinfo
+        _print_counts("hfinfo", hfinfo.run(paths, args.remove_pushed))
+    elif args.program == "status":
+        from mahcabdec_import import status
+        print(status.run(paths))
+    elif args.program == "to_import_1_1":
+        from mahcabdec_import.onetime import to_import_1_1
+        _print_counts("to_import_1_1", to_import_1_1.run(paths))
     elif args.program == "convert_0_4":
         from mahcabdec_import.onetime import convert_0_4
         _print_counts("convert_0_4", convert_0_4.run(paths))

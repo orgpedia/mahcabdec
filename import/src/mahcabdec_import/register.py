@@ -1,9 +1,12 @@
-"""``make register``: a crawl's rows into urlinfos, a line in every other kind, and ``import/pdfs.txt``.
+"""``make register`` (a step of ``make crawl``): a crawl's rows into urlinfos, and ``import/pdfs.txt``. It writes
+urlinfos only (import.md 1.1 §I3: one writer a kind; no line in another kind means ``not_attempted``).
 
 A decision is its PDF's URL: the English and Marathi rows of one URL are one decision, with ``title_en`` and
 ``title_mr``. A new URL gets its ``record_key``: ``DDMMYYYY-n``, the listed date and a number from 1 for the
-decisions of that date, given oldest first (in the listing's order, bottom up) and never changed. The key and the
-year it is filed under are set once; a listed date that changes later is reported, not followed.
+decisions of that date, given oldest first (in the listing's order, bottom up) and never changed. Its
+``record_date`` is the listed date when first seen (decision C2), set once: it files the decision, so its files never
+move. ``listed_date`` follows the site; a later change is counted. ``first_seen_utc`` and ``last_seen_utc`` are the
+times the listing pages that showed it were fetched (§I4a).
 
 ``import/pdfs.txt`` lists the decisions to download: ``<YYYY-MM>/<record_key>`` a line, newest first (§I2: the
 domain level is left out, the repository has none).
@@ -16,7 +19,8 @@ import re
 from collections import Counter
 from pathlib import Path
 
-from mahcabdec_import.lib.infos import STATUS_KINDS, UNKNOWN, InfoStore, new_status_row, now_utc, partition_year
+from mahcabdec_import.lib.filecheck import ext_of
+from mahcabdec_import.lib.infos import UNKNOWN, InfoStore, now_utc, partition_year
 from mahcabdec_import.lib.paths import Paths
 from mahcabdec_import.parse import title_facts
 
@@ -45,6 +49,11 @@ def key_stem(listed_date: str) -> str:
     return f"{day}{month}{year}"
 
 
+def seen_at(row: dict) -> str:
+    """When the listing page that showed a row was fetched (a crawl before 1.1 kept only its day)."""
+    return row.get("fetched_at_utc") or row["crawl_date"]
+
+
 def next_key(stem: str, taken: set[str]) -> str:
     numbers = [int(m.group(2)) for k in taken if (m := KEY_RE.match(k)) and m.group(1) == stem]
     return f"{stem}-{max(numbers, default=0) + 1}"
@@ -56,9 +65,10 @@ def write_pdfs_txt(store: InfoStore, paths: Paths) -> int:
     for key, url in store.rows["urlinfos"].items():
         if store.get("hfinfos", key)["status"] == "success":
             continue
-        if store.get("downloadinfos", key)["status"] == "success" and paths.pdf(url["listed_date"], key).exists():
+        dl = store.get("downloadinfos", key)
+        if dl["status"] == "success" and paths.pdf(url["record_date"], key, ext=ext_of(dl)).exists():
             continue
-        lines.append((url["listed_date"], key, paths.pdfs_txt_line(url["listed_date"], key)))
+        lines.append((url["record_date"], key, paths.pdfs_txt_line(url["record_date"], key)))
     lines.sort(reverse=True)
     paths.pdfs_txt.parent.mkdir(parents=True, exist_ok=True)
     paths.pdfs_txt.write_text("".join(f"{line}\n" for _, _, line in lines), encoding="utf-8")
@@ -105,15 +115,15 @@ def run(paths: Paths, run_id: str | None = None) -> Counter:
                 "listed_date": listed_date,
                 **title_facts(en and en["title"], mr and mr["title"]),
                 "size_listed": base["size_listed"],
-                "first_seen_crawl_date": base["crawl_date"],
-                "last_seen_crawl_date": base["crawl_date"],
+                "record_date": listed_date,
+                "listed": True,
+                "first_seen_utc": seen_at(base),
+                "last_seen_utc": seen_at(base),
                 "first_seen_run": base["run_id"],
                 "created_at_utc": ts,
                 "updated_at_utc": ts,
             }
             store.put("urlinfos", urlinfo, partition_year(listed_date))
-            for kind in STATUS_KINDS:
-                store.put(kind, new_status_row(key, updated_at_utc=ts))
             by_url[url] = key
             counts["new decisions"] += 1
             if not listed_date:
@@ -136,10 +146,11 @@ def run(paths: Paths, run_id: str | None = None) -> Counter:
                 if not urlinfo.get("title_date") and not urlinfo.get("meeting_nos"):
                     urlinfo.update(title_facts(urlinfo.get("title_en"), urlinfo.get("title_mr")))
         if base["listed_date"] != urlinfo["listed_date"]:
-            counts["listed date changed (key and year kept)"] += 1
-            urlinfo["listed_date_now"] = base["listed_date"]
-        if base["crawl_date"] > (urlinfo.get("last_seen_crawl_date") or ""):
-            urlinfo["last_seen_crawl_date"] = base["crawl_date"]
+            counts["listed date changed (record_date, key and files kept)"] += 1
+            urlinfo["listed_date"] = base["listed_date"]
+        if seen_at(base) > (urlinfo.get("last_seen_utc") or ""):
+            urlinfo["last_seen_utc"] = seen_at(base)
+        urlinfo["listed"] = True
         if urlinfo != store.get("urlinfos", key):
             urlinfo["updated_at_utc"] = ts
             store.put("urlinfos", urlinfo)

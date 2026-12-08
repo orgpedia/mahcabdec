@@ -1,4 +1,4 @@
-"""``make convert_0_4`` (once): the records and PDFs of IMPORT_SPEC.md 0.1 brought to 0.4.
+"""``make convert_0_4`` (once): the records and PDFs of import.md 0.1 brought to 0.4.
 
 * **No domain level** (§I2a, ``domains: none``): ``import/pdfs/cabinet/<YYYY-MM>/`` → ``import/pdfs/<YYYY-MM>/``,
   ``import/infos/cabinet/<kind>/`` → ``import/infos/<kind>/``; urlinfos' ``domain_code`` dropped.

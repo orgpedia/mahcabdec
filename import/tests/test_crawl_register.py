@@ -45,8 +45,11 @@ def test_register_merges_languages_and_keys_without_a_domain(paths, settings, si
     assert "domain_code" not in first and store.where["25112026-1"] == ("", "2026")
     old = store.get("urlinfos", "12012009-1")
     assert old["title_en"] == "Cabinet Decision (12.01.2009)" and old["title_mr"] == ""
-    for kind in STATUS_KINDS:
-        assert store.get(kind, "25112026-1")["status"] == "not_attempted"
+    assert first["record_date"] == "2026-11-25" and first["listed"] is True
+    assert first["first_seen_utc"].endswith("Z") and first["first_seen_utc"] == first["last_seen_utc"]
+    for kind in STATUS_KINDS:  # register writes urlinfos only; no line means not_attempted
+        assert not store.has(kind, "25112026-1") and store.get(kind, "25112026-1")["status"] == "not_attempted"
+        assert not (paths.infos / kind).exists()
     lines = paths.pdfs_txt.read_text().splitlines()
     assert len(lines) == 26 and lines[0] == "2026-11/25112026-1" and lines[-1] == "2009-01/12012009-1"
     assert (paths.infos / "urlinfos" / "2009.jsonl").exists()

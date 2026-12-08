@@ -1,4 +1,4 @@
-"""``make wayback``: a Wayback Machine copy of every decision's PDF URL; waybackinfos.
+"""``make push_wayback``: a Wayback Machine copy of every decision's file URL; waybackinfos (import.md 1.1 §I6).
 
 For each decision without a copy, fewer than ``wayback_attempts`` tries (settings.yml) and not tried today, newest
 first:
@@ -108,12 +108,15 @@ def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: floa
     store = InfoStore(paths.infos, paths).load(kinds=("urlinfos", "waybackinfos"))
     now = now_utc()
     pending, todo = [], []
-    for key, row in store.rows["waybackinfos"].items():
+    for key in store.rows["urlinfos"]:
+        row = store.get("waybackinfos", key)  # no line yet: not_attempted
+        if store.get("urlinfos", key).get("version_of"):
+            continue  # an earlier version: the URL now serves the newer file (§I4)
         if row["status"] == "pending" and row.get("job_id"):
             pending.append(key)
         elif row["status"] != "success" and may_try(row, limit, now):
             todo.append(key)
-    todo.sort(key=lambda k: (store.get("urlinfos", k)["listed_date"], k), reverse=True)
+    todo.sort(key=lambda k: (store.get("urlinfos", k)["record_date"], k), reverse=True)
     if max_records:
         todo = todo[:max_records]
     counts: Counter = Counter(pending=len(pending), selected=len(todo))

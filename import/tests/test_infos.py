@@ -18,7 +18,7 @@ def test_dates():
 def test_paths_without_domains(tmp_path):
     p = Paths(tmp_path, with_domains=False)
     assert p.pdf("2026-11-25", "25112026-1") == tmp_path / "pdfs" / "2026-11" / "25112026-1.pdf"
-    assert p.invalid_pdf("2026-11-25", "k").name == "k.invalid.pdf"
+    assert p.pdf("2026-11-25", "k", ext="jpg").name == "k.jpg"
     assert p.pdfs_txt_line("2026-11-25", "25112026-1") == "2026-11/25112026-1"
     assert p.dataset_pdf("2026-11-25", "25112026-1") == "pdfs/2026-11/25112026-1.pdf"
     assert p.info_file(tmp_path, "", "urlinfos", "2026") == tmp_path / "urlinfos" / "2026.jsonl"

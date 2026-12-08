@@ -1,16 +1,16 @@
-"""``make download``: the PDFs neither on the dataset nor here, from the site, a try a decision a day
-(IMPORT_SPEC.md §I7 rules 1 to 4). Adapted from mahgetNewGRs3's ``download``.
+"""``make download``: the files neither on the dataset nor here, from the site, a try a decision a day
+(import.md 1.1 §I7 rules 1 to 4). Adapted from mahgetNewGRs3's ``download``.
 
-A decision is fetched when it is not on the dataset, has no PDF here, has had fewer tries than
+A decision is fetched when it is not on the dataset, has no valid file here, has had fewer tries than
 ``download_attempts`` (settings.yml; ``--max-attempts`` for one run) and was not tried today. Newest first.
 
 A try: a random pause (``pause_seconds``), the URL as listed; if that fails, one second go after
 ``second_go_pause_seconds``. Every try counts, whatever its outcome, and a failed decision waits for the next day.
-Then a first look at the bytes: 0 bytes is ``empty``, bytes not starting ``%PDF-`` are ``corrupt``; either is a
-failed try, kept as ``<record_key>.invalid.pdf`` for archive.org. Otherwise the file is saved as
-``<record_key>.pdf`` (through ``.part``) and ``pdfinfo`` decides whether it is valid. Recorded: ``http_status``,
-``size``, ``sha1`` (base32), ``last_modified`` and ``etag`` as the server gave them. Infos saved every 50; the run
-stops when the site fails ``circuit_breaker`` times in a row.
+**Each file is checked as it comes** (``lib/filecheck.py``, §I4a): its type from its first bytes, then opened by
+type: ``valid``, ``empty`` or ``corrupt``, recorded as ``pdf_check`` with ``format``, ``size`` and ``sha1``
+(base32). Only a valid file is kept, as ``<record_key>.<ext>`` (through ``.part``); an empty or corrupt one is not
+kept, and is a failed try. Also recorded: ``http_status``, and ``last_modified`` and ``etag`` as the server gave
+them. Infos saved every 50; the run stops when the site fails ``circuit_breaker`` times in a row.
 """
 
 from __future__ import annotations
@@ -18,6 +18,7 @@ from __future__ import annotations
 import time
 from collections import Counter
 
+from mahcabdec_import.lib.filecheck import check as check_file, ext_of
 from mahcabdec_import.lib.hashes import sha1_b32_bytes
 from mahcabdec_import.lib.http import Client, publisher_client
 from mahcabdec_import.lib.infos import InfoStore, may_try, next_day_utc, now_utc
@@ -28,30 +29,21 @@ SAVE_EVERY = 50
 SOURCE = "maharashtra.gov.in"
 
 
-def first_look(content: bytes) -> str:
-    """'empty', 'corrupt', or '' (a PDF by its first bytes; pdfinfo decides whether it is valid)."""
-    if len(content) == 0:
-        return "empty"
-    if content[:5] != b"%PDF-":
-        return "corrupt"
-    return ""
-
-
 def select(store: InfoStore, paths: Paths, since: str, limit: int, now: str | None = None) -> list[str]:
     now = now or now_utc()
     chosen = []
     for key, url in store.rows["urlinfos"].items():
-        if (url.get("listed_date") or "") < since:
+        if (url.get("record_date") or "") < since:
             continue
         if store.get("hfinfos", key)["status"] == "success":
             continue
         dl = store.get("downloadinfos", key)
-        if dl["status"] == "success" and paths.pdf(url["listed_date"], key).exists():
+        if dl["status"] == "success" and paths.pdf(url["record_date"], key, ext=ext_of(dl)).exists():
             continue
         if not may_try(dl, limit, now):
             continue
         chosen.append(key)
-    chosen.sort(key=lambda k: (store.get("urlinfos", k)["listed_date"], k), reverse=True)
+    chosen.sort(key=lambda k: (store.get("urlinfos", k)["record_date"], k), reverse=True)
     return chosen
 
 
@@ -88,31 +80,34 @@ def run(paths: Paths, settings: dict, since: str = "", max_records: int = 0, bud
                   next_attempt_after_utc=None, updated_at_utc=ts, source=SOURCE)
         dl.pop("sha256", None)
         content = response.body if response.ok else None
-        problem = first_look(content) if content is not None else ""
+        pdf_check, fmt = check_file(content) if content is not None else ("", "")
         if content is not None:
-            dl.update(size=len(content), sha1=sha1_b32_bytes(content), downloaded_at_utc=ts,
+            dl.update(size=len(content), sha1=sha1_b32_bytes(content), downloaded_at_utc=ts, pdf_check=pdf_check,
                       last_modified=response.headers.get("last-modified", ""), etag=response.headers.get("etag", ""))
-            target = (paths.invalid_pdf if problem else paths.pdf)(url["listed_date"], key)
+            dl.pop("format", None)
+        if pdf_check == "valid":
+            if fmt != "pdf":
+                dl["format"] = fmt
+            target = paths.pdf(url["record_date"], key, ext=fmt)
             target.parent.mkdir(parents=True, exist_ok=True)
             part = target.with_name(target.name + ".part")
             part.write_bytes(content)
             part.replace(target)
-        if content is not None and not problem:
-            dl.update(status="success", error="", pdf_check=None)
+            dl.update(status="success", error="")
             counts["downloaded"] += 1
+            if fmt != "pdf":
+                counts[f"downloaded: {fmt}"] += 1
             failures_in_a_row = 0
-            outcome = f"ok {len(content) // 1024} KB"
+            outcome = f"ok {fmt} {len(content) // 1024} KB"
         else:
-            error = problem or response.error or f"http {response.status}"
-            if problem:
-                dl["pdf_check"] = problem
+            error = pdf_check or response.error or f"http {response.status}"
             dl.update(status="failed", error=error, next_attempt_after_utc=next_day_utc())
             counts["failed"] += 1
             counts[f"failed: {error[:40]}"] += 1
             failures_in_a_row = 0 if response.status in (200, 404) else failures_in_a_row + 1
             outcome = f"failed: {error}"
         store.put("downloadinfos", dl)
-        print(f"[{done}/{len(keys)}] {url['listed_date']} {key}: {outcome} (try {dl['attempts']} of {limit})",
+        print(f"[{done}/{len(keys)}] {url['record_date']} {key}: {outcome} (try {dl['attempts']} of {limit})",
               flush=True)
         if done % SAVE_EVERY == 0:
             store.save()

@@ -62,8 +62,8 @@ def crawl_language(client: Client, settings: dict, lang: str, out_dir: Path, kno
     if switched.status is None or switched.status >= 400:
         summary["stopped"] = f"the language could not be set: {switched.error}"
         return summary
-    stop_known = 0 if full else int(settings.get("stop_known") or 0)
-    max_pages = max_pages or int(settings.get("max_pages") or 0)
+    stop_known = 0 if full else int(settings["crawl"].get("stop_known") or 0)
+    max_pages = max_pages or int(settings["crawl"].get("max_pages") or 0)
     url, page, known_streak, previous_first = listing_url(settings), 1, 0, None
     crawl_date = datetime.now(timezone.utc).date().isoformat()
     while True:
@@ -71,6 +71,7 @@ def crawl_language(client: Client, settings: dict, lang: str, out_dir: Path, kno
         if not response.ok:
             summary["stopped"] = f"page {page} failed: {response.error or response.status}"
             break
+        fetched_at_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")  # import.md 1.1 §I4a
         (out_dir / f"page-{page:03d}.html").write_bytes(response.body)
         parsed = parse_listing(response.body, url)
         if parsed["language"] != lang:
@@ -85,7 +86,8 @@ def crawl_language(client: Client, settings: dict, lang: str, out_dir: Path, kno
             break
         previous_first = rows[0]["source_url"]
         for row in rows:
-            row.update(language=lang, page=page, page_url=url, run_id=run_id, crawl_date=crawl_date)
+            row.update(language=lang, page=page, page_url=url, run_id=run_id, crawl_date=crawl_date,
+                       fetched_at_utc=fetched_at_utc)
         _append_jsonl(out_dir / "rows.jsonl", rows)
         new = sum(1 for row in rows if row["source_url"] not in known)
         summary["pages"], summary["rows"], summary["new"] = page, summary["rows"] + len(rows), summary["new"] + new
