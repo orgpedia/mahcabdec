@@ -323,7 +323,7 @@ def record_key(file: GovFile) -> str:
 
 # ---------------------------------------------------------------- the roles
 
-@task(name="cabinet_tagger", version=8, tool="tagger", writes=["annotations"])
+@task(name="cabinet_tagger", version=9, tool="tagger", writes=["annotations"])
 def cabinet_tagger(file: GovFile, config: NoConfig, ctx: Context) -> GovFile:
   """The roles of the cover's blocks (masthead, index and its rows) and of each decision's (the meeting's date, the
   department with its codes, the subject, the body, the

@@ -54,5 +54,6 @@ def test_departments(name, codes):
 
 
 def test_odd_amounts():
+  assert [a.rupees for a in facts.amounts("५००/- रुपये प्रमाणे लाभ, १००/- रुपये वाढ")] == [500, 100]
   assert [a.rupees for a in facts.amounts("दर युनिटमागे १.५ रुपये")] == [1.5]
   assert [a.rupees for a in facts.amounts("वाटा ६ कोटी ७ लाख ६५ हजार ८०० कोटी रूपये असेल")] == [None]
