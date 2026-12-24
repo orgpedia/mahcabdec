@@ -25,7 +25,7 @@ def settings():
 
 @pytest.fixture
 def paths(tmp_path, settings):
-    return Paths.from_settings(settings, tmp_path)
+    return Paths.from_settings(settings, tmp_path / "import")  # LFS/ is beside import/: a test's own
 
 
 def page(name: str) -> bytes:

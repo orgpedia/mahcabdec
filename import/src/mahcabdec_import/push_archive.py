@@ -3,7 +3,8 @@
 
 Nothing is done while ``archive.enabled`` is false. The item is ``<identifier_prefix><record_key>``
 (``in.gov.maharashtra.cabinet.25112026-1``), holding the file as ``<record_key>.<ext>`` and the decision's metadata: titles in both languages, date, meeting numbers, the source URL,
-``pdf_check``, and the Wayback URL when waybackinfo has one.
+``pdf_check``, the Wayback URL when waybackinfo has one, and its subjects: Cabinet Decisions (in English and
+Marathi), Maharashtra, and the ministry of the meeting's day with its chief minister (``MINISTRIES``).
 
 **Until archive.org makes our collection** (settings.yml ``archive.collection`` is null), items go to
 ``default_collection`` and at most ``max_items_without_collection`` (55) are made, newest first; then the run stops
@@ -11,7 +12,8 @@ and says so. Once ``collection`` is set, new items go there, and the items made 
 
 For each decision, fewer than ``archive_attempts`` tries and not tried today:
 
-1. **An item of ours that lacks something** the infos now have: the Wayback URL; the collection, once set; the
+1. **An item of ours that lacks something** the infos now have: the Wayback URL; the collection, once set; its
+   subjects, when ``MINISTRIES`` or ``subjects()`` change; the
    ``pdf_check`` of its file (items made before it was recorded); or **a good PDF in place of an empty or corrupt
    one** (uploaded into the same item under the same name; ``pdf_replaced_at_utc``).
 2. **No item yet:** looked up first (an item that exists is only recorded, ``found_existing: true``, and not counted
@@ -27,6 +29,7 @@ own tries.
 
 from __future__ import annotations
 
+import bisect
 import os
 import random
 import time
@@ -75,6 +78,41 @@ def target_collection(settings: dict) -> str:
     return settings["archive"].get("collection") or settings["archive"]["default_collection"]
 
 
+# The governments of Maharashtra, by the day each was sworn in (checked December 8, 2026; Wikipedia's names, with
+# the chief minister's full name: "Third Devendra Fadnavis ministry" for its "Third Fadnavis ministry").
+# A government holds office until the next is sworn in, its caretaker days included. Add a line when a new ministry
+# is sworn in; `make archive_metadata` then sets the subjects of the items it changes.
+MINISTRIES = (
+    ("2008-12-08", "First Ashok Chavan ministry", "Ashok Chavan"),
+    ("2009-11-07", "Second Ashok Chavan ministry", "Ashok Chavan"),
+    ("2010-11-11", "Prithviraj Chavan ministry", "Prithviraj Chavan"),
+    ("2014-09-28", "President's rule", ""),
+    ("2014-10-31", "First Devendra Fadnavis ministry", "Devendra Fadnavis"),
+    ("2019-11-12", "President's rule", ""),
+    ("2019-11-23", "Second Devendra Fadnavis ministry", "Devendra Fadnavis"),
+    ("2019-11-28", "Uddhav Thackeray ministry", "Uddhav Thackeray"),
+    ("2022-06-30", "Eknath Shinde ministry", "Eknath Shinde"),
+    ("2024-12-05", "Third Devendra Fadnavis ministry", "Devendra Fadnavis"),
+)
+_MINISTRY_STARTS = [start for start, _, _ in MINISTRIES]
+
+
+def ministry_of(day: str) -> tuple[str, str] | None:
+    """(the ministry, its chief minister) in office on a day 'YYYY-MM-DD'; None before the table."""
+    i = bisect.bisect_right(_MINISTRY_STARTS, day or "") - 1
+    return MINISTRIES[i][1:] if i >= 0 else None
+
+
+def subjects(url: dict) -> list[str]:
+    """The item's subjects: the listing's name in both languages, the state, and the ministry of the meeting's
+    day (the Subject's date, else the listed date) with its chief minister."""
+    out = ["Cabinet Decisions", "मंत्रिमंडळ निर्णय", "Maharashtra"]
+    found = ministry_of(url.get("title_date") or url["record_date"])
+    if found:
+        out.extend(name for name in found if name)
+    return out
+
+
 def metadata(settings: dict, url: dict, wayback_url: str | None, pdf_check: str) -> dict:
     pub = settings["publisher"]
     title = url.get("title_en") or url.get("title_mr") or f"{pub['name_en']} {url['record_date']}"
@@ -91,7 +129,7 @@ def metadata(settings: dict, url: dict, wayback_url: str | None, pdf_check: str)
         "title": title,
         "date": url["record_date"],
         "creator": "Government of Maharashtra",
-        "subject": ["Maharashtra", "Cabinet decisions", pub["name_mr"], "Government of Maharashtra"],
+        "subject": subjects(url),
         "description": "<br>".join(lines),
         "source": url["source_url"],
         "record_key": url["record_key"],
@@ -123,7 +161,7 @@ def is_refusal(exc: Exception) -> bool:
     return "unacceptable" in str(exc).lower()
 
 
-def needed_from_dataset(paths: Paths, settings: dict) -> list[str]:
+def needed_from_dataset(paths: Paths, settings: dict, since: str = "") -> list[str]:
     """The dataset's paths of the valid PDFs archive.org still needs that are neither here nor in the dataset's
     local copy (pushed, then removed here; or another machine): ``make push_archive`` fetches them with ``hf download``
     first (import.md §I7b: never from the publisher again). None while no new item may be made."""
@@ -135,6 +173,8 @@ def needed_from_dataset(paths: Paths, settings: dict) -> list[str]:
     if not conf.get("enabled", True):
         return []
     for key, url in sorted(store.rows["urlinfos"].items(), key=lambda kv: kv[1]["record_date"], reverse=True):
+        if since and (url.get("record_date") or "") < since:
+            continue
         row, dl = store.get("archiveinfos", key), store.get("downloadinfos", key)
         if store.get("hfinfos", key)["status"] != "success" or dl.get("pdf_check") != "valid":
             continue
@@ -153,7 +193,9 @@ def needed_from_dataset(paths: Paths, settings: dict) -> list[str]:
 
 
 def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: float = 0, max_attempts: int = 0,
-        dry_run: bool = False, ia=None, sleep=time.sleep, metadata_only: bool = False) -> Counter:
+        dry_run: bool = False, ia=None, sleep=time.sleep, metadata_only: bool = False, since: str = "") -> Counter:
+    """``since``: new items only for decisions of that date or later (``daily_archive``: the last days' sources);
+    the items to update are updated whatever their date."""
     conf = settings["archive"]
     if not conf.get("enabled", True):
         print("push_archive: archive.enabled is false in settings.yml: nothing done", flush=True)
@@ -184,6 +226,8 @@ def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: floa
             change["description"] = metadata(settings, url, wb, check or row.get("pdf_check") or "")["description"]
         if collection and row.get("collection") != collection:
             change["collection"] = collection
+        if row.get("subject") != subjects(url):
+            change["subject"] = subjects(url)
         return change, replace
 
     updates, new = [], []
@@ -195,7 +239,7 @@ def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: floa
             if not row.get("found_existing") and any(changes(key, row)):
                 updates.append(key)
             continue
-        if metadata_only:
+        if metadata_only or (since and (store.get("urlinfos", key)["record_date"] or "") < since):
             continue
         dl = store.get("downloadinfos", key)
         if file_here(paths, store.get("urlinfos", key), dl)[0]:
@@ -271,6 +315,8 @@ def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: floa
                 fields["wayback_url_added"] = True
             if "collection" in change:
                 fields["collection"] = collection
+            if "subject" in change or replace is not None:
+                fields["subject"] = subjects(url)
             done_ok(row, **fields)
             counts["updated"] += 1
         store.put("archiveinfos", row)
@@ -305,7 +351,8 @@ def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: floa
                 ts = now_utc()
                 done_ok(row, status="success", identifier=ident, found_existing=False,
                         url=f"https://archive.org/details/{ident}", collection=target_collection(settings),
-                        sha1=sha1_b32_file(path), pdf_check=check, wayback_url_added=bool(wb), uploaded_at_utc=ts)
+                        sha1=sha1_b32_file(path), pdf_check=check, wayback_url_added=bool(wb), uploaded_at_utc=ts,
+                        subject=subjects(url))
                 room -= 1
                 counts["made"] += 1
                 if check != "valid":
