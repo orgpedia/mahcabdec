@@ -26,6 +26,13 @@ them. Variables: `SINCE=`/`DAYS=` (the window), `MAX=`, `BUDGET=`, `MAX_ATTEMPTS
 `DRY_RUN=1`.
 The limits of tries, pauses and the rest are in `import/config/settings.yml`, each with its comment.
 
+## The flow
+
+`make pull_sources` brings the PDFs of the dataset; `make flow` makes a GovDoc file of each (`flow/build_doc_/`, one
+document a decision) and the decisions as JSON (`flow/extract_decisions_/`, its README has the format). It needs
+Tesseract with `script/Devanagari` for the pages whose fonts give no usable text. Nothing in it is paid. The code is
+`src/mahcabdec/`.
+
 ## Status
 
 <!-- status: written by `make status` -->

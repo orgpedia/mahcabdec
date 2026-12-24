@@ -1,0 +1,58 @@
+[
+  {
+    "doc_type": "mahcabdec_list",
+    "version": "1",
+    "description": "The cover of a PDF of Maharashtra cabinet decisions: the meeting's date and number, and the index of subjects and departments",
+    "role_labels": [
+      "mahcabdec:masthead",
+      "mahcabdec:index",
+      "mahcabdec:index_entry"
+    ],
+    "entity_categories": [],
+    "metadata": {}
+  },
+  {
+    "doc_type": "mahcabdec_decision",
+    "version": "1",
+    "description": "One decision of the Maharashtra cabinet (or an item of news given with them): its department, subject and text",
+    "parent_types": [
+      "mahcabdec_list"
+    ],
+    "role_labels": [
+      "mahcabdec:meeting_date",
+      "mahcabdec:department",
+      "mahcabdec:label",
+      "mahcabdec:kicker",
+      "mahcabdec:subject",
+      "mahcabdec:body",
+      "mahcabdec:amount"
+    ],
+    "entity_categories": [],
+    "metadata": {
+      "subject": {
+        "from": "mahcabdec:subject",
+        "type": "text",
+        "required": true
+      },
+      "departments": {
+        "from": "mahcabdec:department",
+        "type": "identifier",
+        "many": true
+      },
+      "meeting_date": {
+        "from": "mahcabdec:meeting_date",
+        "type": "date"
+      },
+      "dates": {
+        "from": "core:date",
+        "type": "date",
+        "many": true
+      },
+      "amounts": {
+        "from": "mahcabdec:amount",
+        "type": "amount",
+        "many": true
+      }
+    }
+  }
+]

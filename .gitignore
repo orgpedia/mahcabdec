@@ -7,6 +7,17 @@
 /LFS/
 *.part
 
+# the flow: links, free answers, logs and outputs, made again by `make flow` (orgpedia/doc specs/docflow.md §N27)
+/export/
+/flow/*/input/
+/flow/*/output/
+/flow/*/cache/
+/flow/*/logs/
+/flow/*/review/
+/flow/*/responses
+/flow/*/failed.txt
+/flow/*/held.txt
+
 # local settings and secrets
 .env
 

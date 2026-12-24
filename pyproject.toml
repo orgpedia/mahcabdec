@@ -10,10 +10,26 @@ dependencies = [
     "internetarchive>=5.0",
     "pypdfium2>=5.0",
     "pyyaml>=6.0",
+    # the flow (flow/, src/mahcabdec): GovDoc and docflow, orgpedia/doc
+    "govdoc",
+    "govdoc-flow[ocr,unipdf]",
+    "govdoc-studio",
+    "numpy>=2",
 ]
 
 [project.scripts]
 mahcabdec_import = "mahcabdec_import.cli:main"
+mahcabdec = "mahcabdec.cli:main"
+
+# the flow's own steps, as docflow tasks (docflow loads every module registered here)
+[project.entry-points."docflow.tasks"]
+mahcabdec = "mahcabdec.steps"
+
+[tool.uv.sources]
+# pinned by tag (docflow.md §N32); uv.lock records the commits
+govdoc = { git = "https://github.com/orgpedia/doc", tag = "v0.7.27", subdirectory = "packages/govdoc" }
+govdoc-flow = { git = "https://github.com/orgpedia/doc", tag = "v0.7.27", subdirectory = "packages/docflow" }
+govdoc-studio = { git = "https://github.com/orgpedia/doc", tag = "v0.7.27", subdirectory = "packages/studio" }
 
 [dependency-groups]
 dev = [
@@ -25,8 +41,8 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["import/src/mahcabdec_import"]
+packages = ["import/src/mahcabdec_import", "src/mahcabdec"]
 
 [tool.pytest.ini_options]
-testpaths = ["import/tests"]
-pythonpath = ["import/src"]
+testpaths = ["import/tests", "tests"]
+pythonpath = ["import/src", "src"]

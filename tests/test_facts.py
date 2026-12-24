@@ -1,0 +1,58 @@
+"""The rules that read money, posts, acts and places, on the press notes' own phrases."""
+
+import pytest
+
+from mahcabdec import departments, facts
+
+
+@pytest.mark.parametrize("text, rupees", [
+  ("यासाठी १ हजार २०६ कोटी ८९ लाख रुपये खर्च", 12_068_900_000),
+  ("१५ हजार कोटींच्या कर्जास", 150_000_000_000),
+  ("६८ कोटी ९३ लाख खर्चास तसेच", 689_300_000),
+  ("रु. ४५.३० कोटी इतका", 453_000_000),
+  ("साडेतीन लाख रुपये", 350_000),
+  ("६३ लाख ५० हजार एवढा आवर्ती खर्च", 6_350_000),
+  ("१,५०० रुपये", 1_500),
+  ("२३ हजार ४९८ रुपये", 23_498),
+])
+def test_amounts(text, rupees):
+  assert [a.rupees for a in facts.amounts(text)] == [rupees]
+
+
+@pytest.mark.parametrize("text", ["२ लाख शेतकरी", "२ कोटी नागरिकांना", "५० हजार हेक्टर क्षेत्र", "सन २०१५ मध्ये"])
+def test_not_money(text):
+  assert facts.amounts(text) == []
+
+
+def test_posts():
+  found = facts.posts("२२ शिक्षकीय आणि ३० शिक्षकेतर अशी ५२ पदे निर्माण करण्यास; एकूण ३३९ पदनिर्मितीस")
+  assert [p["count"] for p in found] == [52, 339]
+
+
+def test_acts():
+  assert facts.acts("महाराष्ट्र जमीन महसूल अधिनियम १९६६ च्या कलम ३८, महाराष्ट्र सहकारी संस्था अधिनियमात सुधारणा") == [
+    {"name": "महाराष्ट्र जमीन महसूल अधिनियम", "year": "1966"}, {"name": "महाराष्ट्र सहकारी संस्था अधिनियम"}]
+
+
+def test_districts():
+  assert facts.districts("पुण्यातील आणि औरंगाबादच्या पोलीस ठाण्यात") == ["Chhatrapati Sambhajinagar", "Pune"]
+
+
+def test_deciding():
+  text = "मुंबई, दि. ३ : राज्यात नवी योजना आहे. ही योजना राबविण्यास आज मान्यता देण्यात आली. पुढे काम होईल."
+  assert facts.deciding([text]) == ["ही योजना राबविण्यास आज मान्यता देण्यात आली."]
+
+
+@pytest.mark.parametrize("name, codes", [
+  ("(महसूल विभाग)", ["revenue"]), ("कृषि", ["agriculture"]), ("उच्च व तंत्रशिक्षण विभाग", ["higher_technical_education"]),
+  ("नगर विकास (२)", ["urban_development"]), ("१) वैद्यकीय शिक्षण", ["medical_education"]),
+  ("कृषी/ जलसंपदा", ["agriculture", "water_resources"]), ("-----०----- सामान्य प्रशासन विभाग", ["general_administration"]),
+  ("कृषी/मदत व पुनर्वसन", ["agriculture", "relief"]), ("राज्यात नवीन योजना राबविणार", []), ("पुणे विभाग :", []),
+])
+def test_departments(name, codes):
+  assert departments.find(name) == codes
+
+
+def test_odd_amounts():
+  assert [a.rupees for a in facts.amounts("दर युनिटमागे १.५ रुपये")] == [1.5]
+  assert [a.rupees for a in facts.amounts("वाटा ६ कोटी ७ लाख ६५ हजार ८०० कोटी रूपये असेल")] == [None]

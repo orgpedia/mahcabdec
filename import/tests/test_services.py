@@ -1,6 +1,7 @@
 """download, pdfinfo, push_wayback and push_archive, against fakes of the site, the Wayback Machine and archive.org."""
 
 import json
+import zlib
 
 import pypdfium2 as pdfium
 
@@ -12,6 +13,16 @@ from mahcabdec_import.lib.http import Response
 from mahcabdec_import.lib.infos import STATUS_KINDS, InfoStore, new_status_row
 
 BASE = "https://maharashtra.gov.in/Upload/PDF/"
+
+
+def make_png(width, height):
+    """A whole grey PNG: where Pillow is installed, the file check opens it."""
+    def chunk(kind, data):
+        return len(data).to_bytes(4, "big") + kind + data + zlib.crc32(kind + data).to_bytes(4, "big")
+    head = width.to_bytes(4, "big") + height.to_bytes(4, "big") + b"\x08\x00\x00\x00\x00"
+    rows = zlib.compress((b"\x00" + b"\x80" * width) * height)
+    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", head) + chunk(b"IDAT", rows) + chunk(b"IEND", b"")
+
 
 
 def make_pdf(path, pages=1):
@@ -101,7 +112,7 @@ def test_download_keeps_an_image_as_it_came(paths, settings):
     store = InfoStore(paths.infos, paths)
     _decision(store, "01022026-1", "2026-02-01")
     store.save()
-    png = b"\x89PNG\r\n\x1a\n" + b"\x00\x00\x00\rIHDR" + (10).to_bytes(4, "big") + (20).to_bytes(4, "big") + b"\x08" * 200
+    png = make_png(10, 20)
     download.run(paths, settings, client=FakeClient(lambda url, kw: Response(200, png, url)), sleep=lambda s: None)
     dl = InfoStore(paths.infos, paths).load().get("downloadinfos", "01022026-1")
     assert dl["status"] == "success" and dl["format"] == "png" and dl["pdf_check"] == "valid"

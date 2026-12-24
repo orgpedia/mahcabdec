@@ -1,0 +1,75 @@
+# Maharashtra cabinet decisions on GovDoc: the flow of the build_doc_ task (made by `docflow new`, kind: lists, reader: text-layer).
+# Paths are relative to this file: the PDFs are ../input/pdfs/, links to the domain's sources (make input).
+# Settings here are for the whole domain: nothing is set for one document. Mistakes are found by
+# checkers and fixed by a person in the reviewer (recorded as edits in ../conf/), not by
+# per-document settings. Difficult documents go in `exclude`, with a reason.
+# Outside data, pinned: the document profiles (src/data/profiles/<version>.json).
+# The task keeps its own files (orgpedia/doc specs/docflow.md §N27): output/, export/ (below), cache/, responses/.
+storage: {layout: task, export: ../../../export/build_doc_}
+data: {profiles: mahcabdec-1}
+
+# source file name -> reason
+exclude: {}
+
+flow:
+  - name: import
+    task: import_manifest
+    config: {paths: ["../input/pdfs/*/*.pdf"], portal: mahcabdec, publisher: Government of Maharashtra,
+             records: ["../input/infos/urlinfos/*.jsonl"], url_field: source_url,
+             record_map: {Title: title_en, "Title (Marathi)": title_mr, Date: record_date, Meetings: meeting_nos,
+                          Unique Code: record_key}}
+
+  # The text layer (unipdf): Unicode for Indian-language fonts, styles, what the PDF said as original_text. What it
+  # cannot give is read by Tesseract (free): the 8-bit DVB-TT fonts of 2009 to 2011, the DVOT-Surekh of 2011 and 2012
+  # with private codes, and the bold text of 2025 and 2026, drawn as shapes (src/mahcabdec/steps.py). No page is a scan.
+  # script/Devanagari reads Marathi better than mar+eng.
+  - name: text
+    task: cabinet_text
+    config: {languages: [script/Devanagari], junk: ocr}
+
+  # Devanagari words the reading got wrong, page by page.
+  - name: deva_check
+
+  # Lines that stop at a table's rules, then blocks in reading order with the tables among them
+  # (pdfplumber's finder; a scanned page has no rules, so its tables are found as text), then each
+  # table's cells. The three steps find the same tables: they share the settings (a YAML anchor).
+  - name: lines
+    task: ruled_lines
+    config: {settings: &rules {vertical_strategy: lines, horizontal_strategy: lines}}
+  - name: layout
+    task: cabinet_blocks
+    config:
+      settings: *rules
+      join_cut: 1.45
+      # a line repeated at the top of two pages is no running header here but a department or a meeting's date, which
+      # the splitter needs: only page numbers are out of the flow
+      repeat_key: 1000
+      # the running lines of 2009 to 2012: "मंत्रीमंडळ बैठकीचे निर्णय ...:३:", "..४/" at a page's foot
+      furniture_patterns:
+        - '^\W*[.…]+\W*[\d०-९]{0,3}\s*[/:ः]+\W*$'
+        - 'त्र[िी]मंडळ\S*\s+(?:बै?े?ठक\S*\s+)?निर्णय\s*:?[.\s]*:?\s*[\d०-९]{1,2}\s*[:/ः]?\W*$'
+      header_patterns: ['^\W*[\d०-९]{1,2}\W+राज्य\s+मंत्र[िी]मंडळाचे\s+निर्णय\W']
+      # the rule typed between two decisions ("-----०-----", "0000", "॥॥॥"), out of the flow; the splitter reads it
+      separators: '^[\s\-_=.*~—–०oO0Q॥।•°×xX]{4,}$'
+      markers:
+        - '^[(\[]?([\d०-९]{1,3}|[a-zA-Z]|[ivxIVX]{1,4}|[अ-ह])[.)\]]'
+        # a meeting's date alone on its line, and a department alone on its line
+        - '^\W*(?:दि(?:नांक)?\W*)?[\d०-९]{1,2}\s+[ऀ-ॿ]{2,12}\s*,?\s*[\d०-९]{4}\W*(?:\([^)]*\)?\W*)?$'
+        - '^\W*(?:[\d०-९]+\W+)?(?:[ऀ-ॿ]+[\s,.()\-–]+){1,7}विभाग\W*(?:[\d०-९]\W*)?$'
+  - name: tables
+    task: pdftable_cells
+    config: {settings: *rules}
+  - name: table_check
+    task: ruled_table_check
+
+  # The cover with its index (mahcabdec_list) and each decision (mahcabdec_decision): src/mahcabdec/parts.py.
+  - name: split
+    task: cabinet_splitter
+
+  # Their parts: the index's rows, each with its decision; a decision's department, subject and body.
+  - name: roles
+    task: cabinet_tagger
+  # The dates, percentages and provisions in the text (money is cabinet_tagger's).
+  - name: values
+    task: value_tagger
+    config: {kinds: [contact, identifier, date, financial_year, year, percent, provision]}
