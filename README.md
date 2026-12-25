@@ -30,7 +30,8 @@ The limits of tries, pauses and the rest are in `import/config/settings.yml`, ea
 
 `make pull_sources` brings the PDFs of the dataset; `make flow` makes a GovDoc file of each (`flow/build_doc_/`, one
 document a decision), the decisions as JSON (`flow/extract_decisions_/`, its README has the format), and a web page and
-a 200 px picture of each decision (`flow/build_pages_/`, its README says how). It needs
+a 200 px picture of each decision in `docs/`, for <https://mahcabdec.orgpedia.in> (`flow/build_pages_/`, its README says how).
+`INDEXING.md` tells how to put the decisions in a search index. It needs
 Tesseract with `script/Devanagari` for the pages whose fonts give no usable text. Only the English of the
 subjects is paid (Gemini, `make batch`; `make flow` never pays), and the answers are kept in git. The code is
 `src/mahcabdec/`.

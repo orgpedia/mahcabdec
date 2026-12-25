@@ -1,0 +1,46 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "10122012-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (बैठक क्र ९७ - ९९)",
+    "en": "Cabinet Decision (Meeting No.97-99)"
+  },
+  "date": "2012-12-10",
+  "meetings": [
+    {
+      "number": 97,
+      "date": "2012-12-10",
+      "place": "विधानभवन, नागपूर"
+    },
+    {
+      "number": 98,
+      "date": "2012-12-13",
+      "place": "विधानभवन, नागपूर"
+    },
+    {
+      "number": 99,
+      "date": "2012-12-20",
+      "place": "विधानभवन, नागपूर"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/97-99.%20Cabinet%20Meeting%20(Dt.10-12-2012%20to%2021-12-2012).pdf",
+    "sha256": "f7ff99b587f9e1c6d450025c11f15b3a5c61a0538cd84a2951eb74d6fa77f2b4",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "10122012-1.pdf.govdoc.json.zst",
+    "file_id": "f_f7ff99b587f9e1c6"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

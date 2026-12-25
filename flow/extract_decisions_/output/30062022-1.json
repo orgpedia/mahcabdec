@@ -1,0 +1,66 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "30062022-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय 30 जून, 2022 (मंत्रिमंडळ बैठक क्र.1)",
+    "en": "30-06-2022 Cabinet Decision (Meeting No.1)"
+  },
+  "date": "2022-06-30",
+  "meetings": [
+    {
+      "number": 1,
+      "date": "2022-06-30"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/30-06-2022_Cabinet_Decisions_Meeting_No_1.pdf",
+    "sha256": "345988fc6418f7d313c2f6b17c7f60beed06a0e2a5d0b171e6ceb9dd286d619e",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "30062022-1.pdf.govdoc.json.zst",
+    "file_id": "f_345988fc6418f7d3"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_30062022-1_01",
+      "meeting": {
+        "number": 1,
+        "date": "2022-06-30"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "शपथविधी (राजभवन) व त्यानंतर मंत्रालय येथे मंत्रिमंडळ बैठक",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "text_layer",
+      "flags": [
+        "no_department",
+        "no_text"
+      ],
+      "subject_en": "Swearing-in ceremony (Raj Bhavan) followed by cabinet meeting at Mantralaya"
+    }
+  ]
+}

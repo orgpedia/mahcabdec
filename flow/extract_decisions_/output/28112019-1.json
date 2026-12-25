@@ -1,0 +1,66 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "28112019-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय 28 नोव्हेंबर, 2019 (मंत्रिमंडळ बैठक क्र.1)",
+    "en": "28-11-2019 Cabinet Decision (Meeting No.1)"
+  },
+  "date": "2019-11-28",
+  "meetings": [
+    {
+      "number": 1,
+      "date": "2019-11-28"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/28-11-2019%20Cabinet%20Decision%20(Meeting%20No.1).pdf",
+    "sha256": "468675797baacdc637265ecd61100dac027ee83ff7ebbc0b3051f62ebcdccc54",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "28112019-1.pdf.govdoc.json.zst",
+    "file_id": "f_468675797baacdc6"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_28112019-1_01",
+      "meeting": {
+        "number": 1,
+        "date": "2019-11-28"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "शपथविधी (शिवतीर्थ, दादर) व त्यानंतर सह्याद्री अतिथीगृह येथे मंत्रिमंडळ बैठक",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "text_layer",
+      "flags": [
+        "no_department",
+        "no_text"
+      ],
+      "subject_en": "Swearing-in ceremony (Shivtirth, Dadar) and thereafter cabinet meeting at Sahyadri Guest House"
+    }
+  ]
+}

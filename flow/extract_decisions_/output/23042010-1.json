@@ -1,0 +1,74 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "23042010-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (२३.०४.२०१०)",
+    "en": "Cabinet Decision (23.04.2010)"
+  },
+  "date": "2010-04-23",
+  "meetings": [],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decision%20(23.04.2010).pdf",
+    "sha256": "1e6785910e0500cdb0209954cc6cd904c1221155ba9718de2b4dd2245f67f4fc",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "23042010-1.pdf.govdoc.json.zst",
+    "file_id": "f_1e6785910e0500cd"
+  },
+  "text_from": "ocr",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_23042010-1_01",
+      "meeting": {
+        "number": null,
+        "date": "2010-04-23"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "विदर्भ, मराठवाडा व उर्वरित महाराष्ट्र या तिन्ही मंडळांना पाच वर्षांच्या मुदतवाढीची शिफारस",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [],
+      "decision_text": [
+        "मुंबई, दि. २३ : राज्यातील विदर्भ, मराठवाडा आणि उर्वरित महाराष्ट्र वैधानिक विकास मंडळ या तीन मंडळांना पाच वषांची मुदतवाढ देण्याची शिफारस करण्याचा निर्णय राज्य मंत्रिमंडळाच्या आज रात्री झालेल्या बैठकोत घेण्यात आला."
+      ],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r91.b4",
+          "page": 1,
+          "text": "मुंबई, दि. २३ : राज्यातील विदर्भ, मराठवाडा आणि उर्वरित महाराष्ट्र वैधानिक विकास मंडळ या तीन मंडळांना पाच वषांची मुदतवाढ देण्याची शिफारस करण्याचा निर्णय राज्य मंत्रिमंडळाच्या आज रात्री झालेल्या बैठकोत घेण्यात आला. ही शिफारस राज्यपालांना करण्यात येणार आहे."
+        },
+        {
+          "block": "r91.b6",
+          "page": 1,
+          "text": "रजक/"
+        }
+      ],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "read_by_ocr"
+      ],
+      "subject_en": "Recommendation for a five-year extension to all three boards, namely Vidarbha, Marathwada and Rest of Maharashtra"
+    }
+  ]
+}

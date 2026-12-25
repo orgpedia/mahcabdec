@@ -1,0 +1,82 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "16022026-1",
+  "title": {
+    "mr": "मंत्रिमंडळाचे निर्णय 16/02/2026 (बैठक क्रमांक 4)",
+    "en": "Cabinet Decisions 16/02/2026 (Meeting No. 4)"
+  },
+  "date": "2026-02-16",
+  "meetings": [
+    {
+      "number": 4,
+      "date": "2026-02-16"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet-Decisions-16022026-4.pdf",
+    "sha256": "6f5886ae89011e0ef06a195e63604096087d5a5f86771539d94fb2660b8715dc",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "16022026-1.pdf.govdoc.json.zst",
+    "file_id": "f_6f5886ae89011e0e"
+  },
+  "text_from": "text_layer_and_ocr",
+  "counts": {
+    "index_entries": 1,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [
+    "index_entries_without_text"
+  ],
+  "index": [
+    {
+      "subject": "महाराष्ट्र विधानमंडळाचे पहिले अधिवेशन, सन २०२६ मा. राज्यपाल महोदयांच्या अभिभाषणाच्या प्रारुपास मान्यता.",
+      "department": "संसदीय कार्य",
+      "departments": [
+        "parliamentary_affairs"
+      ],
+      "serial": 1
+    }
+  ],
+  "decisions": [
+    {
+      "number": 1,
+      "id": null,
+      "meeting": {
+        "number": 4,
+        "date": "2026-02-16"
+      },
+      "index_serial": 1,
+      "departments": [
+        {
+          "code": "parliamentary_affairs",
+          "mr": "संसदीय कार्य",
+          "en": "Parliamentary Affairs"
+        }
+      ],
+      "department_printed": "संसदीय कार्य",
+      "subject": "महाराष्ट्र विधानमंडळाचे पहिले अधिवेशन, सन २०२६ मा. राज्यपाल महोदयांच्या अभिभाषणाच्या प्रारुपास मान्यता.",
+      "subject_in_index": "महाराष्ट्र विधानमंडळाचे पहिले अधिवेशन, सन २०२६ मा. राज्यपाल महोदयांच्या अभिभाषणाच्या प्रारुपास मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Approval to the draft of Hon. Governor's address for the first session of Maharashtra Legislature, year 2026"
+    }
+  ]
+}

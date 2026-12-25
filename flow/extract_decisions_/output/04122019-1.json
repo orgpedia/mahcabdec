@@ -1,0 +1,35 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "04122019-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय 04 डिसेंबर, 2019 (मंत्रिमंडळ बैठक क्र.3)",
+    "en": "04-12-2019 Cabinet Decision (Meeting No.3"
+  },
+  "date": "2019-12-04",
+  "meetings": [
+    {
+      "number": 3,
+      "date": "2019-12-04"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/04-12-2019%20Cabinet%20Decision%20(Meeting%20No.3.pdf",
+    "sha256": "c367a68cbca342a5e2fbf276501e50176d5c2848cc38d054778ce359cb60304c",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "04122019-1.pdf.govdoc.json.zst",
+    "file_id": "f_c367a68cbca342a5"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

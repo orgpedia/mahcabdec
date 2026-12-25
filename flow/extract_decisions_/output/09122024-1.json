@@ -1,0 +1,82 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "09122024-1",
+  "title": {
+    "mr": "मंत्रिमंडळाचे निर्णय 9/12/2024 (बैठक क्रमांक २)",
+    "en": "Cabinet Decisions 9/12/2024 (Meeting No.2)"
+  },
+  "date": "2024-12-09",
+  "meetings": [
+    {
+      "number": 2,
+      "date": "2024-12-09"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decisions%202.pdf",
+    "sha256": "36f05d7cc16bb394531a08ced20fb230bb7c67cad242913974e9a8c62a706d35",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "09122024-1.pdf.govdoc.json.zst",
+    "file_id": "f_36f05d7cc16bb394"
+  },
+  "text_from": "text_layer_and_ocr",
+  "counts": {
+    "index_entries": 1,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [
+    "index_entries_without_text"
+  ],
+  "index": [
+    {
+      "subject": "महाराष्ट्र विधानमंडळाचे सन २०२४ चे हिवाळी अधिवेशन अभिनिमंत्रित करण्यास मान्यता.",
+      "department": "संसदीय कार्य विभाग",
+      "departments": [
+        "parliamentary_affairs"
+      ],
+      "serial": 1
+    }
+  ],
+  "decisions": [
+    {
+      "number": 1,
+      "id": null,
+      "meeting": {
+        "number": 2,
+        "date": "2024-12-09"
+      },
+      "index_serial": 1,
+      "departments": [
+        {
+          "code": "parliamentary_affairs",
+          "mr": "संसदीय कार्य",
+          "en": "Parliamentary Affairs"
+        }
+      ],
+      "department_printed": "संसदीय कार्य विभाग",
+      "subject": "महाराष्ट्र विधानमंडळाचे सन २०२४ चे हिवाळी अधिवेशन अभिनिमंत्रित करण्यास मान्यता.",
+      "subject_in_index": "महाराष्ट्र विधानमंडळाचे सन २०२४ चे हिवाळी अधिवेशन अभिनिमंत्रित करण्यास मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Approval to summon the Winter Session of the Maharashtra Legislature for the year 2024"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "02052014-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (०२-०५-२०१४) (बैठक क्र १६०)",
+    "en": "Cabinet Decision 02-05-2014 (Meeting No.160)"
+  },
+  "date": "2014-05-02",
+  "meetings": [
+    {
+      "number": 160,
+      "date": "2014-05-02"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Meeting%20Dt.%2002-05-2014%20(Meeting%20No.160).pdf",
+    "sha256": "bbc6c4d1a4389905bfb15f4f4f367c8f798a0470640fae8cca3ff0ae2307df28",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "02052014-1.pdf.govdoc.json.zst",
+    "file_id": "f_bbc6c4d1a4389905"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_02052014-1_01",
+      "meeting": {
+        "number": 160,
+        "date": "2014-05-02"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "विधान परिषदेचे एक दिवसाचे विशेष अधिवेशन गुरुवार, दि. ८ मे २०१४ रोजी बोलाविण्याची शिफारस मा.राज्यपाल यांना करण्याचा निर्णय.",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "text_layer",
+      "flags": [
+        "no_department",
+        "no_text"
+      ],
+      "subject_en": "Decision to recommend to the Hon. Governor to convene a one-day special session of the Legislative Council on Thursday, May 8, 2014"
+    }
+  ]
+}

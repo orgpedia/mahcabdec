@@ -1,0 +1,388 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "30062010-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (३०.०६.२०१०)",
+    "en": "Cabinet Decision (30.06.2010)"
+  },
+  "date": "2010-06-30",
+  "meetings": [],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decision%20(30.06.2010).pdf",
+    "sha256": "2b463fc1e13fe249ec79d07006d5b34e6b28edb385c90b54abab369269b668b2",
+    "pages": 3
+  },
+  "govdoc": {
+    "file": "30062010-1.pdf.govdoc.json.zst",
+    "file_id": "f_2b463fc1e13fe249"
+  },
+  "text_from": "ocr",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 7
+  },
+  "flags": [
+    "no_index"
+  ],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_30062010-1_01",
+      "meeting": {
+        "number": null,
+        "date": null
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "सूक्ष्म व लघु उद्योगांसाठी सुधारित सामुहिक प्रोत्साहन योजनेस मान्यता",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "scheme",
+        "grants_and_relief"
+      ],
+      "decision_text": [
+        "नवीन सूक्ष्म व लघुउद्योग घटक यांच्या उभारणीला चालना देणे तसेच सुवर्ण महोत्सवी वर्षी मदतीचा हात देण्याच्या हेतूने २०१०-२०११ या वषांसाठी वाढीव प्रोत्साहन पॅकेज आखून त्यानुसार प्रचलीत सामुहिक प्रोत्साहन योजना २००७ मध्ये खालील प्रमाणे सुधारणा करण्यास मान्यता देण्यात आली."
+      ],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r116.b5",
+          "page": 1,
+          "text": "नवीन सूक्ष्म व लघुउद्योग घटक यांच्या उभारणीला चालना देणे तसेच सुवर्ण महोत्सवी वर्षी मदतीचा हात देण्याच्या हेतूने २०१०-२०११ या वषांसाठी वाढीव प्रोत्साहन पॅकेज आखून त्यानुसार प्रचलीत सामुहिक प्रोत्साहन योजना २००७ मध्ये खालील प्रमाणे सुधारणा करण्यास मान्यता देण्यात आली."
+        },
+        {
+          "block": "r116.b6",
+          "page": 1,
+          "text": "राज्यात जास्तीत जास्त रोजगार निर्माण व्हावा या उद्देशाने सूक्ष्म व लघु उद्योगांना उत्तेजन देण्याचे राज्य शासनाचे धोरण आहे."
+        }
+      ],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "read_by_ocr"
+      ],
+      "subject_en": "Approval of revised Collective Incentive Scheme for micro and small enterprises"
+    },
+    {
+      "number": 2,
+      "id": "MAHCABDEC_30062010-1_02",
+      "meeting": {
+        "number": null,
+        "date": null
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "सुक्ष्म व लघु उद्योगांना ५ टक्के व्याज अनुदान",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [
+        "grants_and_relief"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r116.b8",
+          "page": 1,
+          "text": "सामुहिक प्रोत्साहन योजना २००७ अंतर्गत मागास भागातील जे घटक उत्पादनात गेलेले आहेत किंवा जातील अशा नवीन पात्र सुक्ष्म व लघु उद्योग घटकांना ५ टक्के दराने व्याज अनुदान देण्यात येईल."
+        }
+      ],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "read_by_ocr"
+      ],
+      "subject_en": "5 percent interest subsidy to micro and small enterprises"
+    },
+    {
+      "number": 3,
+      "id": "MAHCABDEC_30062010-1_03",
+      "meeting": {
+        "number": null,
+        "date": null
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "औद्योगिक विकास अनुदानाची टक्केवारी मध्ये वाढ",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [
+        "grants_and_relief"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r116.b10",
+          "page": 1,
+          "text": "मागास भागातील नवीन सूक्ष्म ब लघु उद्योगांनी मुल्यवर्धीत विक्रीकर तसेच केंद्रीय विक्री कर भरला असेल तर अशा घटकांना विकास अनुदानाची रक्कम सध्याचे २५ टक्के वरुन ५० टकके दराने देण्यात येईल."
+        }
+      ],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "read_by_ocr"
+      ],
+      "subject_en": "Increase in percentage of Industrial Development Grant"
+    },
+    {
+      "number": 4,
+      "id": "MAHCABDEC_30062010-1_04",
+      "meeting": {
+        "number": null,
+        "date": null
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "विस्तारीकरणाच्या व्याख्येत सुधारणा",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [
+        {
+          "rupees": 10000000,
+          "text": "रु.१०० लाख"
+        },
+        {
+          "rupees": 2500000,
+          "text": "रु.२५ लाख"
+        }
+      ],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r116.b12",
+          "page": 1,
+          "text": "सूक्ष्म व लघुउद्योग घटकांना विस्तारीकरण /विविधीकरणाच्या प्रोत्साहनासाठी किमान रु.१०० लाख अतिरिक्त गुंतवणूक करण्याची अट शिथिल करुन, अस्तीत्वात असलेल्या गुंतवणुकीच्या किमान २५"
+        },
+        {
+          "block": "r116.b13",
+          "page": 1,
+          "text": "अस्तीत्वात टक्के किंबा रु.२५ लाख, यापैकी अधिक असेल तेवढी अतिरिक्त गुंतवणूक करणे आवश्यक राहील अशी सुधारणा सामुहिक प्रोत्साहन योजनेमध्ये १ एप्रिल २०१० पासून करण्यात यावी."
+        }
+      ],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "read_by_ocr"
+      ],
+      "subject_en": "Revision in definition of expansion"
+    },
+    {
+      "number": 5,
+      "id": "MAHCABDEC_30062010-1_05",
+      "meeting": {
+        "number": null,
+        "date": null
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "शून्य मूल्यवर्धीत कर असलेल्या सूक्ष्म व लघु उद्योग घटकांना औद्योगिक विकास अनुदान देय करणे",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [
+        "grants_and_relief"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r116.b15",
+          "page": 1,
+          "text": "मागास भागातील शून्य मूल्यवधीत कर असलेल्या पात्र सूक्ष्म व लघु उद्योग घटकांना कच्च्या मालावर भरलेल्या विक्रोकरापैको परतावा न दिलेली रक्कम (Retention Amount ) औंद्योगिक विकास अनुदानासाठी सामुहिक प्रोत्साहन योजना २००७ मधील भरलेल्या करासंबंधी तरतुदीनुसार पात्र ठरविण्यात येईल CNC URINE"
+        }
+      ],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "read_by_ocr"
+      ],
+      "subject_en": "Making Industrial Development Grant payable to micro and small enterprise units having zero Value Added Tax"
+    },
+    {
+      "number": 6,
+      "id": "MAHCABDEC_30062010-1_06",
+      "meeting": {
+        "number": null,
+        "date": "2010-06-30"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "जकाती ऐवजी स्थानिक संस्था कर लागू करण्यासंदर्भात अधिनियमात सुधारणा",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "legislation"
+      ],
+      "decision_text": [
+        "राज्यातील महानगरपालिकांमध्ये जकातीऐवजी स्थानिक संस्थाकर लागू करण्यासंबंधी यापूवी शासनाने घेतलेल्या निर्णयाची अंमलबजावणी अधिक सुरळीतपणे ब परिणामकारकरित्या करण्याच्या दृष्टीने काही आवश्यक सुधारणा मुंबई प्रांतिक महानगरपालिका अधिनियम १९४९ मध्ये करण्यासाठी अध्यादेश प्रख्यापित करण्याचा निर्णय घेण्यात आला."
+      ],
+      "amounts": [],
+      "posts": [],
+      "acts": [
+        {
+          "name": "मुंबई प्रांतिक महानगरपालिका अधिनियम",
+          "year": "1949"
+        }
+      ],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r116.b19",
+          "page": 2,
+          "text": "राज्यातील महानगरपालिकांमध्ये जकातीऐवजी स्थानिक संस्थाकर लागू करण्यासंबंधी यापूवी शासनाने घेतलेल्या निर्णयाची अंमलबजावणी अधिक सुरळीतपणे ब परिणामकारकरित्या करण्याच्या दृष्टीने काही आवश्यक सुधारणा मुंबई प्रांतिक महानगरपालिका अधिनियम १९४९ मध्ये करण्यासाठी अध्यादेश प्रख्यापित करण्याचा निर्णय घेण्यात आला."
+        },
+        {
+          "block": "r116.b20",
+          "page": 2,
+          "text": "या निर्णयानुसार पुरेसे कारण असल्यास शासन स्थानिक संस्था कराच्या दरात अधिसूचनेद्वारे केव्हाही सुधारणा करू शकेल. मात्र, अशी अधिसूचना निर्गमित केल्यानंतर विधीमंडळाच्या दोन्ही सभागृहाच्या निर्गमित Le"
+        },
+        {
+          "block": "r116.b21",
+          "page": 2,
+          "text": "पटलावर ठेवण्यात येईल. त्याचप्रमाणे कलम ४०६ मध्ये अपिलीय अधिकाऱ्याचा हुद्दा विहित करणे, ही नोटीस संबंधितांना मिळाल्यापासून १५ दिवसाच्या आत अपिल करण्याची मुदत ग्राह्य धरणे व डिमांड नोटीसची रक्कम भरल्यानंतरच अपिल विचारात घेणे यासंबंधी तरतुदीचा समावेश यात राहील."
+        },
+        {
+          "block": "r116.b22",
+          "page": 2,
+          "text": "©0000"
+        }
+      ],
+      "pages": [
+        2,
+        2
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "read_by_ocr"
+      ],
+      "subject_en": "Amendment to Act regarding implementation of Local Body Tax in lieu of octroi"
+    },
+    {
+      "number": 7,
+      "id": "MAHCABDEC_30062010-1_07",
+      "meeting": {
+        "number": null,
+        "date": "2010-06-30"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "महाराष्ट्र पशु व मत्स्यविज्ञान विद्यापीठ अधिनियमात सुधारणेसाठी अध्यादेश जारी करण्याचा निर्णय",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "legislation"
+      ],
+      "decision_text": [
+        "सुधारणा म्हणून निर्गमित करण्यास आजच्या मंत्रीमंडळ बैठकोत निर्णय घेण्यात आला."
+      ],
+      "amounts": [],
+      "posts": [],
+      "acts": [
+        {
+          "name": "महाराष्ट्र पशु व मत्स्यविज्ञान विद्यापीठ अधिनियम"
+        },
+        {
+          "name": "महाराष्ट्र पशु व मत्स्यविज्ञान विद्यापीठ अधिनियम",
+          "year": "1998"
+        }
+      ],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r116.b26",
+          "page": 3,
+          "text": "महाराष्ट्र पशु व मत्स्यविज्ञान विद्यापीठ अधिनियमात दुरूस्ती करण्याबाबतचा अध्यादेश तातडीची मत्स्यविज्ञान विद्यापीठ"
+        },
+        {
+          "block": "r116.b27",
+          "page": 3,
+          "text": "[a"
+        },
+        {
+          "block": "r116.b28",
+          "page": 3,
+          "text": "सुधारणा म्हणून निर्गमित करण्यास आजच्या मंत्रीमंडळ बैठकोत निर्णय घेण्यात आला."
+        },
+        {
+          "block": "r116.b29",
+          "page": 3,
+          "text": "निर्गमित CC"
+        },
+        {
+          "block": "r116.b30",
+          "page": 3,
+          "text": "मंत्रीमंडळ"
+        },
+        {
+          "block": "r116.b31",
+          "page": 3,
+          "text": "महाराष्ट्र पशु व मत्स्यविज्ञान विद्यापीठ अधिनियम १९९८ मधील कलम १६ व त्या खालील पोटकलम, कलम १८ व कलम १९ यामध्ये अस्तित्वात असलेल्या अनुक्रमे कुलगुरू / कुलसचिव / नियंत्रक या पदाच्या निवडीसंबंधी व अनुषंगिक असलेल्या विद्यमान तरतुदीमध्ये फेरफार करणे, कलम २५ मध्ये विद्यापीठाच्या विविध प्राधिकरणांच्या सदस्यांची पात्रता निश्चित करण्यासाठी नवीन पोटकलम अंतर्भूत करणे त्याशिवाय कार्यकारी परिषदेच्या सदस्यांच्या कार्यकाळाबाबत कलम २६(२)(ड) मध्ये असलेल्या तरतुदीमध्ये दुरूस्ती करण्यात येणार आहे."
+        }
+      ],
+      "pages": [
+        3,
+        3
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "read_by_ocr"
+      ],
+      "subject_en": "Decision to issue ordinance for amendment to Maharashtra Animal and Fishery Sciences University Act"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "03032010-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (०३.०३.२०१०)",
+    "en": "Cabinet Decision (03.03.2010)"
+  },
+  "date": "2010-03-03",
+  "meetings": [],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decision%20(03.03.2010).pdf",
+    "sha256": "f6f18e3e53ff949562b98889df4fe412a735a12aa40700fd066d7edb6bc72cf7",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "03032010-1.pdf.govdoc.json.zst",
+    "file_id": "f_f6f18e3e53ff9495"
+  },
+  "text_from": "ocr",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_03032010-1_01",
+      "meeting": {
+        "number": null,
+        "date": null
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "पूर्व माध्यमिक व माध्यमिक शाळा शिष्यवृत्ती दरात व संचात वाढ",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [],
+      "decision_text": [
+        "मुंबई, दि. ३ : दर दहा हजार लोकसंख्येस तीन या प्रमाणात शिष्यवृत्ती संच मंजूर करण्याचा निर्णय आज मंत्रीमंडळाच्या बैठकीत घेण्यात आला."
+      ],
+      "amounts": [
+        {
+          "rupees": 75,
+          "text": "७५ रुपया"
+        },
+        {
+          "rupees": 100,
+          "text": "१०० रुपये"
+        },
+        {
+          "rupees": 100,
+          "text": "१०० रुपया"
+        },
+        {
+          "rupees": 150,
+          "text": "१५० रुपये"
+        }
+      ],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r91.b3",
+          "page": 1,
+          "text": "मुंबई, दि. ३ : दर दहा हजार लोकसंख्येस तीन या प्रमाणात शिष्यवृत्ती संच मंजूर करण्याचा निर्णय आज मंत्रीमंडळाच्या बैठकीत घेण्यात आला."
+        },
+        {
+          "block": "r91.b4",
+          "page": 1,
+          "text": "पूर्व माध्यमिक (इयत्ता वी ते ७वी) शिष्यवृत्तीचे दर प्रतिमहा प्रति विद्यार्थी ७५ रुपयांवरून १०० रुपये आणि माध्यमिक (इयत्ता ८वी ते १०वी) शिष्यवृत्तीचे दर प्रतिमहा प्रति विद्यार्थी १०० रुपयांवरुन १५० रुपये एकूण दहा महिन्यांसाठी इतकी वाढ करण्यास मंजुरी देण्यात आली. पात्र विद्यार्थ्यांना मंजूर करण्यात आलेल्या शिष्यवृत्तीचे वितरण बॅकेमार्फत करण्यास मंजुरी देण्यात आली."
+        }
+      ],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "read_by_ocr"
+      ],
+      "subject_en": "Increase in pre-secondary and secondary school scholarship rates and sets"
+    }
+  ]
+}

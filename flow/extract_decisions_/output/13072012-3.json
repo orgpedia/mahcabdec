@@ -1,0 +1,66 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "13072012-3",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (०३/०७/२०१२) (बैठक क्र - ७९)",
+    "en": "Cabinet Decisions 03-07-2012 (Meeting No. 79)"
+  },
+  "date": "2012-07-13",
+  "meetings": [
+    {
+      "number": 79,
+      "date": "2012-07-13"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decisions%2003-07-2012%20(Meeting%20No.%2079).pdf",
+    "sha256": "b42826a0f93b9f6fd8ffa74988ac4e336858c6ac9ad4cbf75380d0278d89fce1",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "13072012-3.pdf.govdoc.json.zst",
+    "file_id": "f_b42826a0f93b9f6f"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_13072012-3_01",
+      "meeting": {
+        "number": 79,
+        "date": "2012-07-13"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "जलसंपदा विभागाच्या सादरीकरणासाठी मंत्रिमंडळाची विशेष बैठक. (सह्याद्री अतिथीगृह – सायं. ७.०० वा.)",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "text_layer",
+      "flags": [
+        "no_department",
+        "no_text"
+      ],
+      "subject_en": "Special cabinet meeting for the presentation of the Water Resources Department (Sahyadri Guest House – 7.00 pm)"
+    }
+  ]
+}

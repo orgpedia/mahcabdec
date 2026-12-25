@@ -1,0 +1,151 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "20122011-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (बैठक क्र - ५०-५६)",
+    "en": "Cabinet Decision (Meeting No.50-56)"
+  },
+  "date": "2011-12-20",
+  "meetings": [
+    {
+      "number": 50,
+      "date": null
+    },
+    {
+      "number": 51,
+      "date": null
+    },
+    {
+      "number": 52,
+      "date": "2011-11-23",
+      "place": "सह्याद्री अतिथीगृह"
+    },
+    {
+      "number": 53,
+      "date": "2011-12-12",
+      "place": "हैद्राबाद हाऊस"
+    },
+    {
+      "number": 54,
+      "date": null
+    },
+    {
+      "number": 55,
+      "date": "2011-12-15",
+      "place": "हैद्राबाद हाऊस"
+    },
+    {
+      "number": 56,
+      "date": "2011-12-22",
+      "place": "हैद्राबाद हाऊस"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decision%20%20(Meeting%20No.50-56).pdf",
+    "sha256": "152b36ad1ff248f89e878a3aaf1aeddf5da26f1d9f961a233e0479c9811169b0",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "20122011-1.pdf.govdoc.json.zst",
+    "file_id": "f_152b36ad1ff248f8"
+  },
+  "text_from": "ocr",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_20122011-1_01",
+      "meeting": {
+        "number": null,
+        "date": null
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "२ नोव्हेंबर २०११ ते २२ डिसेंबर २०९१ पर्यंत झालेल्या मंत्रिमंडळ बैठका",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [
+        "Nagpur"
+      ],
+      "paragraphs": [
+        {
+          "block": "r98.b3",
+          "page": 1,
+          "text": "( नगरपालिका निवडणूक आचारसंहिता व विधीमंडळाच्या नागपूर हिवाळी अधिवेशन कालावधीतील बैठका)"
+        },
+        {
+          "block": "r98.b4",
+          "page": 1,
+          "table": [
+            [
+              "बठक क्रमाक क्रमाक",
+              "| महिना वतारीख",
+              "ठिकाण"
+            ],
+            [
+              "uo",
+              "२ नोव्हेंबर",
+              "सह्याद्री अतिथीगृह",
+              "नगरपालिका निवडणूक - आचारसंहिता"
+            ],
+            [
+              "५९",
+              "९ नोव्हेंबर",
+              "मंत्रालय"
+            ],
+            [
+              "५२",
+              "२३ नोव्हेंबर ११",
+              "सह्याद्री अतिथीगृह"
+            ],
+            [
+              "५३",
+              "१२-१२-२०११",
+              "हैद्राबाद हाऊस",
+              "विधोमंडळाचे हिवाळी अधिवेशन- नागपूर"
+            ],
+            [
+              "पड",
+              "१४-१२-२०११",
+              "विधानभवन"
+            ],
+            [
+              "५५",
+              "१५-१२-२०११",
+              "हैद्राबाद हाऊस"
+            ],
+            [
+              "५६",
+              "२२-१२-२०११",
+              "हैद्राबाद हाऊस"
+            ]
+          ]
+        }
+      ],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "read_by_ocr",
+        "subject_en_numbers_differ"
+      ],
+      "subject_en": "Cabinet meetings held from 2 November 2011 to 22 December 2011"
+    }
+  ]
+}

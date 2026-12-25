@@ -76,3 +76,9 @@ def test_stars_read_by_ocr():
   other = [word(i, "मान्यता", 50, 12) for i in range(5, 12)]
   stars([*row, *other])
   assert [w.text for w in row] == ["*"] * 4 and other[0].text == "मान्यता"
+
+
+def test_a_misread_year():
+  from mahcabdec.extract import _right_year
+  assert _right_year("2029-03-09", "2011-03-09") == "2011-03-09"
+  assert _right_year("2023-12-28", "2024-01-05") == "2023-12-28"

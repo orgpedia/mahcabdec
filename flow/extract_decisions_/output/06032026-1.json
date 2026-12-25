@@ -1,0 +1,82 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "06032026-1",
+  "title": {
+    "mr": "मंत्रिमंडळाचे निर्णय 06/03/2026 (बैठक क्रमांक 8)",
+    "en": "Cabinet Decisions 06/03/2026 (Meeting No. 8)"
+  },
+  "date": "2026-03-06",
+  "meetings": [
+    {
+      "number": 8,
+      "date": "2026-03-06"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet-Decisions-06032026-8.pdf",
+    "sha256": "f0cec9cf9bb1822c8fc40c1df3429799e8d3d753e390b1e4caf18c530536cc13",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "06032026-1.pdf.govdoc.json.zst",
+    "file_id": "f_f0cec9cf9bb1822c"
+  },
+  "text_from": "text_layer_and_ocr",
+  "counts": {
+    "index_entries": 1,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [
+    "index_entries_without_text"
+  ],
+  "index": [
+    {
+      "subject": "सन २०२६ – २७ च्या अर्थसंकल्पावरील मा. मुख्यमंत्री महोदयांच्या भाषणाच्या प्रारुपास मान्यता.",
+      "department": "वित्त",
+      "departments": [
+        "finance"
+      ],
+      "serial": 1
+    }
+  ],
+  "decisions": [
+    {
+      "number": 1,
+      "id": null,
+      "meeting": {
+        "number": 8,
+        "date": "2026-03-06"
+      },
+      "index_serial": 1,
+      "departments": [
+        {
+          "code": "finance",
+          "mr": "वित्त",
+          "en": "Finance"
+        }
+      ],
+      "department_printed": "वित्त",
+      "subject": "सन २०२६ – २७ च्या अर्थसंकल्पावरील मा. मुख्यमंत्री महोदयांच्या भाषणाच्या प्रारुपास मान्यता.",
+      "subject_in_index": "सन २०२६ – २७ च्या अर्थसंकल्पावरील मा. मुख्यमंत्री महोदयांच्या भाषणाच्या प्रारुपास मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Approval to the draft of the speech of the Hon. Chief Minister on the budget for the year 2026-27"
+    }
+  ]
+}

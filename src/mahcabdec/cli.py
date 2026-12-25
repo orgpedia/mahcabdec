@@ -94,7 +94,7 @@ def main() -> int:
   pg = sub.add_parser("pages")
   pg.add_argument("--source", type=Path, default=Path("input"))
   pg.add_argument("--link", type=Path, help="first link this folder's GovDoc files into the source folder")
-  pg.add_argument("--target", type=Path, default=Path("output"))
+  pg.add_argument("--target", type=Path, default=Path("../../docs"))
   pg.add_argument("--pdfs", type=Path, default=Path("../../import/pdfs"))
   pg.add_argument("--infos", type=Path, default=Path("../../import/infos"))
   pg.add_argument("--jobs", type=int, default=6)

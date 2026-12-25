@@ -1,0 +1,141 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "19122024-1",
+  "title": {
+    "mr": "मंत्रिमंडळाचे निर्णय 19/12/2024 (बैठक क्रमांक ५)",
+    "en": "Cabinet Decisions 19/12/2024 (Meeting No.5)"
+  },
+  "date": "2024-12-19",
+  "meetings": [
+    {
+      "number": 5,
+      "date": "2024-12-19"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decisions%205.pdf",
+    "sha256": "4fca648e3eda1c968b4eb83d5ad96f50e42cfbe2a21e1bd5cee09c39cdd93f99",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "19122024-1.pdf.govdoc.json.zst",
+    "file_id": "f_4fca648e3eda1c96"
+  },
+  "text_from": "text_layer_and_ocr",
+  "counts": {
+    "index_entries": 2,
+    "index_entries_matched": 0,
+    "decisions": 2
+  },
+  "flags": [
+    "index_entries_without_text"
+  ],
+  "index": [
+    {
+      "subject": "महाराष्ट्र राष्ट्रीय विधि विद्यापीठ, अधिनियम, २०१४ च्या अनुसूची अनुक्रमांक २ मधील विद्यापीठाच्या नावामध्ये औरंगाबाद ऐवजी छत्रपती संभाजीनगर असा बदल करण्यास मान्यता.",
+      "department": "उच्च व तंत्र शिक्षण विभाग",
+      "departments": [
+        "higher_technical_education"
+      ],
+      "serial": 1
+    },
+    {
+      "subject": "नाशिक येथे १ अतिरिक्त कौटुंबिक न्यायालय स्थापन करण्यास व न्यायालयाकरिता आवश्यक पदांना मान्यता.",
+      "department": "वैद्यकीय शिक्षण व औषधी द्रव्ये विभाग",
+      "departments": [
+        "medical_education"
+      ],
+      "serial": 2
+    }
+  ],
+  "decisions": [
+    {
+      "number": 1,
+      "id": null,
+      "meeting": {
+        "number": 5,
+        "date": "2024-12-19"
+      },
+      "index_serial": 1,
+      "departments": [
+        {
+          "code": "higher_technical_education",
+          "mr": "उच्च व तंत्र शिक्षण",
+          "en": "Higher and Technical Education"
+        }
+      ],
+      "department_printed": "उच्च व तंत्र शिक्षण विभाग",
+      "subject": "महाराष्ट्र राष्ट्रीय विधि विद्यापीठ, अधिनियम, २०१४ च्या अनुसूची अनुक्रमांक २ मधील विद्यापीठाच्या नावामध्ये औरंगाबाद ऐवजी छत्रपती संभाजीनगर असा बदल करण्यास मान्यता.",
+      "subject_in_index": "महाराष्ट्र राष्ट्रीय विधि विद्यापीठ, अधिनियम, २०१४ च्या अनुसूची अनुक्रमांक २ मधील विद्यापीठाच्या नावामध्ये औरंगाबाद ऐवजी छत्रपती संभाजीनगर असा बदल करण्यास मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "legislation"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [
+        {
+          "name": "महाराष्ट्र राष्ट्रीय विधि विद्यापीठ, अधिनियम",
+          "year": "2014"
+        }
+      ],
+      "districts": [
+        "Chhatrapati Sambhajinagar"
+      ],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Approval to change the name of the university in Schedule Serial Number 2 of Maharashtra National Law University Act, 2014 from Aurangabad to Chhatrapati Sambhajinagar"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "meeting": {
+        "number": 5,
+        "date": "2024-12-19"
+      },
+      "index_serial": 2,
+      "departments": [
+        {
+          "code": "medical_education",
+          "mr": "वैद्यकीय शिक्षण",
+          "en": "Medical Education"
+        }
+      ],
+      "department_printed": "वैद्यकीय शिक्षण व औषधी द्रव्ये विभाग",
+      "subject": "नाशिक येथे १ अतिरिक्त कौटुंबिक न्यायालय स्थापन करण्यास व न्यायालयाकरिता आवश्यक पदांना मान्यता.",
+      "subject_in_index": "नाशिक येथे १ अतिरिक्त कौटुंबिक न्यायालय स्थापन करण्यास व न्यायालयाकरिता आवश्यक पदांना मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "posts",
+        "new_institution"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [
+        "Nashik"
+      ],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Approval to establish 1 additional family court at Nashik and for posts required for the court"
+    }
+  ]
+}

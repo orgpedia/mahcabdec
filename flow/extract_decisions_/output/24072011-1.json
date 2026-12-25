@@ -1,0 +1,108 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "24072011-1",
+  "title": {
+    "mr": "मंत्रिमंडळ बैठक (यादी क्र - २)(२४ जुलै २०११ - १२ ऑगस्ट २०११)",
+    "en": "Cabinet Meeting Part-2 (24 July 2011 - 12 August 2011)"
+  },
+  "date": "2011-07-24",
+  "meetings": [],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Meeting%20Part-2%20(24%20July%202011%20%20-%2012%20August%202011).pdf",
+    "sha256": "3931a73bb5ae869bbab03f8767c5998e7fa50446f71e81b58fdb64047e4573ef",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "24072011-1.pdf.govdoc.json.zst",
+    "file_id": "f_3931a73bb5ae869b"
+  },
+  "text_from": "ocr",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_24072011-1_01",
+      "meeting": {
+        "number": null,
+        "date": null
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "२४ जुलै २०१९ ते १२ आँगस्ट २०१९ पर्यंत",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r91.b2",
+          "page": 1,
+          "text": "झालेल्या मंत्रिमंडळ बैठका"
+        },
+        {
+          "block": "r91.b3",
+          "page": 1,
+          "text": "( विधीमंडळाच्या पावसाळी अधिवेशन कालावधीतील बैठका)"
+        },
+        {
+          "block": "r91.b4",
+          "page": 1,
+          "table": [
+            [
+              "बक क्रमाक क्रमाक",
+              "| महिना वतारीख",
+              "ठिकाण"
+            ],
+            [
+              "३५",
+              "२४ जुले (रवि. |",
+              "सह्याद्री अतिथोगृह |"
+            ],
+            [
+              "३६",
+              "२८ जुलै",
+              "विधान भवन"
+            ],
+            [
+              "३७",
+              "४ आगस्ट",
+              "विधान भवन"
+            ],
+            [
+              "३८",
+              "८ ऑगस्ट",
+              "विधान भवन"
+            ],
+            [
+              "३९",
+              "११ आगस्ट",
+              "विधान भवन"
+            ]
+          ]
+        }
+      ],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "read_by_ocr"
+      ],
+      "subject_en": "From 24 July 2019 to 12 August 2019"
+    }
+  ]
+}

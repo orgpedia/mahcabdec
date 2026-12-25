@@ -1,0 +1,46 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "25082022-1",
+  "title": {
+    "mr": "मंत्रिमंडळ बैठका 17 ऑगस्ट, 2022 ते 25 ऑगस्ट, 2022 (मंत्रिमंडळ बैठका क्र. 7-9)",
+    "en": "17-08-2022 to 25-08-2022 Cabinet Decision (Meeting No. 7-9)"
+  },
+  "date": "2022-08-25",
+  "meetings": [
+    {
+      "number": 7,
+      "date": "2022-08-16",
+      "place": "सह्याद्री अथितीगृह (अधिवेशनाच्या पूर्वसंध्येला)"
+    },
+    {
+      "number": 8,
+      "date": "2022-08-23",
+      "place": "विधानभवन, मुंबई"
+    },
+    {
+      "number": 9,
+      "date": "2022-08-23",
+      "place": "विधानभवन, मुंबई"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/17-08-2022%20to%2025-08-2022%20Cabinet%20Decision%20(Meeting%20No.%207-9).pdf",
+    "sha256": "b348459776cdcb18874c074de382b15fba00fb76aed0d44e5f8c9d0aa32e113c",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "25082022-1.pdf.govdoc.json.zst",
+    "file_id": "f_b348459776cdcb18"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

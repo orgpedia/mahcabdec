@@ -1,0 +1,51 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "08122013-1",
+  "title": {
+    "mr": "मंत्रिमंडळ बैठक क्र. १३८ - १४१",
+    "en": "Cabinet Meeting No. 138 - 141"
+  },
+  "date": "2013-12-08",
+  "meetings": [
+    {
+      "number": 138,
+      "date": "2013-12-08",
+      "place": "रामगिरी निवासस्थान,नागपूर (अधिवेशनाच्या पूर्वसंध्येला)"
+    },
+    {
+      "number": 139,
+      "date": "2013-12-12",
+      "place": "विधानभवन, नागपूर"
+    },
+    {
+      "number": 140,
+      "date": "2013-12-17",
+      "place": "विधानभवन, नागपूर"
+    },
+    {
+      "number": 141,
+      "date": "2013-12-19",
+      "place": "विधानभवन, नागपूर"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Meeting-138-141%20(Dt%208-12-2013%20to%2020-12-2013).pdf",
+    "sha256": "a8a9f0fcdf1a0f636f79cdcda8f603af19f9e94eb4d3e6760e8524d6f28d98fd",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "08122013-1.pdf.govdoc.json.zst",
+    "file_id": "f_a8a9f0fcdf1a0f63"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

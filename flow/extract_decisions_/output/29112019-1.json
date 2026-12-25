@@ -1,0 +1,35 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "29112019-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय 29 नोव्हेंबर, 2019 (मंत्रिमंडळ बैठक क्र.2)",
+    "en": "29-11-2019 Cabinet Decision (Meeting No.2)"
+  },
+  "date": "2019-11-29",
+  "meetings": [
+    {
+      "number": 2,
+      "date": "2019-11-29"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/29-11-2019%20Cabinet%20Decision%20(Meeting%20No.2).pdf",
+    "sha256": "6461839b38dcdd86dfc0ff3d876fdef393e41230d282eeb4432280a56f2ed2b5",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "29112019-1.pdf.govdoc.json.zst",
+    "file_id": "f_6461839b38dcdd86"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

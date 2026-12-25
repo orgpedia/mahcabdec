@@ -1,0 +1,46 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "14072013-1",
+  "title": {
+    "mr": "मंत्रिमंडळ बैठक क्र. १२५ - १२७",
+    "en": "Cabinet Meeting No. 125 - 127"
+  },
+  "date": "2013-07-14",
+  "meetings": [
+    {
+      "number": 125,
+      "date": "2013-07-14",
+      "place": "सह्याद्री अतिथीगृह"
+    },
+    {
+      "number": 126,
+      "date": "2013-07-25",
+      "place": "विधानभवन"
+    },
+    {
+      "number": 127,
+      "date": "2013-08-01",
+      "place": "विधानभवन"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Meeting%20No.125-127%20(Dt.14-07-2013%20to%2002-08-2013)%20(1).pdf",
+    "sha256": "69888c60865ddf0375814d77f0f42504b9354cc49e3de5091af865ed927bfe76",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "14072013-1.pdf.govdoc.json.zst",
+    "file_id": "f_69888c60865ddf03"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

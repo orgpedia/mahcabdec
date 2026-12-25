@@ -1,0 +1,35 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "06062024-1",
+  "title": {
+    "mr": "मंत्रिमंडळाचे निर्णय ०६/०६/२०२४ (बैठक क्रमांक ७०)",
+    "en": "Cabinet Decisions 06/06/2024 (Meeting No.70)"
+  },
+  "date": "2024-06-06",
+  "meetings": [
+    {
+      "number": 70,
+      "date": "2024-06-06"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Dt_06062024_Cabinet_Decisions_Meeting_No_70.pdf",
+    "sha256": "39afe7677258f9b57fb761b802cac16cd167945930f8fdf4561195dd63fcc33d",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "06062024-1.pdf.govdoc.json.zst",
+    "file_id": "f_39afe7677258f9b5"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

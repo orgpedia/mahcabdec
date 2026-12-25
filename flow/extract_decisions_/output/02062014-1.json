@@ -1,0 +1,66 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "02062014-1",
+  "title": {
+    "mr": "मंत्रिमंडळ बैठक क्र १६४ - १७०",
+    "en": "Cabinet Meeting No. 164 - 170"
+  },
+  "date": "2014-06-02",
+  "meetings": [
+    {
+      "number": 164,
+      "date": "2014-06-02",
+      "place": "विधानभवन"
+    },
+    {
+      "number": 165,
+      "date": "2014-06-04",
+      "place": "सह्याद्री अतिथिगृह"
+    },
+    {
+      "number": 166,
+      "date": "2014-06-05",
+      "place": "विधानभवन"
+    },
+    {
+      "number": 167,
+      "date": "2014-06-11",
+      "place": "विधानभवन"
+    },
+    {
+      "number": 168,
+      "date": "2014-06-12",
+      "place": "विधानभवन"
+    },
+    {
+      "number": 169,
+      "date": "2014-06-13",
+      "place": "विधानभवन"
+    },
+    {
+      "number": 170,
+      "date": "2014-06-14",
+      "place": "विधानभवन"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/164-170%20Cabinet%20Meeting%20(Dt.02-06-2014%20to%2014-06-2014).pdf",
+    "sha256": "38db4dfdd9f9f0c4efb8033bebb6c54f0ab7391614c0b181d74975f1809e80a9",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "02062014-1.pdf.govdoc.json.zst",
+    "file_id": "f_38db4dfdd9f9f0c4"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

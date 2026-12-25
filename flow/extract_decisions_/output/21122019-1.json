@@ -1,0 +1,41 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "21122019-1",
+  "title": {
+    "mr": "मंत्रिमंडळ बैठका 15 डिसेंबर, 2019 ते 21 डिसेंबर, 2019 (मंत्रिमंडळ बैठका क्र. 6-7)",
+    "en": "15-12-2019 to 21-12-2019 Cabinet Decision (Meeting No. 6-7)"
+  },
+  "date": "2019-12-21",
+  "meetings": [
+    {
+      "number": 6,
+      "date": "2019-12-15",
+      "place": "रामगिरी निवासस्थान, नागपूर (अधिवेशनाच्या पूर्वसंध्येला)"
+    },
+    {
+      "number": 7,
+      "date": "2019-12-19",
+      "place": "विधानभवन, नागपूर"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/15-12-2019%20to%2021-12-2019%20Cabinet%20Decision%20(Meeting%20No.%206-7).....pdf",
+    "sha256": "0db8af4f06ef142062a83b3242018338fd1e6e384aae374ed4a49a65ed644c23",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "21122019-1.pdf.govdoc.json.zst",
+    "file_id": "f_0db8af4f06ef1420"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

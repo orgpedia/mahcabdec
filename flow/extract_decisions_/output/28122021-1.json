@@ -1,0 +1,109 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "28122021-1",
+  "title": {
+    "mr": "मंत्रिमंडळ बैठका 22 डिसेंबर, 2021 ते 28 डिसेंबर, 2021 (मंत्रिमंडळ बैठका क्र. 94-95)",
+    "en": "22-12-2021 to 28-12-2021 Cabinet Decision (Meeting No. 94-95)"
+  },
+  "date": "2021-12-28",
+  "meetings": [
+    {
+      "number": 94,
+      "date": "2021-12-23",
+      "place": "विधानभवन, मुंबई",
+      "decisions_printed": 1
+    },
+    {
+      "number": 95,
+      "date": "2021-12-27",
+      "place": "विधानभवन, मुंबई",
+      "decisions_printed": 0
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/22-12-2021_to_28-12-2021_Cabinet_Decision_Meeting_No_94-95.pdf",
+    "sha256": "e9359870b2a772941d60c68f6efc46d61da7acce91111aeb76032033c3319f7a",
+    "pages": 3
+  },
+  "govdoc": {
+    "file": "28122021-1.pdf.govdoc.json.zst",
+    "file_id": "f_e9359870b2a77294"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_28122021-1_01",
+      "meeting": {
+        "number": 94,
+        "date": "2021-12-23"
+      },
+      "index_serial": null,
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
+      "department_printed": "महसूल विभाग",
+      "subject": "पुणे इंटरनॅशनल सेंटर यां संस्थेस शासकीय जमिन देण्यास मान्यता",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "land"
+      ],
+      "decision_text": [
+        "इतकी जमीन सशर्त देण्यास आज मंत्रिमंडळाच्या बैठकीत मान्यता देण्यात आली."
+      ],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [
+        "Pune"
+      ],
+      "paragraphs": [
+        {
+          "block": "r106.b12",
+          "page": 2,
+          "text": "पुणे इंटरनॅशनल सेंटर या संस्थेस मौजे पाषाण (ता.हवेली) येथील स.नं.३४-अ मधील २.८० हे. आर. इतकी जमीन सशर्त देण्यास आज मंत्रिमंडळाच्या बैठकीत मान्यता देण्यात आली."
+        },
+        {
+          "block": "r106.b13",
+          "page": 2,
+          "text": "या संस्थेस सामाजिक, शैक्षणिक, सांस्कृतिक प्रयोजनाकरीता ३० वर्षांकरीता भाडेपट्ट्याने जमिन प्रदान करण्यात येणार आहे."
+        },
+        {
+          "block": "r106.b22",
+          "page": 3,
+          "heading": "२७ डिसेंबर २०२१"
+        },
+        {
+          "block": "r106.b17",
+          "page": 3,
+          "heading": "( एकूण निर्णय-० )"
+        },
+        {
+          "block": "r106.b18",
+          "page": 3,
+          "text": "निर्णय नाही"
+        }
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "text_from": "text_layer",
+      "flags": [],
+      "subject_en": "Approval to allot government land to Pune International Centre organization"
+    }
+  ]
+}

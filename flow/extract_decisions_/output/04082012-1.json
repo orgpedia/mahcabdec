@@ -1,0 +1,46 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "04082012-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (बैठक क्र - ८१ - ८३)",
+    "en": "Cabinet Decision (Meeting No.81-83)"
+  },
+  "date": "2012-08-04",
+  "meetings": [
+    {
+      "number": 81,
+      "date": "2012-07-08",
+      "place": "सह्याद्री अतिथीगृह (अधिवेशनाच्या पूर्वसंध्येला)"
+    },
+    {
+      "number": 82,
+      "date": "2012-07-11",
+      "place": "विधानभवन"
+    },
+    {
+      "number": 83,
+      "date": "2012-07-19",
+      "place": "विधानभवन"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decision%20(Meeting%20No.81-83).pdf",
+    "sha256": "0d4fb179773bbb7e01baaa6d5ae86d9b13a492f9c865077ce77a54241b60bdd5",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "04082012-1.pdf.govdoc.json.zst",
+    "file_id": "f_0d4fb179773bbb7e"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

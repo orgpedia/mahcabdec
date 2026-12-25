@@ -1,0 +1,66 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "10032013-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (बैठक क्र ११1 - ११७)",
+    "en": "Cabinet Decision (Meeting No. 111-117)"
+  },
+  "date": "2013-03-10",
+  "meetings": [
+    {
+      "number": 111,
+      "date": "2013-03-10",
+      "place": "सह्याद्री अतिथीगृह"
+    },
+    {
+      "number": 112,
+      "date": "2013-03-14",
+      "place": "विधानभवन"
+    },
+    {
+      "number": 113,
+      "date": "2013-03-19",
+      "place": "विधानभवन"
+    },
+    {
+      "number": 114,
+      "date": "2013-03-20",
+      "place": "विधानभवन"
+    },
+    {
+      "number": 115,
+      "date": "2013-03-26",
+      "place": "विधानभवन"
+    },
+    {
+      "number": 116,
+      "date": "2013-04-04",
+      "place": "विधानभवन"
+    },
+    {
+      "number": 117,
+      "date": "2013-04-09",
+      "place": "विधानभवन"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decision%20(Meeting%20No.%20111-117).pdf",
+    "sha256": "56c5deb09675fea51bf468e620b69dc8707a9a850c3c9606cfe553f7681d541b",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "10032013-1.pdf.govdoc.json.zst",
+    "file_id": "f_56c5deb09675fea5"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

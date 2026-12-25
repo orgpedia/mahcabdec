@@ -14,7 +14,9 @@
 # but Gemini's answers are paid for: kept
 !/export/build_doc_/responses/
 /flow/*/input/
-/flow/*/output/
+/flow/*/output/*
+# but the decisions, a file a PDF; decisions.jsonl is the same again
+!/flow/extract_decisions_/output/*-*.json
 /flow/*/cache/
 /flow/*/logs/
 /flow/*/review/

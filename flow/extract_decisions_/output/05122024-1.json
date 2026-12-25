@@ -1,0 +1,127 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "05122024-1",
+  "title": {
+    "mr": "मंत्रिमंडळाचे निर्णय 5/12/2024 (बैठक क्रमांक १)",
+    "en": "Cabinet Decisions 5/12/2024 (Meeting No.1)"
+  },
+  "date": "2024-12-05",
+  "meetings": [
+    {
+      "number": 1,
+      "date": "2024-12-05"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decisions%201.pdf",
+    "sha256": "f80858b635d818185d2f9fab6cc2342bbc841e0af040f8603f4a7212f32044d6",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "05122024-1.pdf.govdoc.json.zst",
+    "file_id": "f_f80858b635d81818"
+  },
+  "text_from": "text_layer_and_ocr",
+  "counts": {
+    "index_entries": 2,
+    "index_entries_matched": 0,
+    "decisions": 2
+  },
+  "flags": [
+    "index_entries_without_text"
+  ],
+  "index": [
+    {
+      "subject": "महाराष्ट्र विधानमंडळाचे सन २०२४ चे विशेष अधिवेशन अभिनिमंत्रित व संस्थगित करणेबाबत तसेच मा.विधानसभा अध्यक्ष यांची निवड करण्यासाठी तारीख निश्चित करण्यास मान्यता.",
+      "department": "संसदीय कार्य विभाग",
+      "departments": [
+        "parliamentary_affairs"
+      ],
+      "serial": 1
+    },
+    {
+      "subject": "महाराष्ट्र विधानमंडळाचे पहिले अधिवेशन, सन २०२४ मा.राज्यपाल महोदयांच्या अभिभाषणाच्या प्रारूपास मान्यता.",
+      "department": "संसदीय कार्य विभाग",
+      "departments": [
+        "parliamentary_affairs"
+      ],
+      "serial": 2
+    }
+  ],
+  "decisions": [
+    {
+      "number": 1,
+      "id": null,
+      "meeting": {
+        "number": 1,
+        "date": "2024-12-05"
+      },
+      "index_serial": 1,
+      "departments": [
+        {
+          "code": "parliamentary_affairs",
+          "mr": "संसदीय कार्य",
+          "en": "Parliamentary Affairs"
+        }
+      ],
+      "department_printed": "संसदीय कार्य विभाग",
+      "subject": "महाराष्ट्र विधानमंडळाचे सन २०२४ चे विशेष अधिवेशन अभिनिमंत्रित व संस्थगित करणेबाबत तसेच मा.विधानसभा अध्यक्ष यांची निवड करण्यासाठी तारीख निश्चित करण्यास मान्यता.",
+      "subject_in_index": "महाराष्ट्र विधानमंडळाचे सन २०२४ चे विशेष अधिवेशन अभिनिमंत्रित व संस्थगित करणेबाबत तसेच मा.विधानसभा अध्यक्ष यांची निवड करण्यासाठी तारीख निश्चित करण्यास मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Approval for summoning and proroguing Special Session 2024 of Maharashtra Legislature and fixing date for election of Hon'ble Speaker of Legislative Assembly"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "meeting": {
+        "number": 1,
+        "date": "2024-12-05"
+      },
+      "index_serial": 2,
+      "departments": [
+        {
+          "code": "parliamentary_affairs",
+          "mr": "संसदीय कार्य",
+          "en": "Parliamentary Affairs"
+        }
+      ],
+      "department_printed": "संसदीय कार्य विभाग",
+      "subject": "महाराष्ट्र विधानमंडळाचे पहिले अधिवेशन, सन २०२४ मा.राज्यपाल महोदयांच्या अभिभाषणाच्या प्रारूपास मान्यता.",
+      "subject_in_index": "महाराष्ट्र विधानमंडळाचे पहिले अधिवेशन, सन २०२४ मा.राज्यपाल महोदयांच्या अभिभाषणाच्या प्रारूपास मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Approval to the draft of Hon'ble Governor's address for the First Session 2024 of the Maharashtra Legislature"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "04082012-2",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (०१-०८-२०१२) (बैठक क्र - ८४)",
+    "en": "Cabinet Decisions 01-08-2012 (Meeting No. 84)"
+  },
+  "date": "2012-08-04",
+  "meetings": [
+    {
+      "number": 84,
+      "date": "2012-08-04"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decisions%2001-08-2012%20(Meeting%20No.%2084).pdf",
+    "sha256": "4a5f49bfc9096401f2c83494013a07221f4694008071eed24aa3cdfcbf05d5fd",
+    "pages": 2
+  },
+  "govdoc": {
+    "file": "04082012-2.pdf.govdoc.json.zst",
+    "file_id": "f_4a5f49bfc9096401"
+  },
+  "text_from": "text_layer_and_ocr",
+  "counts": {
+    "index_entries": 1,
+    "index_entries_matched": 1,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [
+    {
+      "subject": "मंत्रालय मुख्य इमारतीच्या दुरुस्तीच्या कामास सुरुवात",
+      "department": "सार्वजनिक बांधकाम",
+      "departments": [
+        "public_works"
+      ],
+      "serial": 1,
+      "decision": "MAHCABDEC_04082012-2_01",
+      "likeness": 1.0
+    }
+  ],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_04082012-2_01",
+      "meeting": {
+        "number": 84,
+        "date": "2012-08-04"
+      },
+      "index_serial": 1,
+      "departments": [
+        {
+          "code": "public_works",
+          "mr": "सार्वजनिक बांधकाम",
+          "en": "Public Works"
+        }
+      ],
+      "department_printed": "सार्वजनिक बांधकाम विभाग",
+      "subject": "मंत्रालय मुख्य इमारतीच्या दुरुस्तीच्या कामास सुरुवात",
+      "subject_in_index": "मंत्रालय मुख्य इमारतीच्या दुरुस्तीच्या कामास सुरुवात",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "infrastructure"
+      ],
+      "decision_text": [
+        "यासाठी ८१ कोटी ६४ लाख रुपयांच्या खर्चास आज मान्यता देण्यात आली."
+      ],
+      "amounts": [
+        {
+          "rupees": 816400000,
+          "text": "८१ कोटी ६४ लाख रुपया"
+        }
+      ],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r91.b7",
+          "page": 2,
+          "text": "दिनांक २१ जून रोजी मंत्रालयाच्या मुख्य इमारतीला आग लागून चौथ्या, पाचव्या व सहाव्या मजल्यांची हानी झाली होती. या मजल्यांच्या दुरुस्ती आणि नुतनीकरणाच्या कामास सुरुवात करण्यात येत आहे. यासाठी ८१ कोटी ६४ लाख रुपयांच्या खर्चास आज मान्यता देण्यात आली."
+        },
+        {
+          "block": "r91.b8",
+          "page": 2,
+          "text": "या नुतनीकरणाच्या कामाची देखरेख करण्यासाठी मुख्य सचिवांच्या अध्यक्षतेखाली उच्चस्तरीय समिती स्थापन करण्यात आली आहे. त्याचप्रमाणे आर्किटेक्ट राजा अडेरी यांच्याकडे या नुतनीकरणाचे काम देण्यात आले आहे. त्यांना कॉन्सिल ऑफ आर्किटेक्टनुसार योग्य ते शुल्क अदा करण्यात येणार आहे."
+        }
+      ],
+      "pages": [
+        2,
+        2
+      ],
+      "text_from": "text_layer_and_ocr",
+      "flags": [],
+      "subject_en": "Commencement of repair work of Mantralaya main building"
+    }
+  ]
+}

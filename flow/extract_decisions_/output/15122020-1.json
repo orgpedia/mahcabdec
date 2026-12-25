@@ -1,0 +1,35 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "15122020-1",
+  "title": {
+    "mr": "मंत्रिमंडळ बैठक 13 डिसेंबर, 2020 (मंत्रिमंडळ बैठक क्र.48)",
+    "en": "13-12-2020 Cabinet Decision (Meeting No.48)"
+  },
+  "date": "2020-12-15",
+  "meetings": [
+    {
+      "number": 48,
+      "date": "2020-12-15"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/13-12-2020%20Cabinet%20Decision%20(Meeting%20No.48).pdf",
+    "sha256": "ca1c926a367c9337874c2e99e800f04291b460873938a66791e56489d8146fa6",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "15122020-1.pdf.govdoc.json.zst",
+    "file_id": "f_ca1c926a367c9337"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

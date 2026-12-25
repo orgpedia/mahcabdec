@@ -1,0 +1,66 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "05112014-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय 5 नोव्हेंबर, 2014 (मंत्रिमंडळ बैठक क्र.3)",
+    "en": "5-11-2014 Cabinet Decision (Meeting No 3)"
+  },
+  "date": "2014-11-05",
+  "meetings": [
+    {
+      "number": 3,
+      "date": "2014-11-05"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/5-11-2014%20Cabinet%20Decision%20(Meeting%20No%203)%20.pdf",
+    "sha256": "fb86d057379b0073df74303629778323ad00fd41580dbd841af1732f4796f668",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "05112014-1.pdf.govdoc.json.zst",
+    "file_id": "f_fb86d057379b0073"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_05112014-1_01",
+      "meeting": {
+        "number": 3,
+        "date": "2014-11-05"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "मा.राज्यपालांच्या अभिभाषणाबाबत बैठक.",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "text_layer",
+      "flags": [
+        "no_department",
+        "no_text"
+      ],
+      "subject_en": "Meeting regarding the Hon'ble Governor's address"
+    }
+  ]
+}

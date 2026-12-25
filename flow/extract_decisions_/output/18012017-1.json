@@ -1,0 +1,66 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "18012017-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय 18 जानेवारी, 2017 (मंत्रिमंडळ बैठक क्र.114)",
+    "en": "18-01-2017 Cabinet Decision (Meeting No 114)"
+  },
+  "date": "2017-01-18",
+  "meetings": [
+    {
+      "number": 114,
+      "date": "2017-01-18"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/18-01-2017%20Cabinet%20Decision%20(Meeting%20No%20114).pdf",
+    "sha256": "c3d8ffa1aca1a8ac66515def698c81f6834ad0fcc3cbf073090f49b6410bb54a",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "18012017-1.pdf.govdoc.json.zst",
+    "file_id": "f_c3d8ffa1aca1a8ac"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_18012017-1_01",
+      "meeting": {
+        "number": 114,
+        "date": "2017-01-18"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "( बैठक क्र. ११४ ) महानगरपालिका व जिल्हा परिषद निवडणुका आदर्श आचारसंहिता लागू",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "text_layer",
+      "flags": [
+        "no_department",
+        "no_text"
+      ],
+      "subject_en": "(Meeting no. 114) Model code of conduct enforced for municipal corporation and zilla parishad elections"
+    }
+  ]
+}

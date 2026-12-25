@@ -1,0 +1,35 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "24022021-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय 24 फेब्रुवारी, 2021 (मंत्रिमंडळ बैठक क्र.56)",
+    "en": "24-02-2021 Cabinet Decision (Meeting No.56)"
+  },
+  "date": "2021-02-24",
+  "meetings": [
+    {
+      "number": 56,
+      "date": "2021-02-24"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/24-02-2021%20Cabinet%20Decision%20(Meeting%20No.56).pdf",
+    "sha256": "d7d52c36a6e8a45d35b10cedbee1a1dcd946434a361ca057f10fc2f50b6ecd00",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "24022021-1.pdf.govdoc.json.zst",
+    "file_id": "f_d7d52c36a6e8a45d"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

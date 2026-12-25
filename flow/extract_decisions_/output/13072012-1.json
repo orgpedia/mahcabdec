@@ -1,0 +1,66 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "13072012-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (२२/०६/२०१२) (बैठक क्र - ७७)",
+    "en": "Cabinet Decisions 22-06-2012 (Meeting No. 77)"
+  },
+  "date": "2012-07-13",
+  "meetings": [
+    {
+      "number": 77,
+      "date": "2012-07-13"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decisions%2022-06-2012%20(Meeting%20No.%2077).pdf",
+    "sha256": "331f2824ba39cfe3f544201fe956440b7d9d2857a862bb7f41aeeaf8a96a614e",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "13072012-1.pdf.govdoc.json.zst",
+    "file_id": "f_331f2824ba39cfe3"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_13072012-1_01",
+      "meeting": {
+        "number": 77,
+        "date": "2012-07-13"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "दिनांक २१ जून २०१२ रोजी मंत्रालयाला लागलेल्या आगीसंदर्भात मंत्रिमंडळाची तातडीची विशेष बैठक घेण्यात आली.",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "text_layer",
+      "flags": [
+        "no_department",
+        "no_text"
+      ],
+      "subject_en": "An urgent special meeting of the Cabinet was held regarding the fire that broke out at Mantralaya on 21 June 2012"
+    }
+  ]
+}

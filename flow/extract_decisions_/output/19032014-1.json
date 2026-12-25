@@ -1,0 +1,41 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "19032014-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (१९-०३-२०१४) (बैठक क्र १५७ व १५८)",
+    "en": "Cabinet Decision 19-03-2014 (Meeting No.157 and 158)"
+  },
+  "date": "2014-03-19",
+  "meetings": [
+    {
+      "number": 157,
+      "date": "2014-03-19",
+      "place": "सह्याद्री अतिथिगृह"
+    },
+    {
+      "number": 158,
+      "date": "2014-04-02",
+      "place": "सह्याद्री अतिथिगृह"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/157%20and%20158%20Cabinet%20Meeting%20(Dt.19-03-2014%20%20and%2002-04-2014).pdf",
+    "sha256": "d77b9c07303b1de308e39c942b8fe2ed2716b2f9fe4fa78ce37507468d0fb0c6",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "19032014-1.pdf.govdoc.json.zst",
+    "file_id": "f_d77b9c07303b1de3"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 0
+  },
+  "flags": [
+    "no_decisions"
+  ],
+  "index": [],
+  "decisions": []
+}

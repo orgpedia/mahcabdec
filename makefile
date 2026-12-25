@@ -12,7 +12,7 @@ help_flow:
 	@echo '  make pull_sources      the PDFs of the dataset not here yet, into import/pdfs/; import/pdfs.txt lists them'
 	@echo '  make flow              the GovDoc files (flow/build_doc_/output/), then the decisions as JSON'
 	@echo '                         (flow/extract_decisions_/output/); only what is new or changed is made again'
-	@echo '                         and a web page and a picture of each decision (flow/build_pages_/output/)'
+	@echo '                         and a web page and a picture of each decision (docs/)'
 	@echo '  make count | batch     subjects not in English yet: what Gemini would be sent (free) | sent (paid)'
 	@echo '  make review            Studio on the GovDoc files'
 

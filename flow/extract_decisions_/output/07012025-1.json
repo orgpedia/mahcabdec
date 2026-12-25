@@ -1,0 +1,131 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "07012025-1",
+  "title": {
+    "mr": "मंत्रिमंडळाचे निर्णय 07/01/2025 (बैठक क्रमांक ७)",
+    "en": "Cabinet Decisions 07/01/2025 (Meeting No.7)"
+  },
+  "date": "2025-01-07",
+  "meetings": [
+    {
+      "number": 7,
+      "date": "2025-01-07"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decisions%207.pdf",
+    "sha256": "837c588ecd9c59728676653158eecc6fadcd2e4d20c76cd0d5498d8228bb9c26",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "07012025-1.pdf.govdoc.json.zst",
+    "file_id": "f_837c588ecd9c5972"
+  },
+  "text_from": "text_layer_and_ocr",
+  "counts": {
+    "index_entries": 2,
+    "index_entries_matched": 0,
+    "decisions": 2
+  },
+  "flags": [
+    "index_entries_without_text"
+  ],
+  "index": [
+    {
+      "subject": "शासनाच्या प्रचलित सार्वजनिक खाजगी सहभाग धोरण २०१४ मध्ये सुधारणा करणे",
+      "department": "सार्वजनिक बांधकाम विभाग- रस्ते",
+      "departments": [
+        "public_works"
+      ],
+      "serial": 1
+    },
+    {
+      "subject": "महाराष्ट्र शासन कार्यनियमावलीमध्ये सुधारणा करण्याबाबत",
+      "department": "सामान्य प्रशासन विभाग- प्रशासकीय सुधारणा (रचना व कार्यपध्दती)",
+      "departments": [
+        "general_administration"
+      ],
+      "serial": 2
+    }
+  ],
+  "decisions": [
+    {
+      "number": 1,
+      "id": null,
+      "meeting": {
+        "number": 7,
+        "date": "2025-01-07"
+      },
+      "index_serial": 1,
+      "departments": [
+        {
+          "code": "public_works",
+          "mr": "सार्वजनिक बांधकाम",
+          "en": "Public Works"
+        }
+      ],
+      "department_printed": "सार्वजनिक बांधकाम विभाग- रस्ते",
+      "subject": "शासनाच्या प्रचलित सार्वजनिक खाजगी सहभाग धोरण २०१४ मध्ये सुधारणा करणे",
+      "subject_in_index": "शासनाच्या प्रचलित सार्वजनिक खाजगी सहभाग धोरण २०१४ मध्ये सुधारणा करणे",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "policy"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "To amend the existing Public Private Partnership Policy 2014 of the government"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "meeting": {
+        "number": 7,
+        "date": "2025-01-07"
+      },
+      "index_serial": 2,
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
+      "department_printed": "सामान्य प्रशासन विभाग- प्रशासकीय सुधारणा (रचना व कार्यपध्दती)",
+      "subject": "महाराष्ट्र शासन कार्यनियमावलीमध्ये सुधारणा करण्याबाबत",
+      "subject_in_index": "महाराष्ट्र शासन कार्यनियमावलीमध्ये सुधारणा करण्याबाबत",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "rules"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Regarding amendment in the Maharashtra Government Rules of Business"
+    }
+  ]
+}

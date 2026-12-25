@@ -1,0 +1,401 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "15122024-1",
+  "title": {
+    "mr": "मंत्रिमंडळाचे निर्णय 15/12/2024 (बैठक क्रमांक ४)",
+    "en": "Cabinet Decisions 15/12/2024 (Meeting No.4)"
+  },
+  "date": "2024-12-15",
+  "meetings": [
+    {
+      "number": 4,
+      "date": "2024-12-15"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decisions%204.pdf",
+    "sha256": "0821bf290b0caffeb48e209a8285759c138d288b3c788c613951fe6724052b43",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "15122024-1.pdf.govdoc.json.zst",
+    "file_id": "f_0821bf290b0caffe"
+  },
+  "text_from": "text_layer_and_ocr",
+  "counts": {
+    "index_entries": 7,
+    "index_entries_matched": 0,
+    "decisions": 7
+  },
+  "flags": [
+    "index_entries_without_text"
+  ],
+  "index": [
+    {
+      "subject": "(1) सन २०२४ २०२५ या वर्षाच्या पुरवण्या मागण्या सादर करण्यास मान्यता. सन २०२४-२०२५ या वर्षाच्या पुरवणी विनियोजन विधेयक सादर करण्यास मान्यता.",
+      "department": "वित्त विभाग",
+      "departments": [
+        "finance"
+      ],
+      "serial": 1
+    },
+    {
+      "subject": "महाराष्ट्र मूल्यवर्धित कर अधिनियम, २००२ मध्ये सुधारणा करण्यास मान्यता.",
+      "department": "वित्त विभाग",
+      "departments": [
+        "finance"
+      ],
+      "serial": 2
+    },
+    {
+      "subject": "महाराष्ट्र खाजगी विद्यापीठे (स्थापना व विनियमन) अधिनियम, २०२३ मध्ये सुधारणा- कलम ५(९)(ख) मधील सुधारणा अनुसूची भाग-२ मध्ये अथर्व विद्यापीठ, मुंबई, इंदिरा विद्यापीठ, पुणे ब नयनता विद्यापीठ, पुणे या विद्यापीठांच्या नावाचा समावेश करण्यास मान्यता.",
+      "department": "उच्च व तंत्र शिक्षण विभाग",
+      "departments": [
+        "higher_technical_education"
+      ],
+      "serial": 3
+    },
+    {
+      "subject": "महाराष्ट्र कारागृह व सुधारसेवा अधिनियम, २०२४ संबंधी विधेयक सादर करण्यास व याबाबतचा प्रस्तावित अध्यादेश मागे घेण्यास मान्यता.",
+      "department": "गृह विभाग",
+      "departments": [
+        "home"
+      ],
+      "serial": 4
+    },
+    {
+      "subject": "महाराष्ट्र विशेष जन सुरक्षा विधेयक मांडण्यास मान्यता.",
+      "department": "गृह विभाग",
+      "departments": [
+        "home"
+      ],
+      "serial": 5
+    },
+    {
+      "subject": "ऑगस्ट, २०२४ या कालावधीत वर्धा जिल्ह्यातील आवी येथे संत्रा पिकाच्या फळगळतीमुळे झालेल्या नुकसानीसाठी तसेच जुलै ते ऑगस्ट, २०२४ या कालावधीत अमरावती, अकोला व बुलढाणा जिल्ह्यातील सततच्या पावसामुळे संत्रा पिकाच्या फळगळतीमुळे झालेल्या नुकसानीस विशेष बाब म्हणून मदत देण्याबाबत",
+      "department": "मदत व पुनर्वसन विभाग",
+      "departments": [
+        "relief"
+      ],
+      "serial": 6
+    },
+    {
+      "subject": "महाराष्ट्र सार्वजनिक विद्यापीठ (सुधारणा) अधिनियम, २०२२ मध्ये सुधारणा करणे तसेच वारणा विद्यापीठ, वारणानगर, कोल्हापूर हे समूह विद्यापीठ स्थापन करणेबाबत",
+      "department": "उच्च व तंत्र शिक्षण विभाग",
+      "departments": [
+        "higher_technical_education"
+      ],
+      "serial": 7
+    }
+  ],
+  "decisions": [
+    {
+      "number": 1,
+      "id": null,
+      "meeting": {
+        "number": 4,
+        "date": "2024-12-15"
+      },
+      "index_serial": 1,
+      "departments": [
+        {
+          "code": "finance",
+          "mr": "वित्त",
+          "en": "Finance"
+        }
+      ],
+      "department_printed": "वित्त विभाग",
+      "subject": "(1) सन २०२४ २०२५ या वर्षाच्या पुरवण्या मागण्या सादर करण्यास मान्यता. सन २०२४-२०२५ या वर्षाच्या पुरवणी विनियोजन विधेयक सादर करण्यास मान्यता.",
+      "subject_in_index": "(1) सन २०२४ २०२५ या वर्षाच्या पुरवण्या मागण्या सादर करण्यास मान्यता. सन २०२४-२०२५ या वर्षाच्या पुरवणी विनियोजन विधेयक सादर करण्यास मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "legislation"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "(1) Approval to present the supplementary demands for the year 2024-2025. Approval to introduce the Supplementary Appropriation Bill for the year 2024-2025"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "meeting": {
+        "number": 4,
+        "date": "2024-12-15"
+      },
+      "index_serial": 2,
+      "departments": [
+        {
+          "code": "finance",
+          "mr": "वित्त",
+          "en": "Finance"
+        }
+      ],
+      "department_printed": "वित्त विभाग",
+      "subject": "महाराष्ट्र मूल्यवर्धित कर अधिनियम, २००२ मध्ये सुधारणा करण्यास मान्यता.",
+      "subject_in_index": "महाराष्ट्र मूल्यवर्धित कर अधिनियम, २००२ मध्ये सुधारणा करण्यास मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "legislation"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [
+        {
+          "name": "महाराष्ट्र मूल्यवर्धित कर अधिनियम",
+          "year": "2002"
+        }
+      ],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Approval to amend the Maharashtra Value Added Tax Act, 2002"
+    },
+    {
+      "number": 3,
+      "id": null,
+      "meeting": {
+        "number": 4,
+        "date": "2024-12-15"
+      },
+      "index_serial": 3,
+      "departments": [
+        {
+          "code": "higher_technical_education",
+          "mr": "उच्च व तंत्र शिक्षण",
+          "en": "Higher and Technical Education"
+        }
+      ],
+      "department_printed": "उच्च व तंत्र शिक्षण विभाग",
+      "subject": "महाराष्ट्र खाजगी विद्यापीठे (स्थापना व विनियमन) अधिनियम, २०२३ मध्ये सुधारणा- कलम ५(९)(ख) मधील सुधारणा अनुसूची भाग-२ मध्ये अथर्व विद्यापीठ, मुंबई, इंदिरा विद्यापीठ, पुणे ब नयनता विद्यापीठ, पुणे या विद्यापीठांच्या नावाचा समावेश करण्यास मान्यता.",
+      "subject_in_index": "महाराष्ट्र खाजगी विद्यापीठे (स्थापना व विनियमन) अधिनियम, २०२३ मध्ये सुधारणा- कलम ५(९)(ख) मधील सुधारणा अनुसूची भाग-२ मध्ये अथर्व विद्यापीठ, मुंबई, इंदिरा विद्यापीठ, पुणे ब नयनता विद्यापीठ, पुणे या विद्यापीठांच्या नावाचा समावेश करण्यास मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "legislation"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [
+        {
+          "name": "महाराष्ट्र खाजगी विद्यापीठे (स्थापना व विनियमन) अधिनियम",
+          "year": "2023"
+        }
+      ],
+      "districts": [
+        "Mumbai",
+        "Pune"
+      ],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Amendment to the Maharashtra Private Universities (Establishment and Regulation) Act, 2023 - amendment in Section 5(9)(b), approval to include the names of Atharva University, Mumbai, Indira University, Pune, and Nayanta University, Pune in Schedule Part-2"
+    },
+    {
+      "number": 4,
+      "id": null,
+      "meeting": {
+        "number": 4,
+        "date": "2024-12-15"
+      },
+      "index_serial": 4,
+      "departments": [
+        {
+          "code": "home",
+          "mr": "गृह",
+          "en": "Home"
+        }
+      ],
+      "department_printed": "गृह विभाग",
+      "subject": "महाराष्ट्र कारागृह व सुधारसेवा अधिनियम, २०२४ संबंधी विधेयक सादर करण्यास व याबाबतचा प्रस्तावित अध्यादेश मागे घेण्यास मान्यता.",
+      "subject_in_index": "महाराष्ट्र कारागृह व सुधारसेवा अधिनियम, २०२४ संबंधी विधेयक सादर करण्यास व याबाबतचा प्रस्तावित अध्यादेश मागे घेण्यास मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "legislation"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [
+        {
+          "name": "महाराष्ट्र कारागृह व सुधारसेवा अधिनियम",
+          "year": "2024"
+        }
+      ],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Approval to introduce the Bill regarding the Maharashtra Prisons and Correctional Services Act, 2024 and to withdraw the proposed ordinance in this regard"
+    },
+    {
+      "number": 5,
+      "id": null,
+      "meeting": {
+        "number": 4,
+        "date": "2024-12-15"
+      },
+      "index_serial": 5,
+      "departments": [
+        {
+          "code": "home",
+          "mr": "गृह",
+          "en": "Home"
+        }
+      ],
+      "department_printed": "गृह विभाग",
+      "subject": "महाराष्ट्र विशेष जन सुरक्षा विधेयक मांडण्यास मान्यता.",
+      "subject_in_index": "महाराष्ट्र विशेष जन सुरक्षा विधेयक मांडण्यास मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "legislation"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [
+        {
+          "name": "महाराष्ट्र विशेष जन सुरक्षा विधेयक"
+        }
+      ],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Approval to introduce the Maharashtra Special Public Security Bill"
+    },
+    {
+      "number": 6,
+      "id": null,
+      "meeting": {
+        "number": 4,
+        "date": "2024-12-15"
+      },
+      "index_serial": 6,
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
+      "department_printed": "मदत व पुनर्वसन विभाग",
+      "subject": "ऑगस्ट, २०२४ या कालावधीत वर्धा जिल्ह्यातील आवी येथे संत्रा पिकाच्या फळगळतीमुळे झालेल्या नुकसानीसाठी तसेच जुलै ते ऑगस्ट, २०२४ या कालावधीत अमरावती, अकोला व बुलढाणा जिल्ह्यातील सततच्या पावसामुळे संत्रा पिकाच्या फळगळतीमुळे झालेल्या नुकसानीस विशेष बाब म्हणून मदत देण्याबाबत",
+      "subject_in_index": "ऑगस्ट, २०२४ या कालावधीत वर्धा जिल्ह्यातील आवी येथे संत्रा पिकाच्या फळगळतीमुळे झालेल्या नुकसानीसाठी तसेच जुलै ते ऑगस्ट, २०२४ या कालावधीत अमरावती, अकोला व बुलढाणा जिल्ह्यातील सततच्या पावसामुळे संत्रा पिकाच्या फळगळतीमुळे झालेल्या नुकसानीस विशेष बाब म्हणून मदत देण्याबाबत",
+      "kicker": null,
+      "outcome": "reported",
+      "topics": [
+        "grants_and_relief"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [
+        "Akola",
+        "Amravati",
+        "Buldhana",
+        "Wardha"
+      ],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Regarding providing relief as a special case for the loss caused due to fruit drop of orange crop at Aavi in Wardha district during August, 2024, as well as for the loss caused due to fruit drop of orange crop due to continuous rains in Amravati, Akola and Buldhana districts during July to August, 2024"
+    },
+    {
+      "number": 7,
+      "id": null,
+      "meeting": {
+        "number": 4,
+        "date": "2024-12-15"
+      },
+      "index_serial": 7,
+      "departments": [
+        {
+          "code": "higher_technical_education",
+          "mr": "उच्च व तंत्र शिक्षण",
+          "en": "Higher and Technical Education"
+        }
+      ],
+      "department_printed": "उच्च व तंत्र शिक्षण विभाग",
+      "subject": "महाराष्ट्र सार्वजनिक विद्यापीठ (सुधारणा) अधिनियम, २०२२ मध्ये सुधारणा करणे तसेच वारणा विद्यापीठ, वारणानगर, कोल्हापूर हे समूह विद्यापीठ स्थापन करणेबाबत",
+      "subject_in_index": "महाराष्ट्र सार्वजनिक विद्यापीठ (सुधारणा) अधिनियम, २०२२ मध्ये सुधारणा करणे तसेच वारणा विद्यापीठ, वारणानगर, कोल्हापूर हे समूह विद्यापीठ स्थापन करणेबाबत",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "legislation",
+        "new_institution"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [
+        {
+          "name": "महाराष्ट्र सार्वजनिक विद्यापीठ (सुधारणा) अधिनियम",
+          "year": "2022"
+        }
+      ],
+      "districts": [
+        "Kolhapur"
+      ],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Regarding amending the Maharashtra Public Universities (Amendment) Act, 2022 as well as establishing Warana University, Warananagar, Kolhapur as a cluster university"
+    }
+  ]
+}

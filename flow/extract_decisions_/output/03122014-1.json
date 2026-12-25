@@ -1,0 +1,68 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "03122014-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय 3 डिसेंबर, 2014 (मंत्रिमंडळ बैठक क्र.7)",
+    "en": "3-12-2014 Cabinet Decision (Meeting No 7)"
+  },
+  "date": "2014-12-03",
+  "meetings": [
+    {
+      "number": 7,
+      "date": "2014-12-03"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/3-12-2014%20Cabinet%20Decision%20(Meeting%20No%207).pdf",
+    "sha256": "016e72d23a88a85a1e4f7838b43f13c1779ecea8fff8df987a342d8ea1420a46",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "03122014-1.pdf.govdoc.json.zst",
+    "file_id": "f_016e72d23a88a85a"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_03122014-1_01",
+      "meeting": {
+        "number": 7,
+        "date": "2014-12-03"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "चितळे समितीच्या अहवालावर चर्चा.",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [
+        "committee"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "text_layer",
+      "flags": [
+        "no_department",
+        "no_text"
+      ],
+      "subject_en": "Discussion on the report of the Chitale Committee"
+    }
+  ]
+}

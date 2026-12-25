@@ -1,0 +1,88 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "14122024-1",
+  "title": {
+    "mr": "मंत्रिमंडळाचे निर्णय 14/12/2024 (बैठक क्रमांक ३)",
+    "en": "Cabinet Decisions 14/12/2024 (Meeting No.3)"
+  },
+  "date": "2024-12-14",
+  "meetings": [
+    {
+      "number": 3,
+      "date": "2024-12-14"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decisions%203.pdf",
+    "sha256": "2d48c20c7a5a9745cf149ad3456bea437d184a4092cd434d548bf383d835becb",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "14122024-1.pdf.govdoc.json.zst",
+    "file_id": "f_2d48c20c7a5a9745"
+  },
+  "text_from": "text_layer_and_ocr",
+  "counts": {
+    "index_entries": 1,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [
+    "index_entries_without_text"
+  ],
+  "index": [
+    {
+      "subject": "मा.राज्यपालांनी प्रख्यापित केलेले सन २०२४ चे महाराष्ट्र अध्यादेश क्रमांक ५ ते अध्यादेश क्रमांक २८ यांचे राज्य विधानमंडळाच्या अधिनियमात रूपांतर करण्याकरिता विधेयके मांडण्यास मान्यता.",
+      "department": "विधिवन्यायविभाग",
+      "departments": [
+        "law_judiciary"
+      ],
+      "serial": 1
+    }
+  ],
+  "decisions": [
+    {
+      "number": 1,
+      "id": null,
+      "meeting": {
+        "number": 3,
+        "date": "2024-12-14"
+      },
+      "index_serial": 1,
+      "departments": [
+        {
+          "code": "law_judiciary",
+          "mr": "विधि व न्याय",
+          "en": "Law and Judiciary"
+        }
+      ],
+      "department_printed": "विधिवन्यायविभाग",
+      "subject": "मा.राज्यपालांनी प्रख्यापित केलेले सन २०२४ चे महाराष्ट्र अध्यादेश क्रमांक ५ ते अध्यादेश क्रमांक २८ यांचे राज्य विधानमंडळाच्या अधिनियमात रूपांतर करण्याकरिता विधेयके मांडण्यास मान्यता.",
+      "subject_in_index": "मा.राज्यपालांनी प्रख्यापित केलेले सन २०२४ चे महाराष्ट्र अध्यादेश क्रमांक ५ ते अध्यादेश क्रमांक २८ यांचे राज्य विधानमंडळाच्या अधिनियमात रूपांतर करण्याकरिता विधेयके मांडण्यास मान्यता.",
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [
+        "legislation"
+      ],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [
+        {
+          "name": "महाराष्ट्र अध्यादेश"
+        }
+      ],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Approval to introduce bills for converting Maharashtra Ordinance Nos. 5 to 28 of 2024 promulgated by the Hon. Governor into Acts of the State Legislature"
+    }
+  ]
+}

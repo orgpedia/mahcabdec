@@ -1,0 +1,71 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "11112014-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय 11 नोव्हेंबर, 2014 (मंत्रिमंडळ बैठक क्र.4)",
+    "en": "11-11-2014 Cabinet Decision (Meeting No 4)"
+  },
+  "date": "2014-11-11",
+  "meetings": [
+    {
+      "number": 4,
+      "date": "2014-11-11"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/11-11-2014%20Cabinet%20Decision%20(Meeting%20No%204).pdf",
+    "sha256": "3788c21040021615aec30b431f1763efd81ae6495b1d3a17eb0b0e003fc7a54b",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "11112014-1.pdf.govdoc.json.zst",
+    "file_id": "f_3788c21040021615"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_11112014-1_01",
+      "meeting": {
+        "number": 4,
+        "date": "2014-11-11"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "दि. १० ते १२ नोव्हेंबर २०१४ चे तीन दिवसाचे विशेष अधिवेशन",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r91.b4",
+          "page": 1,
+          "text": "संस्थगित व हिवाळी अधिवेशन अभिनिमंत्रित करण्याबाबत."
+        }
+      ],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "text_layer",
+      "flags": [
+        "no_department"
+      ],
+      "subject_en": "Three-day special session from 10 to 12 November 2014"
+    }
+  ]
+}

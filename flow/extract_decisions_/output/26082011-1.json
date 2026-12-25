@@ -1,0 +1,143 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "26082011-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (२६.०८.२०११) (बैठक क्र - ४१)",
+    "en": "Cabinet Decision (26.08.2011) (Meeting No.41)"
+  },
+  "date": "2011-08-26",
+  "meetings": [
+    {
+      "number": 41,
+      "date": "2011-08-26"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decision%20(26.08.2011)%20(Meeting%20No.41).pdf",
+    "sha256": "ec51622e7f302904163969a3447d66487cb99dd0932d4d55937ffb20e469a1f6",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "26082011-1.pdf.govdoc.json.zst",
+    "file_id": "f_ec51622e7f302904"
+  },
+  "text_from": "ocr",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 2
+  },
+  "flags": [
+    "no_index"
+  ],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_26082011-1_01",
+      "meeting": {
+        "number": 41,
+        "date": "2011-08-26"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "मुंबई, दि. २६ : राज्य मंत्रिमंडळाच्या आज झालेल्या बैठकोत पुढील निर्णय घेण्यात आला.",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "no_text",
+        "read_by_ocr"
+      ],
+      "subject_en": "Mumbai, 26th: Following decision was taken in the meeting of the state cabinet held today"
+    },
+    {
+      "number": 2,
+      "id": "MAHCABDEC_26082011-1_02",
+      "meeting": {
+        "number": 41,
+        "date": "2011-08-26"
+      },
+      "index_serial": null,
+      "departments": [],
+      "department_printed": null,
+      "subject": "नागपूर महापालिकेमध्ये आता १४५ सदस्य राज्य मंत्रिमंडळाची मान्यता",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [],
+      "decision_text": [
+        "सन २०११ च्या जनगणनेनुसार लोकसंख्येच्या आधारावर नागपूर महानगरपालिकेची सदस्य संख्या १३६ वरून १४५ इतको करण्यास आज राज्य मंत्रिमंडळाच्या बैठकीत मान्यता देण्यात आली."
+      ],
+      "amounts": [
+        {
+          "rupees": 2405000,
+          "text": "२४ लाख ५ हजार"
+        }
+      ],
+      "posts": [],
+      "acts": [
+        {
+          "name": "मुंबई प्रांतिक महानगरपालिका अधिनियम",
+          "year": "1949"
+        },
+        {
+          "name": "नागपूर शहर महानगरपालिका अधिनियम"
+        },
+        {
+          "name": "नागपूर शहर महानगरपालिका अधिनियम",
+          "year": "1948"
+        }
+      ],
+      "districts": [
+        "Nagpur"
+      ],
+      "paragraphs": [
+        {
+          "block": "r114.b6",
+          "page": 1,
+          "text": "सन २०११ च्या जनगणनेनुसार लोकसंख्येच्या आधारावर नागपूर महानगरपालिकेची सदस्य संख्या १३६ वरून १४५ इतको करण्यास आज राज्य मंत्रिमंडळाच्या बैठकीत मान्यता देण्यात आली."
+        },
+        {
+          "block": "r114.b7",
+          "page": 1,
+          "text": "मुंबई प्रांतिक महानगरपालिका अधिनियम, १९४९ नुसार कारभार चालणाऱ्या महानगरपालिकेतील पालिका सदस्यांची संख्या महानगरपालिकेतील लोकसंख्येच्या आधारावर निश्चित करण्याची तरतूद आहे. तथापि, नागपूर शहर महानगरपालिका अधिनियमात पालिका सदस्यांची संख्या नेमकेपणे नमूद करण्यात आली आहे. नागपूर शहर महानगरपालिका अधिनियम, १९४८ च्या कलम ९ मध्ये यापूर्वीची नागपूर शहर महानगरपालिका सदस्य संख्या सन २००१ च्या जनगणनेनुसार १३६ इतकी निश्चित करण्यात आली होती. २०११ च्या"
+        },
+        {
+          "block": "r114.b8",
+          "page": 1,
+          "text": "निश्चित"
+        },
+        {
+          "block": "r114.b9",
+          "page": 1,
+          "text": "जनगणनेनुसार नागपूर महानगरपालिकेची लोकसंख्या २४ लाख ५ हजार ४२१ एवढी आहे."
+        }
+      ],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "no_department",
+        "read_by_ocr"
+      ],
+      "subject_en": "Now 145 members in Nagpur Municipal Corporation, state cabinet's approval"
+    }
+  ]
+}

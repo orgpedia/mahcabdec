@@ -39,7 +39,8 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
   day = None  # a meeting's date heads its decisions until the next one's
   for d in file.documents:
     if d.doc_type != COVER:
-      day = next((a.value for a in notes.get(d.id, []) if a.label == "mahcabdec:meeting_date"), day)
+      printed = next((a.value for a in notes.get(d.id, []) if a.label == "mahcabdec:meeting_date"), None)
+      day = _right_year(printed, record.get("Date")) if printed else day
       decisions.append(_decision(d, items, notes.get(d.id, []), entry_of.get(d.id), meetings, day, bool(index), by_ocr))
   others = bool(decisions)
   for e in index:
@@ -116,6 +117,13 @@ def _meetings(items: dict[str, parts.Item], numbers: list[int], date: Optional[s
         if len(cells) > 3 and re.fullmatch(r"[\d०-९]{1,2}", cells[-1]):
           row["decisions_printed"] = int(ascii_digits(cells[-1]))
   return list(out.values())
+
+
+def _right_year(day: str, date: Optional[str]) -> str:
+  """A meeting's date as printed, but one a year or more from the listing's date has its year misread ("२०२९" of २०११)."""
+  if not date or abs(int(day[:4]) - int(date[:4])) <= 1:
+    return day
+  return _near(int(day[8:10]), int(day[5:7]), date)
 
 
 def _near(day: int, month: int, date: str) -> str:

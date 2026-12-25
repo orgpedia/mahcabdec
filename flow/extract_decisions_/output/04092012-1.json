@@ -1,0 +1,82 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "04092012-1",
+  "title": {
+    "mr": "मंत्रिमंडळ निर्णय (०४-०९-२०१२) (बैठक क्र - ८९)",
+    "en": "Cabinet Decisions 04-09-2012 (Meeting No. 89)"
+  },
+  "date": "2012-09-04",
+  "meetings": [
+    {
+      "number": 89,
+      "date": "2012-09-04"
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Cabinet%20Decisions%2004-09-2012%20(Meeting%20No.%2089).pdf",
+    "sha256": "9e321c560623fbfc16e0e59a7604185eed9d437e1ed1421e45a21436f1369947",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "04092012-1.pdf.govdoc.json.zst",
+    "file_id": "f_9e321c560623fbfc"
+  },
+  "text_from": "text_layer",
+  "counts": {
+    "index_entries": 1,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [
+    "index_entries_without_text"
+  ],
+  "index": [
+    {
+      "subject": "केंद्र आणि राज्य संबंध आयोगाच्या शिफारशींबाबत सादरीकरण",
+      "department": "सामान्य प्रशासन",
+      "departments": [
+        "general_administration"
+      ],
+      "serial": 1
+    }
+  ],
+  "decisions": [
+    {
+      "number": 1,
+      "id": null,
+      "meeting": {
+        "number": 89,
+        "date": "2012-09-04"
+      },
+      "index_serial": 1,
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
+      "department_printed": "सामान्य प्रशासन",
+      "subject": "केंद्र आणि राज्य संबंध आयोगाच्या शिफारशींबाबत सादरीकरण",
+      "subject_in_index": "केंद्र आणि राज्य संबंध आयोगाच्या शिफारशींबाबत सादरीकरण",
+      "kicker": null,
+      "outcome": "unstated",
+      "topics": [],
+      "decision_text": [],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": null,
+      "flags": [
+        "index_only"
+      ],
+      "subject_en": "Presentation regarding recommendations of Centre-State Relations Commission"
+    }
+  ]
+}
