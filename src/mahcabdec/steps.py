@@ -75,6 +75,14 @@ def stars(words: list[Word]) -> None:
         x.text = "**" if len(re.findall("[नगम]", x.text)) > 1 else "*"
 
 
+MOBILE = re.compile(r"(?<![\d०-९])[0०]?[6-9६-९][\d०-९]{9}(?![\d०-९])")
+
+
+def without_mobiles(text: str) -> str:
+  """A person's mobile number is not kept (as on the GR pages, mahgrs.md §W22); an office's landline or helpline is."""
+  return MOBILE.sub("XXXX", text)
+
+
 class CabinetTextConfig(PdfTextConfig):
   outline_segments: int = Field(default=8, ge=2)  # a path with this many segments may be letters; fewer, a rule
   outline_height: tuple[float, float] = (2, 60)  # and it is this high, in points
@@ -124,7 +132,7 @@ def stroke_widths(image: Any, boxes: list[tuple[int, int, int, int]]) -> list[fl
   return out
 
 
-@task(name="cabinet_text", version=8, tool="extractor", writes=["pages", "styles", "issues"],
+@task(name="cabinet_text", version=9, tool="extractor", writes=["pages", "styles", "issues"],
       requires={"pip": ["unipdf"], "apt": ["tesseract-ocr"]}, reads_source=True)
 def cabinet_text(file: GovFile, config: CabinetTextConfig, ctx: Context) -> GovFile:
   """The words of each page (see the module's text): pdf_text's, then the outlined and the recoded text by OCR."""
@@ -213,6 +221,11 @@ def cabinet_text(file: GovFile, config: CabinetTextConfig, ctx: Context) -> GovF
       issue("core:text_by_ocr", p.page, new[0].id if new else None,
             f"page {p.page}: text drawn as {paths} shapes, with no letters; read by OCR (tesseract): {len(new)} words",
             {"kind": kind, "paths": paths, "ocr_words": len(new)})
+  for p in file.pages:
+    for w in p.words:
+      if (masked := without_mobiles(w.text)) != w.text:
+        w.original_text, w.text = None, masked
+        ctx.metric("mobiles_masked", 1)
   return file
 
 

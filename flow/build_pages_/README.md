@@ -7,7 +7,7 @@ browser as it is. GitHub Pages is to serve `docs/` of `main` at <https://mahcabd
 The pages follow those of the departments' GRs (<https://mahadmin.orgpedia.in>): the layout, style, script and way of
 drawing the pictures are `mahdept`'s (orgpedia/template.mahdept). `src/mahcabdec/pages.py` adds what a decision needs: only
 its own blocks, with its number and its closing rule; the PDF's colours, underlines and bullets; and its facts in the
-माहिती panel (date, English subject, department, meeting, pages, archive.org copy).
+माहिती panel (date, English subject, department, meeting, pages, archive.org copy: the PDF's item there, else its Wayback Machine copy).
 
 A decision that only the PDF's index names has no page. `docs/` also has what the
 site needs: `CNAME`, the sitemap, `robots.txt`, `index.html` (on to the search site) and `404.html`.
