@@ -73,3 +73,9 @@ flow:
   - name: values
     task: value_tagger
     config: {kinds: [contact, identifier, date, financial_year, year, percent, provision]}
+
+  # Each decision's subject in English, and nothing else of it. `make flow` never pays: a subject whose answer is not kept
+  # in responses/ is written to review/tmp/defer.jsonl for `make batch` (make count: what it would send, free).
+  - name: subjects_en
+    task: cabinet_subjects
+    config: {model: gemini-3.8-flash, instructions: prompts/subjects_en.md}

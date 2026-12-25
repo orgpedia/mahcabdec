@@ -45,8 +45,12 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
   for e in index:
     if not e.get("decision"):
       decisions.append(_index_only(e, meetings, others))
+  english = {a.value["mr"]: a.value["en"] for a in file.annotations if a.label == "mahcabdec:subject_en"}
   for n, x in enumerate(decisions, 1):
     x["number"] = n
+    x["subject_en"] = english.get(" ".join((x["subject"] or "").split()))
+    if x["subject_en"] and _numbers(x["subject"]) != _numbers(x["subject_en"]):
+      x["flags"].append("subject_en_numbers_differ")
   matched = sum("decision" in e for e in index)
   doubts = []
   if not decisions:
@@ -69,6 +73,11 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
     "index": index,
     "decisions": decisions,
   }
+
+
+def _numbers(text: str) -> list[str]:
+  """The numbers a text has in digits, in order of size: a translation keeps them all."""
+  return sorted(re.sub(r"[,.]+$", "", n).replace(",", "") for n in re.findall(r"[0-9][0-9,.]*", ascii_digits(text)))
 
 
 def _text_from(share: float) -> str:

@@ -4,6 +4,7 @@
             import/pdfs.txt then lists every PDF here (docflow.md §N25: the sources to process)
   extract   the decisions of each GovDoc file in input/ as output/<key>.json, and all of them, one a line, in
             output/decisions.jsonl (run in flow/extract_decisions_/)
+  pages     a web page of each decision and a picture of the PDF's page it starts on (run in flow/build_pages_/)
 """
 
 import argparse
@@ -50,12 +51,17 @@ def _order(name: str) -> tuple[str, str]:
   return day[4:] + day[2:4] + day[:2], n
 
 
-def extract_all(source: Path, target: Path, jobs: int, link: Optional[Path] = None) -> int:
+def link_files(link: Optional[Path], source: Path) -> None:
+  """A link in the source folder to each GovDoc file of another task's output."""
   if link:
     source.mkdir(parents=True, exist_ok=True)
     for path in link.glob(f"*{SUFFIX}"):
       if not (source / path.name).is_symlink():
         (source / path.name).symlink_to(os.path.relpath(path.absolute(), source.absolute()))
+
+
+def extract_all(source: Path, target: Path, jobs: int, link: Optional[Path] = None) -> int:
+  link_files(link, source)
   files = sorted(source.glob(f"*{SUFFIX}"), key=lambda p: _order(p.name.removesuffix(SUFFIX)))
   target.mkdir(parents=True, exist_ok=True)
   counts: Counter[str] = Counter()
@@ -85,5 +91,17 @@ def main() -> int:
   ex.add_argument("--link", type=Path, help="first link this folder's GovDoc files into the source folder")
   ex.add_argument("--target", type=Path, default=Path("output"))
   ex.add_argument("--jobs", type=int, default=6)
+  pg = sub.add_parser("pages")
+  pg.add_argument("--source", type=Path, default=Path("input"))
+  pg.add_argument("--link", type=Path, help="first link this folder's GovDoc files into the source folder")
+  pg.add_argument("--target", type=Path, default=Path("output"))
+  pg.add_argument("--pdfs", type=Path, default=Path("../../import/pdfs"))
+  pg.add_argument("--infos", type=Path, default=Path("../../import/infos"))
+  pg.add_argument("--jobs", type=int, default=6)
   args = ap.parse_args()
+  if args.program == "pages":
+    from mahcabdec.pages import make
+
+    link_files(args.link, args.source)
+    return make(args.source, args.target, args.pdfs, args.infos, args.jobs)
   return sources(Path.cwd()) if args.program == "sources" else extract_all(args.source, args.target, args.jobs, args.link)

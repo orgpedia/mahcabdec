@@ -16,6 +16,7 @@
                   it cut into a paragraph of its own.
   cabinet_splitter  the cover with its index as one document and each decision as its child (parts.py says how).
   cabinet_tagger  the parts of both, as roles: the index's rows, a decision's department, subject and body.
+  cabinet_subjects  each decision's subject in English, by docflow's translator (Gemini; an answer is paid once and kept).
 """
 
 import re
@@ -31,6 +32,7 @@ from docflow.tasks.ocr import engine_words, tesseract_version
 from docflow.tasks.pdftables import TableFinderConfig, _paragraphs, _Tables, _Text, pdftable_finder
 from docflow.tasks.pdftext import PdfTextConfig, ocr_image, page_image, pdf_text
 from docflow.tasks.recognizers import box_iou
+from docflow.tasks.translate import TranslateConfig, _ask
 from docflow.util.spans import span
 from govdoc import Annotation, Block, BlocksTarget, CellsTarget, Document, GovFile, Issue, TextStyle, Word
 from mahcabdec import departments, facts, parts
@@ -41,6 +43,36 @@ DEVA_WORD = re.compile(r"[\u0900-\u0963\u0970-\u097f]+")
 IMPOSSIBLE = re.compile(r"^[\u093e-\u094d\u0902\u0903]|\u094d[\u093e-\u094c]|[\u093e-\u094c]{2}")  # a vowel sign with
 # no letter to stand on
 LONG_DASH = re.compile(r"^[-–—_=~.*•]+$")
+
+
+# what Sakal Marathi's own table of letters gets wrong, always in the same way (about 1,100 words): "विर्द्याथ्र्यांना" is
+# विद्यार्थ्यांना, "लार्भाथ्र्यांसाठी" is लाभार्थ्यांसाठी, "आर्थिकदृष्या" is आर्थिकदृष्ट्या; none of them is a word
+MISMAPPED = [(re.compile(r"र्([क-ह](?:्[क-ह])*ा)थ्र्य"), r"\1र्थ्य"), (re.compile("थ्र्य"), "र्थ्य"),
+             (re.compile("दृष्या"), "दृष्ट्या")]
+
+
+def remapped(text: str) -> str:
+  for wrong, right in MISMAPPED:
+    text = wrong.sub(right, text)
+  return text
+
+
+STAR = re.compile(r"[नगम][नगमह\u0947\u0948\u0903\u093d]{0,3}")  # what Tesseract makes of a "*" of "* * * *"
+
+
+def stars(words: list[Word]) -> None:
+  """The row of stars that ends a decision, read by an OCR, comes out as "ने नः न नेः नः": three or more such words alone on
+  a line, lower than the page's others, are stars again."""
+  read = [w for w in words if w.confidence is not None and w.bbox and STAR.fullmatch(w.text)]
+  if len(read) < 3:
+    return
+  usual = float(np.median([w.bbox[3] - w.bbox[1] for w in words if w.bbox]))
+  for w in read:
+    row = [x for x in words if x.bbox and min(x.bbox[3], w.bbox[3]) - max(x.bbox[1], w.bbox[1]) > 0]
+    if len(row) >= 3 and all(STAR.fullmatch(x.text) or set(x.text) == {"*"} for x in row) \
+        and max(x.bbox[3] - x.bbox[1] for x in row) < 0.85 * usual:
+      for x in row:
+        x.text = "**" if len(re.findall("[नगम]", x.text)) > 1 else "*"
 
 
 class CabinetTextConfig(PdfTextConfig):
@@ -92,7 +124,7 @@ def stroke_widths(image: Any, boxes: list[tuple[int, int, int, int]]) -> list[fl
   return out
 
 
-@task(name="cabinet_text", version=3, tool="extractor", writes=["pages", "styles", "issues"],
+@task(name="cabinet_text", version=8, tool="extractor", writes=["pages", "styles", "issues"],
       requires={"pip": ["unipdf"], "apt": ["tesseract-ocr"]}, reads_source=True)
 def cabinet_text(file: GovFile, config: CabinetTextConfig, ctx: Context) -> GovFile:
   """The words of each page (see the module's text): pdf_text's, then the outlined and the recoded text by OCR."""
@@ -129,6 +161,9 @@ def cabinet_text(file: GovFile, config: CabinetTextConfig, ctx: Context) -> GovF
       w.style = style(None, x >= config.bold_strokes * median)
 
   for p in file.pages:
+    for w in p.words:
+      if w.confidence is None and (right := remapped(w.text)) != w.text:
+        w.original_text, w.text = w.original_text or w.text, right
     page = pdf[p.page - 1]
     chars, bad = recoded.get(p.page, 0), garbled(p.words, config)
     whole = chars >= config.recoded_chars or bad > 0
@@ -137,6 +172,7 @@ def cabinet_text(file: GovFile, config: CabinetTextConfig, ctx: Context) -> GovF
     else:
       letters, others = outlined(page, config)
       if len(letters) < config.outline_paths:
+        stars(p.words)
         if any(w.confidence is not None for w in p.words):
           measure(p, page_image(page, config.dpi))
         continue
@@ -159,6 +195,7 @@ def cabinet_text(file: GovFile, config: CabinetTextConfig, ctx: Context) -> GovF
       new.append(Word(id=ctx.new_id("w"), text=text, bbox=box, confidence=conf, run=run,
                       style=style("outlined", True) if mixed else None))
     p.words = [*kept, *new]
+    stars(p.words)
     measure(p, image)
     kind = "outlined" if not whole else "garbled" if chars < config.recoded_chars else "recoded"
     params["pages"][str(p.page)] = {"mode": kind, "words": len(new), "answers": [key]}
@@ -323,7 +360,7 @@ def record_key(file: GovFile) -> str:
 
 # ---------------------------------------------------------------- the roles
 
-@task(name="cabinet_tagger", version=9, tool="tagger", writes=["annotations"])
+@task(name="cabinet_tagger", version=11, tool="tagger", writes=["annotations"])
 def cabinet_tagger(file: GovFile, config: NoConfig, ctx: Context) -> GovFile:
   """The roles of the cover's blocks (masthead, index and its rows) and of each decision's (the meeting's date, the
   department with its codes, the subject, the body, the
@@ -348,7 +385,7 @@ def cabinet_tagger(file: GovFile, config: NoConfig, ctx: Context) -> GovFile:
         tag("index" if items[at[run[0]]].kind == "table" else "masthead", run, d)
       continue
     decisions[found.index(p)] = d
-    subject, body = [], []
+    subject, body, cut = [], [], []
     for b in d.block_ids:
       it = items[at[b]]
       if at[b] < p.subject:
@@ -361,12 +398,16 @@ def cabinet_tagger(file: GovFile, config: NoConfig, ctx: Context) -> GovFile:
           tag("label" if parts.NOT_SUBJECT.match(it.text) else "kicker", [b], d)
       elif not body and (at[b] == p.subject or it.kind == "heading" and not subject_ended(items, p, at[b])):
         subject.append(b)
+      elif len(it.text) < 60 and "बैठकीत " not in it.text and parts.TITLE.search(it.text):
+        tag("label", [b], d)  # "मंत्रीमंडळ बैठकीचे निर्णय" again at the top of a page
+        cut.append(len(body))
       else:
         body.append(b)
     if len(subject) == 1 and items[p.subject].kind == "paragraph" and len(items[p.subject].text) > 260 and not body:
       subject, body = [], subject  # a decision printed as one paragraph, without a subject
     tag("subject", subject, d, " ".join(" ".join(items[at[b]].text.split()) for b in subject))
-    tag("body", body, d)
+    for i, j in zip([0, *cut], [*cut, len(body)]):
+      tag("body", body[i:j], d)
     for b in (*subject, *body):  # sums of money: value_tagger reads "१ हजार २०६ कोटी ८९ लाख रुपये" as its last part
       if (b, None) in ix.text:
         for m in facts.amounts(ix.block_text(b)):
@@ -405,3 +446,29 @@ def _runs(blocks: list[str], at: dict[str, int], key: Any) -> list[list[str]]:
     else:
       out.append([b])
   return out
+
+
+@task(name="cabinet_subjects", version=1, tool="tagger", writes=["annotations", "issues"])
+def cabinet_subjects(file: GovFile, config: TranslateConfig, ctx: Context) -> GovFile:
+  """The English of each decision's subject, those only the index names too: a role mahcabdec:subject_en on the subject's
+  blocks, {"mr", "en"}. Only subjects are sent. The answers are kept subject by subject (docflow's `_ask`): one asked
+  before is never paid for again, whatever changes round it."""
+  from mahcabdec.extract import extract  # extract reads files with this module's file_items
+
+  where = {a.doc_id: a.target for a in file.annotations if a.label == "mahcabdec:subject"}
+  first = {d.id: d.block_ids[:1] for d in file.documents}
+  asked: dict[str, tuple[Any, Any]] = {}
+  for d in extract(file, "")["decisions"]:
+    if parts.letters(d["subject"] or ""):
+      doc = d["id"] or f"MAHCABDEC_{record_key(file)}"
+      target = where.get(d["id"]) or BlocksTarget(kind="blocks", blocks=first[doc])
+      asked.setdefault(" ".join(d["subject"].split()), (doc, target))
+  items = [{"coded": mr, "gloss": [], "legend": {}, "unit": (t.blocks[0], None)} for mr, (_, t) in asked.items()]
+  if not items:
+    return file
+  got = _ask(ctx, config, items, file)
+  for i, (mr, (doc, target)) in enumerate(asked.items()):
+    if i in got:
+      file.annotations.append(Annotation(id=ctx.new_id("a"), layer="role", label="mahcabdec:subject_en", target=target,
+                                         doc_id=doc, value={"mr": mr, "en": " ".join(got[i].split())}, run=ctx.run_id))
+  return file

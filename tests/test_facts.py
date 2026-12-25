@@ -57,3 +57,22 @@ def test_odd_amounts():
   assert [a.rupees for a in facts.amounts("५००/- रुपये प्रमाणे लाभ, १००/- रुपये वाढ")] == [500, 100]
   assert [a.rupees for a in facts.amounts("दर युनिटमागे १.५ रुपये")] == [1.5]
   assert [a.rupees for a in facts.amounts("वाटा ६ कोटी ७ लाख ६५ हजार ८०० कोटी रूपये असेल")] == [None]
+
+
+def test_mismapped_letters():
+  from mahcabdec.steps import remapped
+  assert remapped("विर्द्याथ्र्यांना") == "विद्यार्थ्यांना"
+  assert remapped("प्रशिक्षर्णाथ्र्यांना") == "प्रशिक्षणार्थ्यांना"
+  assert remapped("आर्थिकदृष्या") == "आर्थिकदृष्ट्या"
+  assert remapped("राष्ट्रीय विद्यार्थ्यांचे") == "राष्ट्रीय विद्यार्थ्यांचे"
+
+
+def test_stars_read_by_ocr():
+  from govdoc import Word
+  from mahcabdec.steps import stars
+  def word(i, text, y, height):
+    return Word(id=f"w{i}", text=text, bbox=(i * 20, y, i * 20 + 15, y + height), confidence=0.5)
+  row = [word(i, t, 100, 5) for i, t in enumerate(["ने", "नः", "न", "नेः"], 1)]
+  other = [word(i, "मान्यता", 50, 12) for i in range(5, 12)]
+  stars([*row, *other])
+  assert [w.text for w in row] == ["*"] * 4 and other[0].text == "मान्यता"

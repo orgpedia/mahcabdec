@@ -23,6 +23,7 @@ Each decision:
 | `number`, `id` | its place in the PDF; its GovDoc document id. `number` 0 and no id: only the index names it |
 | `meeting`, `index_serial` | the meeting; the serial in `index` |
 | `departments[]`, `department_printed` | `code`, `mr`, `en`; the line as printed |
+| `subject_en` | the subject in English, by Gemini 3.8 Flash from the Marathi alone; null when not translated yet |
 | `subject`, `subject_in_index`, `kicker` | the heading; the index's wording; a line above the heading |
 | `outcome` | `approved` when a sentence says so, `reported` for news and reviews, `unstated` otherwise |
 | `topics[]` | kinds of decision: posts, legislation, scheme, committee, ... |
@@ -36,7 +37,7 @@ Each decision:
 
 `read_by_ocr`, `no_department`, `department_from_index`, `department_differs_from_index`, `not_in_index` (mostly news
 printed after the decisions), `index_only` and `text_not_found` (in the index, without text), `no_text`, `no_heading`,
-`long_subject`, `weak_index_match`. On a file: `no_index`, `index_entries_without_text`, `no_decisions`.
+`long_subject`, `weak_index_match`, `subject_en_numbers_differ` (the English has not the same numbers in digits). On a file: `no_index`, `index_entries_without_text`, `no_decisions`.
 
 ## Known limits
 

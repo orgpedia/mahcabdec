@@ -12,8 +12,9 @@ dependencies = [
     "pyyaml>=6.0",
     # the flow (flow/, src/mahcabdec): GovDoc and docflow, orgpedia/doc
     "govdoc",
-    "govdoc-flow[ocr,unipdf]",
+    "govdoc-flow[ocr,unipdf,gemini]",
     "govdoc-studio",
+    "mahdept",  # its page layout, style and pictures, for build_pages_
     "numpy>=2",
 ]
 
@@ -30,6 +31,7 @@ mahcabdec = "mahcabdec.steps"
 govdoc = { git = "https://github.com/orgpedia/doc", tag = "v0.7.27", subdirectory = "packages/govdoc" }
 govdoc-flow = { git = "https://github.com/orgpedia/doc", tag = "v0.7.27", subdirectory = "packages/docflow" }
 govdoc-studio = { git = "https://github.com/orgpedia/doc", tag = "v0.7.27", subdirectory = "packages/studio" }
+mahdept = { git = "https://github.com/orgpedia/template.mahdept", tag = "v0.6.39", subdirectory = "packages/mahdept" }
 
 [dependency-groups]
 dev = [

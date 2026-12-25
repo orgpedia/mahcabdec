@@ -11,7 +11,14 @@ import := ../../import
 # where make review serves Studio
 PORT ?= 8800
 
-.PHONY: all input flow validate issues export expect review
+# a subject not translated yet waits here for make batch: make flow itself never pays
+defer := $(CURDIR)/review/tmp/defer.jsonl
+export DOCFLOW_DEFER ?= $(defer)
+GOOGLE_CLOUD_PROJECT ?= $(shell gcloud config get-value project 2>/dev/null)
+export GOOGLE_CLOUD_PROJECT
+BUCKET ?= gs://indic-gov-bench-mukund/batches/mahcabdec
+
+.PHONY: count batch all input flow validate issues export expect review
 
 # everything the tasks after this one read, and the reports a person reads (§N26 item 6)
 all: input flow validate issues
@@ -23,8 +30,15 @@ input: logs
 
 # docflow run exits 1 when some files failed (failed.txt): the rest is kept, and the next make flow runs only them
 flow: logs
+	@mkdir -p review/tmp
 	$(docflow) run $(flow) > logs/info.log; rc=$$?; test $$rc -le 1 || exit $$rc; \
 	test $$rc -eq 0 || echo "flow: some files failed (failed.txt; why: grep ERROR logs/info.log); make flow again runs only them"
+
+# what a batch would send to Gemini (free), and the batch itself (paid): its answers are kept in responses/, in git
+count:
+	$(docflow) batch $(flow) $(defer) --count
+batch:
+	$(docflow) batch $(flow) $(defer) --bucket $(BUCKET)
 
 validate:
 	$(docflow) validate $(flow) > logs/info.validate.log
