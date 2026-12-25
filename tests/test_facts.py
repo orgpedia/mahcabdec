@@ -91,3 +91,16 @@ def test_a_decision_printed_twice():
   c = {"id": "x_03", "subject": "क", "paragraphs": []}
   index = [{"decision": "x_01"}, {"decision": "x_02"}]
   assert _once([a, b, c, c], index) == ([a, c, c], 1) and index[1]["decision"] == "x_01"
+
+
+def test_mobiles_are_masked():
+  from mahcabdec.steps import without_mobiles
+  assert without_mobiles("०९८६८१४०६६३,") == "XXXX," and without_mobiles("+91-9868140663") == "+91-XXXX"
+  assert without_mobiles("18002330418") == "18002330418" and without_mobiles("22027990") == "22027990"
+
+
+def test_masking_runs_before_the_step_returns():
+  import inspect
+  from mahcabdec import steps
+  src = inspect.getsource(steps.cabinet_text.__wrapped__ if hasattr(steps.cabinet_text, "__wrapped__") else steps.cabinet_text)
+  assert src.index("without_mobiles(") < src.rindex("return file")

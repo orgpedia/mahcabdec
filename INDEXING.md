@@ -205,3 +205,5 @@ New PDFs come with each cabinet meeting, and a pipeline fix can change old files
 - Every page key has a file `docs/<page key>.html` and `docs/t/<page key>.webp`.
 - These searches find `18072024-1_33`: `बळीराजा वीज सवलत`, `Baliraja electricity concession`.
 - A search for `2024` also matches text that has `२०२४`.
+
+A person's mobile number in a decision is replaced with `XXXX`, in the JSON and on the page (one decision, `19062013-1_01`).

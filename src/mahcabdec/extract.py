@@ -32,7 +32,7 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
     return sum(read[w] for w in ws) / len(ws) if ws else 0.0
 
   covers = [d for d in file.documents if d.doc_type == COVER]
-  index = [a.value for d in covers for a in notes.get(d.id, []) if a.label == "mahcabdec:index_entry"]
+  index = [dict(a.value) for d in covers for a in notes.get(d.id, []) if a.label == "mahcabdec:index_entry"]
   numbers = record.get("Meetings") or []
   meetings = _meetings(items, numbers, record.get("Date"))
   entry_of = {e["decision"]: e for e in index if e.get("decision")}

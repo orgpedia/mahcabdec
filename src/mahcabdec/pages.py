@@ -320,7 +320,12 @@ def make(source: Path, target: Path, pdfs: Path, infos: Path, jobs: int) -> int:
   _put(target / "gr.css", (style + OURS).encode())
   _put(target / "gr.js", (Path(gr_pages.__file__).parent / "gr.js").read_bytes())
   where = {p.stem: p for p in pdfs.glob("*/*.pdf")}
+  # the PDF's copy at archive.org: its item there, else the Wayback Machine's copy
   archived = {}
+  for path in sorted((infos / "waybackinfos").glob("*.jsonl")):
+    for r in map(json.loads, path.read_text(encoding="utf-8").splitlines()):
+      if r.get("status") == "success" and r.get("url"):
+        archived[r["record_key"]] = r["url"]
   for path in sorted((infos / "archiveinfos").glob("*.jsonl")):
     for r in map(json.loads, path.read_text(encoding="utf-8").splitlines()):
       if r.get("status") == "success" and r.get("identifier"):
