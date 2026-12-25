@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Decision to provide government guarantee for pre-seasonal loans and interest thereon to 198 cooperative sugar factories\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":495,"out":54,"thinking":0},"batch":true}}

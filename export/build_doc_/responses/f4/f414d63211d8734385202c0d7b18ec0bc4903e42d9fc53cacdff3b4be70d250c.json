@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Approval to summon the Winter Session of the Maharashtra Legislature for the year 2024\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":490,"out":51,"thinking":0},"batch":true}}

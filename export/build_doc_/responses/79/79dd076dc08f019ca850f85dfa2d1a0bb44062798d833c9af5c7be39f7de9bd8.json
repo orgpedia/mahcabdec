@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Loan from HUDCO for setting up health institutions in the State\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":485,"out":45,"thinking":0},"batch":true}}

@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\"sentences\": [{\"id\": 0, \"en\": \"An urgent special meeting of the Cabinet was held regarding the fire that broke out at Mantralaya on 21 June 2012\"}]}","model_version":"gemini-3.8-flash","tokens":{"in":502,"out":44,"thinking":0},"batch":true}}

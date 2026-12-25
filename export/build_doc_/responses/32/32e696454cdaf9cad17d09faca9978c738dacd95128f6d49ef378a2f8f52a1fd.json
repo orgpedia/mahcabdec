@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Approval to the draft of Hon. Governor's address for the first session of Maharashtra Legislature, year 2026\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":497,"out":58,"thinking":0},"batch":true}}

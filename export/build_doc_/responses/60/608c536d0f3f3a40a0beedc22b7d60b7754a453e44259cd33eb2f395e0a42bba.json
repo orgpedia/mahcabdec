@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Cabinet decision to implement the Central National Food Processing Mission in the state\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":489,"out":46,"thinking":0},"batch":true}}

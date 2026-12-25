@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\"sentences\": [{\"id\": 0, \"en\": \"Approval to Mahavitaran to purchase electricity to avoid load shedding\"}]}","model_version":"gemini-3.8-flash","tokens":{"in":487,"out":28,"thinking":0},"batch":true}}

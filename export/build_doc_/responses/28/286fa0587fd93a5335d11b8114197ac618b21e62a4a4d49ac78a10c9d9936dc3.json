@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\"id\": 0, \"en\": \"Our 'best team' has a good understanding of public issues: Chief Minister Uddhav Thackeray in the first Council of Ministers meeting after expansion\"}\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":496,"out":52,"thinking":0},"batch":true}}

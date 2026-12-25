@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Toll collection on Atal Setu to continue at current discounted rates for another one year\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":492,"out":50,"thinking":0},"batch":true}}

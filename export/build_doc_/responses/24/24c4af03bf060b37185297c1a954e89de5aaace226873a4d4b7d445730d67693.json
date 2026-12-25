@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Rainfall unsatisfactory, sowing stalled; review of Kharif season in cabinet meeting\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":496,"out":48,"thinking":0},"batch":true}}

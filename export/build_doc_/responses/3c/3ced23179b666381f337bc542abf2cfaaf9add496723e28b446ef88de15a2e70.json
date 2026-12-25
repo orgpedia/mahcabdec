@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Chhatrapati Shivaji Maharaj Krushi Sanman Yojana: Loan waiver of Rs 34 thousand 22 crore to farmers in the state\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":495,"out":61,"thinking":0},"batch":true}}

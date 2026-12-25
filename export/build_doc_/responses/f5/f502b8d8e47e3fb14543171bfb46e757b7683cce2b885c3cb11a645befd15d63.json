@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\"sentences\": [{\"id\": 0, \"en\": \"Meeting regarding the Hon'ble Governor's address\"}]}","model_version":"gemini-3.8-flash","tokens":{"in":482,"out":25,"thinking":0},"batch":true}}

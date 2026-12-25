@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Decisions of the State Cabinet to provide relief to students as well as youth from the Maratha community\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":489,"out":53,"thinking":0},"batch":true}}

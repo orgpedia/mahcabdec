@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\"sentences\": [{\"id\": 0, \"en\": \"Swearing-in ceremony (Raj Bhavan) followed by cabinet meeting at Mantralaya\"}]}","model_version":"gemini-3.8-flash","tokens":{"in":488,"out":32,"thinking":0},"batch":true}}

@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Decision to recommend to the Hon. Governor to convene a one-day special session of the Legislative Council on Thursday, May 8, 2014\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":502,"out":65,"thinking":0},"batch":true}}

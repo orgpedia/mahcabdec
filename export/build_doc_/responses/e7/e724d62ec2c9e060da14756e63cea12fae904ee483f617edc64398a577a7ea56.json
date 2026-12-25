@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Fund of 2 crore to District Collectors for unforeseen reasons; fund of Rs 413 crore 98 lakh so far for water supply schemes in scarcity situations\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":508,"out":66,"thinking":0},"batch":true}}
