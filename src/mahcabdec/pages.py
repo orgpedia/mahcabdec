@@ -39,6 +39,7 @@ SITE = f"https://{NAME}.orgpedia.in"
 SEARCH = "https://mahsearch.orgpedia.in/mr/"
 LISTING = "https://maharashtra.gov.in/Site/1603/Government-Decisions"
 KIND = "मंत्रिमंडळ निर्णय"
+CABINET = "महाराष्ट्र राज्य मंत्रिमंडळ"
 SUFFIX = ".pdf.govdoc.json.zst"
 WIDTH, QUALITY = 200, 60  # the departments' pictures' (mahdept thumbnails)
 text = lambda s: html.escape(s, quote=False)
@@ -164,6 +165,11 @@ def body(file: GovFile, blocks: list[str], inks: dict[int, Any]) -> tuple[str, i
   return out.removeprefix(dividers).removeprefix("<hr>\n"), first
 
 
+def thin(main: str) -> bool:
+  """Under 100 characters of text: kept from the search engines, as the departments' pages are (mahgrs.md §W20)."""
+  return len(" ".join(html.unescape(re.sub(r"<[^>]+>", " ", main)).split())) < 100
+
+
 def page(name: str, d: dict[str, Any], record: dict[str, Any], main: str, first: int, archive: str) -> str:
   s = "https://schema.org/"
   me = f"{SITE}/{name}.html"
@@ -184,9 +190,10 @@ def page(name: str, d: dict[str, Any], record: dict[str, Any], main: str, first:
   text_hash = hashlib.sha1(re.sub(r"<[^>]+>", "", main).encode()).hexdigest()[:16]
   head = (f"<title>{text(' | '.join(x for x in (title, *depts, KIND, date) if x))}</title>"
           f"<meta name=description content={attr(about)}>"
-          + ("<meta name=robots content=noindex>" if "no_text" in d.get("flags", ()) else "") +
+          + ("<meta name=robots content=noindex>" if thin(main) else "") +
           f'<link rel=canonical href="{me}"><meta property=og:type content=article><meta property=og:url content="{me}">'
-          f'<meta property=og:image content="{SITE}/t/{name}.webp"><meta property=og:locale content=mr_IN>'
+          f'<meta property=og:image content="{SITE}/t/{name}.webp"><meta property=og:image:alt content={attr(title)}>'
+          f'<meta name=twitter:image content="{SITE}/t/{name}.webp"><meta property=og:locale content=mr_IN>'
           "<meta property=og:site_name content=Orgpedia><meta name=twitter:card content=summary>"
           f"<meta name=text-hash content={text_hash}><script type=application/ld+json>{ld}</script><link rel=stylesheet href=gr.css>"
           + (f"<style>{colours}</style>" if colours else ""))
@@ -195,13 +202,19 @@ def page(name: str, d: dict[str, Any], record: dict[str, Any], main: str, first:
            + f'<meta itemprop=legislationType content="{KIND}">'
            '<meta itemprop=legislationJurisdiction content="Maharashtra, India">'
            f"<link itemprop=legislationLegalValue href={s}UnofficialLegalValue>"
+           + f'<link itemprop=thumbnailUrl href="{SITE}/t/{name}.webp"><meta itemprop=identifier content="{name}">'
+           + f"<span itemprop=legislationPassedBy itemscope itemtype={s}GovernmentOrganization>"
+             f"<meta itemprop=name content={attr(CABINET)}></span>"
+           + (f"<span itemprop=workExample itemscope itemtype={s}Legislation><link itemprop=url href={attr(pdf)}>"
+              "<meta itemprop=encodingFormat content=application/pdf>"
+              f"<link itemprop=legislationLegalValue href={s}OfficialLegalValue></span>" if pdf else "")
            + "".join(f"<span itemprop=legislationResponsible itemscope itemtype={s}GovernmentOrganization>"
                      f"<meta itemprop=name content={attr(x)}></span>" for x in depts))
   top = (f'<header id=o><nav id=bc aria-label="{KIND}"><a href="{SEARCH}" translate=no>महाशोध</a>'
          f'<a href="{LISTING}" rel=noopener>{KIND}</a></nav><h1 itemprop=name>{text(title)}</h1>{facts}'
          f"<button id=fb type=button aria-controls=f aria-expanded=false>माहिती ▾</button>{link('', 'PDF ↗')}</header>")
   rows = [("दिनांक", f"<time datetime={date}>{dated}</time>" if date else ""),
-          ("विषय (इंग्रजी)", f"<span lang=en>{text(en)}</span>" if en else ""),
+          ("विषय (इंग्रजी)", f"<span lang=en itemprop=alternateName>{text(en)}</span>" if en else ""),
           ("विभाग", "<br>".join(map(text, depts))),
           ("मंत्रिमंडळ बैठक क्र.", str(number) if number else ""),
           ("प्रकार", f"<span class=k>{KIND}</span>"),
@@ -239,13 +252,13 @@ def plain(title: str, head: str, main: str) -> str:
           '<script src="/gr.js" defer></script>\n</body></html>\n')
 
 
-def around(target: Path, changed: set[str], thin: set[str], names: set[str]) -> None:
+def around(target: Path, changed: set[str], bare: set[str], names: set[str]) -> None:
   """What the site has beside the pages. The day a page's text last changed is kept in the sitemap itself."""
   old = target / "sitemap.xml"
   was = dict(re.findall(r"/([^/<]+)\.html</loc><lastmod>([\d-]+)<", old.read_text())) if old.exists() else {}
   key = lambda n: (n[4:8], n[2:4], n[:2], n)  # by date: a record's key starts with it, day first
   rows = [(n, TODAY if n in changed else was.get(n, TODAY), f"t/{n}.webp" if (target / "t" / f"{n}.webp").exists() else "")
-          for n in sorted(names - thin, key=key)]
+          for n in sorted(names - bare, key=key)]
   _put(old, sitemap(NAME, rows).encode())
   _put(target / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n".encode())
   _put(target / "CNAME", (SITE.removeprefix("https://") + "\n").encode())
@@ -261,12 +274,12 @@ def around(target: Path, changed: set[str], thin: set[str], names: set[str]) -> 
 
 
 def make_file(args: tuple[Path, Path, Optional[Path], str]) -> tuple[list[str], set[str], set[str], Counter[str]]:
-  """The pages and the pictures of one PDF's decisions: their names, those whose text changed, those with no text, and
+  """The pages and the pictures of one PDF's decisions: their names, those whose text changed, those with hardly any, and
   what was done."""
   source, target, pdf_path, archive = args
   data = zstandard.ZstdDecompressor().stream_reader(source.open("rb")).read()
   record = extract(GovFile.model_validate_json(data), source.name)
-  names, changed, thin, n, drawn = [], set(), set(), Counter(), {}
+  names, changed, bare, n, drawn = [], set(), set(), Counter(), {}
   pdf = pdfium.PdfDocument(pdf_path) if pdf_path else None
   inks = {i + 1: ink(pdf[i]) for i in range(len(pdf))} if pdf else {}
   file = GovFile.model_validate_json(data)
@@ -282,8 +295,8 @@ def make_file(args: tuple[Path, Path, Optional[Path], str]) -> tuple[list[str], 
     made, at = page(name, d, record, main, first, archive).encode(), target / f"{name}.html"
     if not at.exists() or words(at.read_bytes()) != words(made):
       changed.add(name)
-    if "no_text" in d["flags"]:
-      thin.add(name)
+    if thin(main):
+      bare.add(name)
     n["pages written"] += _put(at, made)
     out = target / "t" / f"{name}.webp"
     if pdf is None:
@@ -296,7 +309,7 @@ def make_file(args: tuple[Path, Path, Optional[Path], str]) -> tuple[list[str], 
       tmp.unlink()
     n["pictures"] += 1
     n["pictures written"] += _put(out, drawn[first])
-  return names, changed, thin, n
+  return names, changed, bare, n
 
 
 def make(source: Path, target: Path, pdfs: Path, infos: Path, jobs: int) -> int:
@@ -314,18 +327,18 @@ def make(source: Path, target: Path, pdfs: Path, infos: Path, jobs: int) -> int:
         archived[r["record_key"]] = f"https://archive.org/details/{r['identifier']}"
   work = [(p, target, where.get(k), archived.get(k, "")) for p in sorted(source.glob(f"*{SUFFIX}"))
           for k in [p.name.removesuffix(SUFFIX)]]
-  names, changed, thin, total = set(), set(), set(), Counter()
+  names, changed, bare, total = set(), set(), set(), Counter()
   with ProcessPoolExecutor(jobs) as pool:
     for got, new, empty, n in pool.map(make_file, work, chunksize=4):
       names.update(got)
       changed |= new
-      thin |= empty
+      bare |= empty
       total.update(n)
   if work:  # only this program's own pages, whose decision is no more
     for p in [*target.glob("*_[0-9]*.html"), *target.glob("t/*_[0-9]*.webp")]:
       if p.stem not in names:
         p.unlink()
         total["removed"] += 1
-    around(target, changed, thin, names)
+    around(target, changed, bare, names)
   print("pages: " + ", ".join(f"{v:,} {k}" for k, v in total.items()))
   return 0 if work else 1

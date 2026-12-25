@@ -12,5 +12,9 @@ its own blocks, with its number and its closing rule; the PDF's colours, underli
 A decision that only the PDF's index names has no page. `docs/` also has what the
 site needs: `CNAME`, the sitemap, `robots.txt`, `index.html` (on to the search site) and `404.html`.
 
+For search engines and shared links, as on the departments' pages: title, description, canonical address, Open Graph and
+Twitter card with the picture, schema.org `Legislation` and breadcrumbs; `noindex` under 100 characters of text. Clarity and
+Cloudflare Web Analytics are in `mahdept`'s `gr.js`, with the departments' ids, and count on the live site only.
+
 Known limits: what the OCR misread is misread here too (mostly 2009 to 2012); a table drawn with double lines can have
 narrow empty columns; a word coloured inside a line of another colour is not.

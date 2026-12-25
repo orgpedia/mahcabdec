@@ -82,3 +82,12 @@ def test_a_misread_year():
   from mahcabdec.extract import _right_year
   assert _right_year("2029-03-09", "2011-03-09") == "2011-03-09"
   assert _right_year("2023-12-28", "2024-01-05") == "2023-12-28"
+
+
+def test_a_decision_printed_twice():
+  from mahcabdec.extract import _once
+  a = {"id": "x_01", "subject": "क", "paragraphs": [{"block": "b1", "page": 1, "text": "मजकूर"}]}
+  b = {"id": "x_02", "subject": "क", "paragraphs": [{"block": "b9", "page": 3, "text": "मजकूर"}]}
+  c = {"id": "x_03", "subject": "क", "paragraphs": []}
+  index = [{"decision": "x_01"}, {"decision": "x_02"}]
+  assert _once([a, b, c, c], index) == ([a, c, c], 1) and index[1]["decision"] == "x_01"

@@ -4,6 +4,7 @@ Everything here is read by rules from the GovDoc: nothing is asked of a model, a
 rules doubt is named in a decision's `flags`.
 """
 
+import json
 import re
 from typing import Any, Optional
 
@@ -46,6 +47,7 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
   for e in index:
     if not e.get("decision"):
       decisions.append(_index_only(e, meetings, others))
+  decisions, repeated = _once(decisions, index)
   english = {a.value["mr"]: a.value["en"] for a in file.annotations if a.label == "mahcabdec:subject_en"}
   for n, x in enumerate(decisions, 1):
     x["number"] = n
@@ -60,6 +62,8 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
     doubts.append("index_entries_without_text")
   if not index and len(decisions) > 1:
     doubts.append("no_index")
+  if repeated:
+    doubts.append("printed_twice")
   return {
     "format": FORMAT,
     "record_key": record_key(file),
@@ -117,6 +121,24 @@ def _meetings(items: dict[str, parts.Item], numbers: list[int], date: Optional[s
         if len(cells) > 3 and re.fullmatch(r"[\d०-९]{1,2}", cells[-1]):
           row["decisions_printed"] = int(ascii_digits(cells[-1]))
   return list(out.values())
+
+
+def _once(decisions: list[dict[str, Any]], index: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], int]:
+  """The decisions without those printed a second time, word for word (three PDFs of October 2025 have the whole note
+  twice): the first is kept, and an index entry of the second is the first's. And how many were left out."""
+  first: dict[Any, dict[str, Any]] = {}
+  kept, same = [], {}
+  for d in decisions:
+    said = (d["subject"], *(json.dumps({k: v for k, v in p.items() if k not in ("block", "page")}) for p in d["paragraphs"]))
+    if d["paragraphs"] and said in first:
+      same[d["id"]] = first[said]["id"]
+      continue
+    first.setdefault(said, d)
+    kept.append(d)
+  for e in index:
+    if e.get("decision") in same:
+      e["decision"] = same[e["decision"]]
+  return kept, len(same)
 
 
 def _right_year(day: str, date: Optional[str]) -> str:

@@ -3,7 +3,7 @@
 For the coding agent that adds this data to a search index. December 25, 2026.
 
 You need nothing but this file and the repository [orgpedia/mahcabdec](https://github.com/orgpedia/mahcabdec), branch
-`build-doc` (not merged to `main` yet). If your index is mahSearch's, section 6 maps the data to its fields.
+`main`. If your index is mahSearch's, section 6 maps the data to its fields.
 
 ## 1. What the data is
 
@@ -13,7 +13,7 @@ meeting, listing several decisions. We split each PDF into its decisions. **Inde
 | | |
 |---|---|
 | PDFs | 594, listed from January 2009 to November 2026 |
-| Decisions | 4,080, of which 4,051 have an id and a web page |
+| Decisions | 4,063, of which 4,034 have an id and a web page |
 | Language | Marathi; each decision's subject is also in English |
 | Text length | median about 1,000 characters, 90% under 2,400, longest about 16,000; 5.2 million in all |
 | Size | 26 MB of JSON |
@@ -27,7 +27,7 @@ meeting, listing several decisions. We split each PDF into its decisions. **Inde
 | A decision's web page | `https://mahcabdec.orgpedia.in/<page key>.html` |
 | Its picture, 200 px wide | `https://mahcabdec.orgpedia.in/t/<page key>.webp` |
 
-The site is **not live yet**. The same files are in the repository's `docs/`, so you can check them there.
+The same files are in the repository's `docs/`, which the site is served from.
 
 `output/decisions.jsonl` has the same decisions, one a line. It is not in git; `make flow` writes it locally.
 
@@ -52,7 +52,7 @@ A file has `record_key`, `title.mr`, `title.en`, `date`, `source.url` (the PDF),
 | `paragraphs[]` | the text | In reading order. Each has `block`, `page` and exactly one of `text`, `heading` or `table` (a list of rows, each a list of cells) |
 | `meeting.date` | the date, for filters and sorting | `null` for 116: use the file's `date` instead |
 | `meeting.number` | shown | `null` for some |
-| `departments[]` | filter | `code`, `mr`, `en`. None for 380, more than one for 31. 49 codes in all |
+| `departments[]` | filter | `code`, `mr`, `en`. None for 380, more than one for 30. 49 codes in all |
 | `topics[]` | filter or facet | 14 codes such as `scheme`, `legislation`, `land`, `posts`. Guessed from set phrases |
 | `districts[]` | filter or facet | English names. A city's name counts as its district |
 | `outcome` | label | `approved`, `reported` (news, reviews), `unstated`. Guessed from set phrases |
@@ -60,7 +60,7 @@ A file has `record_key`, `title.mr`, `title.en`, `date`, `source.url` (the PDF),
 | `acts[]`, `posts[]` | optional | acts named, with year; posts counted |
 | `decision_text[]` | a good snippet | the sentences that decide |
 | `pages` | links | `[first, last]` in the PDF, from 1. Link to the PDF as `<source.url>#page=<first>` |
-| `text_from` | quality label | `text_layer` 2,972, `text_layer_and_ocr` 548, `ocr` 531, `null` 29 |
+| `text_from` | quality label | `text_layer` 2,972, `text_layer_and_ocr` 531, `ocr` 531, `null` 29 |
 | `flags[]` | what to doubt | section 5 |
 
 The file's `date` is the listing's. When a PDF covers several meetings, `meeting.date` can be weeks away from it.
@@ -110,6 +110,7 @@ An example, shortened:
 - **Digits are Devanagari** in the text (`२०२४`). Fold them to 0–9 for both the text and the query.
 - **Marathi joins endings to words** (`योजना`, `योजनेच्या`, `योजनेसाठी`), so plain whole-word matching misses most forms.
 - **Department codes are ours**, taken from the printed names. They are not the codes of the departments' GR sites.
+- Three PDFs of October 2025 print the whole note twice; each decision is given once (`printed_twice` in the file's `flags`).
 - Decisions with no department have an empty list. Show them as "not known"; do not guess.
 - We searched the texts for Aadhaar and PAN numbers by pattern and found none. The texts do name some people, such as
   award winners and those paid tribute to.
@@ -199,7 +200,7 @@ New PDFs come with each cabinet meeting, and a pipeline fix can change old files
 
 ## 8. Checks before you call it done
 
-- 4,051 rows with a page key, plus 29 without if you choose to index those (use `<record_key>#<number>` as their key).
+- 4,034 rows with a page key, plus 29 without if you choose to index those (use `<record_key>#<number>` as their key).
 - Every row has a title in both languages and a date from 2009 to 2026.
 - Every page key has a file `docs/<page key>.html` and `docs/t/<page key>.webp`.
 - These searches find `18072024-1_33`: `बळीराजा वीज सवलत`, `Baliraja electricity concession`.
