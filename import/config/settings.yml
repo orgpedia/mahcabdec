@@ -1,4 +1,4 @@
-# Settings a person changes. Read by every program; the shape of doc/specs/import.md 1.1 §I7d (§I7 rule 9).
+# Settings a person changes. Read by every program; the shape of doc/specs/import.md 1.4 §I7d (§I7 rule 9).
 # Each value says what it counts, what happens at its limit, and how to change it for one run only.
 
 # --- The repository's shape (set once; changing either moves every path, here and on the dataset) -------------
@@ -64,7 +64,9 @@ crawl:
 
 # --- Windows ---------------------------------------------------------------------------------------------------
 # The daily job's window, in days (DAYS=); the weekly job's. Runs by hand give their own with SINCE=YYYY-MM-DD.
-daily_days: 7
+# They go by the decision's date, not the day it was listed: a decision is listed 6 days to some weeks after its date,
+# so a 7-day window finds its row and never downloads it.
+daily_days: 30
 weekly_days: 60
 
 # --- The Wayback Machine ---------------------------------------------------------------------------------------
@@ -72,6 +74,7 @@ wayback:
   pause_seconds: [4, 8]      # before every request to the Wayback Machine
   poll_seconds: 20           # between looks at the snapshots asked for
   max_wait_minutes: 10       # how long a run waits for them; the rest are looked at by the next run
+  pending_hours: 12          # a job still pending after this is checked in the index: captured, or lost and asked again
 
 # --- archive.org -----------------------------------------------------------------------------------------------
 archive:
@@ -89,7 +92,8 @@ archive:
 
 # --- Jobs ------------------------------------------------------------------------------------------------------
 # Days a GitHub Actions artifact carrying the files between jobs is kept (import.md §I7b): two weekends to fix a
-# failed night. Artifacts expire; nothing deletes them. No job yet.
+# failed night. Artifacts expire; nothing deletes them. Written again in
+# .github/workflows/mahcabdec.yml (retention-days), which GitHub reads: change both.
 artifact_retention_days: 14
 
 # --- pdfinfo ----------------------------------------------------------------------------------------------------

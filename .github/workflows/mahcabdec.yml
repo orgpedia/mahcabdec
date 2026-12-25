@@ -1,0 +1,78 @@
+# mahcabdec: the import jobs (orgpedia/doc specs/import.md §I7e): fetch, then archive, in one run.
+# Archive is commented out until archive.org has made the collection (SPEC.md C5): then set archive.collection in
+# import/config/settings.yml and take the `# ` off the archive job and the archive input below.
+name: mahcabdec
+
+on:
+  # Off until the runs by hand have worked (§I7e, rollout). UTC; minutes off the hour. The answers to §I9 question 6
+  # (December 12, 2026): to start, every day, to learn when the PDFs show up; slower once that is known.
+  # schedule:
+  #   - cron: "47 15 * * 1-5"   # daily: Monday to Friday, 21:17 IST
+  #   - cron: "47 3 * * 6,0"    # weekly: Saturday and Sunday, 09:17 IST (the same string in MODE below)
+  workflow_dispatch:
+    inputs:
+      mode: {description: "daily or weekly", type: choice, options: [daily, weekly], default: daily}
+      # archive: {description: "the archive job after fetch", type: boolean, default: true}
+      dry_run: {description: "count, upload nothing, commit nothing", type: boolean, default: false}
+
+permissions:
+  contents: write
+
+env:
+  MODE: ${{ github.event_name == 'schedule' && (github.event.schedule == '47 3 * * 6,0' && 'weekly' || 'daily') || inputs.mode }}
+  DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+  HF_TOKEN: ${{ secrets.HF_WRITE_TOKEN }}
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    concurrency: {group: mahcabdec-fetch, cancel-in-progress: false}
+    steps:
+      - run: |
+          test -n "$HF_TOKEN" || { echo "::error::HF_WRITE_TOKEN missing: give this repository access to it"; exit 1; }
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: make install                      # the crawl needs no browser
+      - run: make import
+      - run: make $MODE
+        timeout-minutes: 320
+      - if: ${{ !cancelled() }}
+        run: |
+          r=$(ls -t import/logs/check-*.md 2>/dev/null | head -1)
+          { echo "## $MODE${DRY_RUN:+ (dry run)}"; [ -n "$r" ] && cat "$r"; make -s status; } >> "$GITHUB_STEP_SUMMARY"
+      - if: ${{ !cancelled() && env.DRY_RUN == '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          make ci_commit KINDS="urlinfos downloadinfos pdfinfos hfinfos" MSG="infos: $MODE $(date -u +%F)"
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with: {name: "pdfs-${{ github.run_id }}", path: import/pdfs/, retention-days: 14, if-no-files-found: ignore}
+
+  # archive:
+  #   needs: fetch
+  #   if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.archive) }}
+  #   runs-on: ubuntu-latest
+  #   timeout-minutes: 350
+  #   concurrency: {group: mahcabdec-archive, cancel-in-progress: false}
+  #   env:
+  #     IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+  #     IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+  #   steps:
+  #     - run: |
+  #         test -n "$IA_ACCESS_KEY" && test -n "$IA_SECRET_KEY" || { echo "::error::IA_ACCESS_KEY or IA_SECRET_KEY missing"; exit 1; }
+  #     - uses: actions/checkout@v4
+  #       with: {ref: "${{ github.ref_name }}"}    # the branch as it is now: with fetch's commit
+  #     - uses: astral-sh/setup-uv@v6
+  #     - run: make install
+  #     - uses: actions/download-artifact@v4
+  #       continue-on-error: true
+  #       with: {name: "pdfs-${{ github.run_id }}", path: import/pdfs/}
+  #     - run: make ${MODE}_archive
+  #       timeout-minutes: 335
+  #     - if: ${{ !cancelled() && env.DRY_RUN == '' }}
+  #       run: |
+  #         git config user.name "github-actions[bot]"
+  #         git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+  #         make ci_commit KINDS="archiveinfos" MSG="archiveinfos: $MODE $(date -u +%F)"

@@ -60,7 +60,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--force", action="store_true", help="measure again PDFs already measured")
     common(sub.add_parser("push_wayback", help="Wayback copies of the files' URLs"), window=False)
     p = sub.add_parser("push_archive", help="archive.org items (at most 55 before the collection exists)")
-    common(p, window=False)
+    common(p)
     p.add_argument("--list-needed", action="store_true",
                    help="only print the dataset's paths of the files to bring from it first (for hf download)")
     common(sub.add_parser("archive_metadata", help="archive.org items' details written again where they changed"),
@@ -105,12 +105,13 @@ def main(argv: list[str] | None = None) -> int:
                                                        args.dry_run))
     elif args.program == "push_archive" and args.list_needed:
         from mahcabdec_import import push_archive
-        for needed in push_archive.needed_from_dataset(paths, settings):  # nothing printed when none is needed
+        for needed in push_archive.needed_from_dataset(paths, settings, _window(args)):  # nothing printed when none is needed
             print(needed)
     elif args.program in ("push_archive", "archive_metadata"):
         from mahcabdec_import import push_archive
         _print_counts(args.program, push_archive.run(paths, settings, args.max, args.budget, args.max_attempts,
-                                                     args.dry_run, metadata_only=args.program == "archive_metadata"))
+                                                     args.dry_run, metadata_only=args.program == "archive_metadata",
+                                                     since=_window(args) if args.program == "push_archive" else ""))
     elif args.program == "push_hf":
         from mahcabdec_import import push_hf
         if args.crawl_zips_needed:

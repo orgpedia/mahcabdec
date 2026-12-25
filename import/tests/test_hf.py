@@ -123,3 +123,51 @@ def test_pack_adds_crawl_runs_to_their_month_zip_once(paths):
     (paths.lfs / "crawl" / "2026-12.zip").unlink()
     _listing(paths, {"crawl/2026-12.zip": b"zip"})
     assert pack.crawl_zips_needed(paths) == ["crawl/2026-12.zip"]
+
+
+def test_a_newer_crawl_zip_on_the_dataset_is_brought_and_ours_added_to_it(paths):
+    import io
+    import zipfile
+
+    import pytest
+
+    def zip_bytes(members):
+        buffer = io.BytesIO()
+        with zipfile.ZipFile(buffer, "w") as zf:
+            for name, content in members.items():
+                zf.writestr(name, content)
+        return buffer.getvalue()
+
+    ours = paths.lfs / "crawl" / "2026-12.zip"
+    ours.parent.mkdir(parents=True)
+    ours.write_bytes(zip_bytes({"2026-12-02T1/run.json": "first", "2026-12-03T1/run.json": "only in our zip"}))
+    (paths.crawl / "2026-12-24T1").mkdir(parents=True)
+    (paths.crawl / "2026-12-24T1" / "run.json").write_text("new here")
+    theirs = zip_bytes({"2026-12-02T1/run.json": "first", "2026-12-20T1/run.json": "another machine's"})
+    _listing(paths, {"crawl/2026-12.zip": theirs})
+    assert pack.crawl_zips_needed(paths) == ["crawl/2026-12.zip"]
+    with pytest.raises(SystemExit):  # not brought: nothing written over the dataset's
+        pack.run(paths)
+    fetched = paths.fetched / "crawl" / "2026-12.zip"
+    fetched.parent.mkdir(parents=True)
+    fetched.write_bytes(theirs)
+    pack.run(paths)
+    assert sorted(zipfile.ZipFile(ours).namelist()) == [f"2026-12-{d}T1/run.json" for d in ("02", "03", "20", "24")]
+    assert not fetched.exists()
+    _listing(paths, {"crawl/2026-12.zip": ours.read_bytes()})  # pushed: nothing to bring, nothing to add
+    assert pack.crawl_zips_needed(paths) == [] and pack.run(paths)["crawl months already packed"] == 1
+
+
+def test_a_stale_crawl_zip_with_no_runs_here_is_replaced_by_the_datasets(paths):
+    import zipfile
+
+    ours, fetched = paths.lfs / "crawl" / "2026-11.zip", paths.fetched / "crawl" / "2026-11.zip"
+    for path, names in ((ours, ["a"]), (fetched, ["a", "b"])):
+        path.parent.mkdir(parents=True)
+        with zipfile.ZipFile(path, "w") as zf:
+            for name in names:
+                zf.writestr(name, name)
+    theirs = fetched.read_bytes()
+    _listing(paths, {"crawl/2026-11.zip": theirs})
+    pack.run(paths)
+    assert ours.read_bytes() == theirs  # `hf upload` of the folder would else put the old one back

@@ -40,6 +40,11 @@ class Paths:
         """The dataset's own listing (layout files, §I7c), as `hf datasets ls -R --json` gives it."""
         return self.lfs / "files.json"
 
+    @property
+    def fetched(self) -> Path:
+        """Files brought from the dataset to be merged with ours before a push (push_hf's crawl zips)."""
+        return self.lfs / "from_dataset"
+
     def lfs_pdf(self, record_date: str, key: str, domain: str | None = None, ext: str = "pdf") -> Path:
         """The source in the dataset's local copy (layout files)."""
         return self.lfs / self.dataset_pdf(record_date, key, domain, ext)

@@ -8,6 +8,11 @@ first:
 2. **Otherwise Save Page Now 2** (needs ``IA_ACCESS_KEY`` and ``IA_SECRET_KEY``): the job's id kept with
    ``status: pending``, polled within the run (up to ``max_wait_minutes``) and by the next run, until ``success``
    or ``failed``; ``job_id`` cleared then. Without the keys only step 1 is done.
+3. **A job still pending after ``pending_hours``** (Save Page Now forgets some jobs, and then says ``pending`` for
+   ever): the CDX index is asked instead. A capture there is the job's: ``success``. None: the job is taken as
+   lost, ``failed``, and asked again the next day (the try it took is already counted).
+4. **Save Page Now's limit of active sessions** (too many of our jobs still running): no more are asked for in this
+   run, and the decision is not charged a try for it; the run goes on to poll the jobs it has.
 
 A try is a lookup that fails or a Save Page Now request; each counts, and a failed decision waits for the next
 day. The Wayback Machine takes the URL, not our file, so a decision is saved whatever its download gave. ``url`` is
@@ -21,7 +26,7 @@ import json
 import os
 import time
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from urllib.parse import quote, urlencode
 
 from mahcabdec_import.lib.http import Client
@@ -136,9 +141,21 @@ def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: floa
         row["updated_at_utc"] = now_utc()
         store.put("waybackinfos", row)
 
+    stale_before = (datetime.now(timezone.utc) - timedelta(hours=conf.get("pending_hours", 12))).strftime(
+        "%Y-%m-%dT%H:%M:%SZ")
     for key in pending:
         row = store.get("waybackinfos", key)
-        outcome = _apply_poll(row, poll(client, row["job_id"]), store.get("urlinfos", key)["source_url"])
+        url = store.get("urlinfos", key)["source_url"]
+        outcome = _apply_poll(row, poll(client, row["job_id"]), url)
+        if outcome == "pending" and (row.get("asked_at_utc") or row.get("updated_at_utc") or "") < stale_before:
+            found, error = lookup(client, url)
+            if found:
+                row.update(status="success", error="", job_id=None, next_attempt_after_utc=None,
+                           found_existing=False, **found)
+                outcome = "success (found by the index; the job was lost)"
+            elif not error:
+                _fail(row, f"save: job {row['job_id']} still pending after {conf.get('pending_hours', 12)} h: lost")
+                outcome = "failed (the job was lost)"
         counts[f"pending → {outcome}"] += 1
         save_row(row)
 
@@ -166,10 +183,14 @@ def run(paths: Paths, settings: dict, max_records: int = 0, budget_seconds: floa
             counts["no copy; not asked for (no keys)"] += 1
             continue
         else:
-            row["attempts"] = row.get("attempts", 0) + 1
             job_id, error = submit(client, url, keys)
+            if not job_id and "limit of active sessions" in error:
+                counts["not asked: Save Page Now's limit of active sessions (the rest wait for the next run)"] += 1
+                break
+            row["attempts"] = row.get("attempts", 0) + 1
             if job_id:
-                row.update(status="pending", error="", job_id=job_id, next_attempt_after_utc=None)
+                row.update(status="pending", error="", job_id=job_id, next_attempt_after_utc=None,
+                           asked_at_utc=now_utc())
                 pending.append(key)
                 counts["asked for"] += 1
                 failures_in_a_row = 0

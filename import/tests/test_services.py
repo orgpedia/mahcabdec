@@ -333,3 +333,95 @@ def test_archive_records_an_existing_item_and_adds_the_wayback_url_later(paths, 
     counts = archive.run(paths, settings, ia=ia, sleep=lambda s: None)
     assert counts["updated"] == 1 and ia.changes[0][1]["wayback_url"].startswith("https://web.archive.org/")
     assert InfoStore(paths.infos, paths).load().get("archiveinfos", "01022026-1")["wayback_url_added"] is True
+
+
+def test_download_tries_the_url_with_one_space_on_a_404(paths, settings, tmp_path):
+    """The site's typo: 'Cabinet Decision  06-06-12 ( Meeting No.74).pdf' is stored with one space."""
+    pdf = make_pdf(tmp_path / "x.pdf")
+    store = InfoStore(paths.infos, paths)
+    _decision(store, "18062012-1", "2012-06-18")
+    url = store.get("urlinfos", "18062012-1")
+    listed = f"{BASE}Cabinet%20Decision%20%2006-06-12%20(%20Meeting%20No.74).pdf"
+    url["source_url"] = listed
+    store.put("urlinfos", url)
+    store.save()
+    single = f"{BASE}Cabinet%20Decision%2006-06-12%20(%20Meeting%20No.74).pdf"
+    assert download.candidate_urls(listed) == [listed, single]
+    assert download.candidate_urls(single) == [single]
+    client = FakeClient(lambda u, kw: Response(200, pdf, u) if u == single else Response(404, None, u, {}, "http 404"))
+    counts = download.run(paths, settings, client=client, sleep=lambda s: None)
+    assert counts["downloaded"] == 1 and [u for _, u in client.requests] == [listed, single]
+    dl = InfoStore(paths.infos, paths).load().get("downloadinfos", "18062012-1")
+    assert dl["status"] == "success" and dl["url_fetched"] == single and dl["attempts"] == 1
+
+
+def test_archive_subjects_by_ministry():
+    from mahcabdec_import.push_archive import ministry_of, subjects
+
+    assert ministry_of("2026-11-25") == ("Third Devendra Fadnavis ministry", "Devendra Fadnavis")
+    assert ministry_of("2024-12-05") == ("Third Devendra Fadnavis ministry", "Devendra Fadnavis")  # sworn in that day
+    assert ministry_of("2024-12-04") == ("Eknath Shinde ministry", "Eknath Shinde")  # caretaker until then
+    assert ministry_of("2019-11-25") == ("Second Devendra Fadnavis ministry", "Devendra Fadnavis")
+    assert ministry_of("2014-10-05") == ("President's rule", "")
+    assert ministry_of("2009-01-12") == ("First Ashok Chavan ministry", "Ashok Chavan")
+    assert ministry_of("2008-01-01") is None
+    url = {"record_date": "2026-11-26", "title_date": "2026-11-25"}
+    assert subjects(url) == ["Cabinet Decisions", "मंत्रिमंडळ निर्णय", "Maharashtra", "Third Devendra Fadnavis ministry",
+                             "Devendra Fadnavis"]
+    assert subjects({"record_date": "2014-10-05", "title_date": ""})[-1] == "President's rule"
+
+
+def test_wayback_a_job_pending_too_long_is_checked_in_the_index(paths, settings):
+    from mahcabdec_import import push_wayback as wb_mod
+
+    store = InfoStore(paths.infos, paths)
+    _decision(store, "01012026-1", "2026-01-01")
+    _decision(store, "01022026-1", "2026-02-01")
+    for key in ("01012026-1", "01022026-1"):
+        row = store.get("waybackinfos", key)
+        row.update(status="pending", attempts=1, job_id=f"spn2-{key}", asked_at_utc="2026-12-03T10:00:00Z")
+        store.put("waybackinfos", row)
+    store.save()
+
+    def answer(url, kwargs):
+        if url.startswith(wb_mod.STATUS):
+            return Response(200, b'{"status": "pending"}', url)  # a lost job: pending for ever
+        if url.startswith(wb_mod.CDX) and "01012026" in url:
+            rows = [["timestamp", "original", "mimetype", "statuscode", "digest", "length"],
+                    ["20261203101500", f"{BASE}01012026-1.pdf", "application/pdf", "200", "A" * 32, "99"]]
+            return Response(200, json.dumps(rows).encode(), url)
+        if url.startswith(wb_mod.CDX):
+            return Response(200, b"[]", url)
+        raise AssertionError(url)
+
+    counts = wb_mod.run(paths, settings, client=FakeClient(answer), keys=("a", "s"))
+    after = InfoStore(paths.infos, paths).load()
+    ok, lost = after.get("waybackinfos", "01012026-1"), after.get("waybackinfos", "01022026-1")
+    assert ok["status"] == "success" and ok["archive_time"] == "2026-12-03 10:15:00" and ok["job_id"] is None
+    assert lost["status"] == "failed" and "lost" in lost["error"] and lost["attempts"] == 1
+    assert lost["next_attempt_after_utc"]  # asked again tomorrow
+
+
+def test_wayback_stops_asking_at_the_limit_of_active_sessions(paths, settings):
+    from mahcabdec_import import push_wayback as wb_mod
+
+    store = InfoStore(paths.infos, paths)
+    _decision(store, "01012026-1", "2026-01-01")
+    _decision(store, "01022026-1", "2026-02-01")
+    store.save()
+    asked = []
+
+    def answer(url, kwargs):
+        if url.startswith(wb_mod.CDX):
+            return Response(200, b"[]", url)
+        if url == wb_mod.SAVE:
+            asked.append(url)
+            return Response(429, b'{"status": "error", "message": "You have already reached the limit of active '
+                                 b'sessions."}', url, {}, "http 429")
+        raise AssertionError(url)
+
+    counts = wb_mod.run(paths, settings, client=FakeClient(answer), keys=("a", "s"))
+    assert len(asked) == 1  # stopped asking after the first refusal
+    after = InfoStore(paths.infos, paths).load()
+    for key in ("01012026-1", "01022026-1"):
+        assert after.get("waybackinfos", key)["attempts"] == 0  # no try charged

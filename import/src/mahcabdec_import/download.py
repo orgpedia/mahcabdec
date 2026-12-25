@@ -4,8 +4,9 @@
 A decision is fetched when it is not on the dataset, has no valid file here, has had fewer tries than
 ``download_attempts`` (settings.yml; ``--max-attempts`` for one run) and was not tried today. Newest first.
 
-A try: a random pause (``pause_seconds``), the URL as listed; if that fails, one second go after
-``second_go_pause_seconds``. Every try counts, whatever its outcome, and a failed decision waits for the next day.
+A try: a random pause (``pause_seconds``), the URL as listed, then, on a 404, the same URL with its runs of
+spaces made one (the site's own typo: two links of June 2012 have two spaces where the file has one); if that
+fails, one second go after ``second_go_pause_seconds``. The URL that answered is kept as ``url_fetched``. Every try counts, whatever its outcome, and a failed decision waits for the next day.
 **Each file is checked as it comes** (``lib/filecheck.py``, §I4a): its type from its first bytes, then opened by
 type: ``valid``, ``empty`` or ``corrupt``, recorded as ``pdf_check`` with ``format``, ``size`` and ``sha1``
 (base32). Only a valid file is kept, as ``<record_key>.<ext>`` (through ``.part``); an empty or corrupt one is not
@@ -15,6 +16,7 @@ them. Infos saved every 50; the run stops when the site fails ``circuit_breaker`
 
 from __future__ import annotations
 
+import re
 import time
 from collections import Counter
 
@@ -27,6 +29,22 @@ from mahcabdec_import.lib.settings import attempts
 
 SAVE_EVERY = 50
 SOURCE = "maharashtra.gov.in"
+SPACES_RE = re.compile(r"(?:%20){2,}")
+
+
+def candidate_urls(source_url: str) -> list[str]:
+    """The URL as listed, then, if it has runs of spaces, the same URL with each run made one space."""
+    single = SPACES_RE.sub("%20", source_url)
+    return [source_url] if single == source_url else [source_url, single]
+
+
+def one_go(client: Client, source_url: str):
+    """The URLs in turn, the next only on a 404: (response, the URL that answered)."""
+    for candidate in candidate_urls(source_url):
+        response = client.get(candidate, accept="application/pdf,*/*")
+        if response.status != 404:
+            break
+    return response, candidate
 
 
 def select(store: InfoStore, paths: Paths, since: str, limit: int, now: str | None = None) -> list[str]:
@@ -70,13 +88,13 @@ def run(paths: Paths, settings: dict, since: str = "", max_records: int = 0, bud
         url = store.get("urlinfos", key)
         dl = store.get("downloadinfos", key)
 
-        response = client.get(url["source_url"], accept="application/pdf,*/*")
+        response, fetched = one_go(client, url["source_url"])
         if not response.ok:
             sleep(settings["second_go_pause_seconds"])
-            response = client.get(url["source_url"], accept="application/pdf,*/*")
+            response, fetched = one_go(client, url["source_url"])
 
         ts = now_utc()
-        dl.update(attempts=dl.get("attempts", 0) + 1, http_status=response.status, url_fetched=url["source_url"],
+        dl.update(attempts=dl.get("attempts", 0) + 1, http_status=response.status, url_fetched=fetched,
                   next_attempt_after_utc=None, updated_at_utc=ts, source=SOURCE)
         dl.pop("sha256", None)
         content = response.body if response.ok else None
