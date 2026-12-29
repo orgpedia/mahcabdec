@@ -240,9 +240,9 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "subject_en_numbers_differ"
+        "subject_en_corrected"
       ],
-      "subject_en": "Approval to draft of Maharashtra Repealing Bill 2016 Act"
+      "subject_en": "Approval to draft of Maharashtra Repealing Bill, 2026, to repeal 81 outdated laws"
     },
     {
       "number": 3,

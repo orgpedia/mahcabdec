@@ -199,9 +199,10 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_en_corrected"
       ],
-      "subject_en": "Maharashtra Startup, Entrepreneurship and Innovation Policy-2025 announced; 2.25 lakh entrepreneurs to be groomed in five years, target of 50 thousand startups"
+      "subject_en": "Maharashtra Startup, Entrepreneurship and Innovation Policy-2025 announced; 1.25 lakh entrepreneurs to be groomed in five years, target of 50 thousand startups"
     },
     {
       "number": 2,

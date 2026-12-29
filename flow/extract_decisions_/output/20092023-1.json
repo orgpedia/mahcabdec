@@ -1639,9 +1639,10 @@
       "text_from": "text_layer",
       "flags": [
         "not_in_index",
-        "department_inferred"
+        "department_inferred",
+        "subject_en_corrected"
       ],
-      "subject_en": "Cabinet meeting (Chhatrapati Sambhajinagar)"
+      "subject_en": "Cabinet meeting at Chhatrapati Sambhajinagar: works of over Rs 46,000 crore announced for Marathwada"
     },
     {
       "number": 22,

@@ -4,8 +4,11 @@ Everything here is read by rules from the GovDoc: nothing is asked of a model he
 the rules doubt is named in a decision's `flags`, and so is what a model gave earlier (steps.py, cabinet_fill).
 """
 
+import csv
 import json
 import re
+from functools import cache
+from pathlib import Path
 from typing import Any, Optional
 
 from govdoc import GovFile, ascii_digits
@@ -54,8 +57,12 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
   for n, x in enumerate(decisions, 1):
     x["number"] = n
     _fill(x, filled.get((x["id"] or cover, " ".join((x["subject"] or "").split())), {}))
-    x["subject_en"] = english.get(" ".join((x["subject"] or "").split()))
-    if x["subject_en"] and _numbers(x["subject"]) != _numbers(x["subject_en"]):
+    mr = " ".join((x["subject"] or "").split())
+    x["subject_en"] = english.get(mr)
+    if better := corrected().get(((x["id"] or "").removeprefix("MAHCABDEC_"), mr)):
+      x["subject_en"] = better
+      x["flags"].append("subject_en_corrected")
+    elif x["subject_en"] and _numbers(x["subject"]) != _numbers(x["subject_en"]):
       x["flags"].append("subject_en_numbers_differ")
   matched = sum("decision" in e for e in index)
   doubts = []
@@ -81,6 +88,14 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
     "index": index,
     "decisions": decisions,
   }
+
+
+@cache
+def corrected() -> dict[tuple[str, str], str]:
+  """English subjects put right against the decision's text (subjects_en.tsv), by the page's key and the Marathi subject
+  each was written for: a key can move to another decision when its PDF is split again."""
+  with Path(__file__).with_name("subjects_en.tsv").open(encoding="utf-8", newline="") as f:
+    return {(r["key"], r["subject"]): r["subject_en"] for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)}
 
 
 def _fill(d: dict[str, Any], value: dict[str, Any]) -> None:

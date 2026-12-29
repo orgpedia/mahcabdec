@@ -193,9 +193,9 @@
       "flags": [
         "read_by_ocr",
         "department_inferred",
-        "subject_en_numbers_differ"
+        "subject_en_corrected"
       ],
-      "subject_en": "Session of Legislative Assembly from 9 November and of Legislative Council on 19 November"
+      "subject_en": "Session of Legislative Assembly from 9 November and of Legislative Council on 11 November"
     },
     {
       "number": 3,

@@ -106,7 +106,8 @@ An example, shortened:
 - **2009 to 2011 is the weakest part.** The text there is OCR, with misspelt words and some wrong digits, and most
   departments are a machine's (`department_inferred`). Some entries are news (rain, sowing) and not decisions. Do not hide them, but label them.
 - **69 decisions have no text** (the 29 without an id among them). Index them by subject only.
-- **`subject_en_numbers_differ` (40)**: the numbers in the Marathi and the English differ. Usually the Marathi was misread.
+- **`subject_en_corrected` (8)**: the English was put right against the decision's text; the Marathi keeps the print or its misreading.
+- **`subject_en_numbers_differ` (36)**: the numbers in the Marathi and the English differ. Usually the Marathi was misread.
 - **Digits are Devanagari** in the text (`२०२४`). Fold them to 0–9 for both the text and the query.
 - **Marathi joins endings to words** (`योजना`, `योजनेच्या`, `योजनेसाठी`), so plain whole-word matching misses most forms.
 - **Department codes are ours**, taken from the printed names. They are not the codes of the departments' GR sites.

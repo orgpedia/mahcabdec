@@ -149,9 +149,9 @@
       "flags": [
         "read_by_ocr",
         "department_inferred",
-        "subject_en_numbers_differ"
+        "subject_en_corrected"
       ],
-      "subject_en": "Cabinet meetings held from 2 November 2011 to 22 December 2011"
+      "subject_en": "List of cabinet meetings held from 2 November 2011 to 22 December 2011"
     }
   ]
 }

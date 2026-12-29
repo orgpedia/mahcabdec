@@ -527,8 +527,10 @@
         4
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Strengthening of Electrical Wing"
+      "flags": [
+        "subject_en_corrected"
+      ],
+      "subject_en": "New staffing pattern for the Electrical Wing of the Public Works Department"
     },
     {
       "number": 6,

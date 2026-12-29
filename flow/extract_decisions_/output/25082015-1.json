@@ -115,8 +115,10 @@
         2
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Funds of one and a quarter hundred crore for programmes on the occasion of Equality and Social Justice Year"
+      "flags": [
+        "subject_en_corrected"
+      ],
+      "subject_en": "Funds of 125 crore for programmes on the occasion of Equality and Social Justice Year"
     },
     {
       "number": 2,
