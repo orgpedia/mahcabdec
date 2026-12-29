@@ -40,9 +40,15 @@
         "date": "2011-09-07"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
-      "subject": "मुंबई, दि. ७ : राज्य मंत्रिमंडळाच्या आज झालेल्या बैठकोत पुढील निर्णय घेण्यात आले आहेत.",
+      "subject": "मंत्रिमंडळ बैठकीतील निर्णय",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -59,11 +65,14 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "no_text",
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred",
+        "department_inferred",
+        "department_unsure"
       ],
-      "subject_en": "Mumbai, Date 7: The following decisions were taken in the meeting of the State Cabinet held today."
+      "subject_printed": "मुंबई, दि. ७ : राज्य मंत्रिमंडळाच्या आज झालेल्या बैठकोत पुढील निर्णय घेण्यात आले आहेत.",
+      "subject_en": "Cabinet meeting decisions"
     },
     {
       "number": 2,
@@ -73,7 +82,13 @@
         "date": "2011-09-07"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "शासकोय अधिकारी व कर्मचाऱ्यांच्या प्रशिक्षण धोरणास मंजुरी",
       "subject_in_index": null,
@@ -124,8 +139,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval for training policy of government officers and employees"
     },
@@ -137,7 +152,13 @@
         "date": "2011-09-07"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "employment_guarantee",
+          "mr": "रोजगार हमी योजना",
+          "en": "Employment Guarantee Scheme"
+        }
+      ],
       "department_printed": null,
       "subject": "\"महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार हमी योजना-महाराष्ट्र\" नावाने स्वतंत्र आयुक्तालय",
       "subject_in_index": null,
@@ -271,8 +292,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Independent commissionerate under the name \"Mahatma Gandhi National Rural Employment Guarantee Scheme-Maharashtra\""
     },
@@ -284,7 +305,13 @@
         "date": "2011-09-07"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "rural_development",
+          "mr": "ग्राम विकास",
+          "en": "Rural Development"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यातील कंत्राटी ग्रामसेवकांच्या मानधनात वाढ",
       "subject_in_index": null,
@@ -332,8 +359,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Hike in honorarium of contractual gram sevaks in the state"
     }

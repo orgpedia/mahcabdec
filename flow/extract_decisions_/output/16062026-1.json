@@ -196,7 +196,7 @@
         }
       ],
       "department_printed": "पाणी पुरवठा व स्वच्छता विभाग",
-      "subject": "महाराष्ट्र ग्रामीण पेय जल धोरण २०२६ जाहीर जलजीवन मिशन २.० च्या देखभाल दुरुस्तीसाठी सर्वकष आराखडा पिण्याचे पाणी पुरवठ्यासाठी प्रभावी व कायमस्वरुपी उपाययोजना",
+      "subject": "महाराष्ट्र ग्रामीण पेय जल धोरण २०२६ जाहीर",
       "subject_in_index": "महाराष्ट्र ग्रामीण पेय जल धोरण २०२६ जाहीर जलजीवन मिशन २.० च्या देखभाल दुरुस्तीसाठी सर्वकष आराखडा पिण्याचे पाणी पुरवठ्यासाठी प्रभावी व कायमस्वरुपी उपाययोजना",
       "kicker": null,
       "outcome": "approved",
@@ -297,8 +297,11 @@
         4
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Maharashtra Rural Drinking Water Policy 2026 announced; comprehensive plan for maintenance and repair of Jal Jeevan Mission 2.0; effective and permanent measures for drinking water supply"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "महाराष्ट्र ग्रामीण पेय जल धोरण २०२६ जाहीर जलजीवन मिशन २.० च्या देखभाल दुरुस्तीसाठी सर्वकष आराखडा पिण्याचे पाणी पुरवठ्यासाठी प्रभावी व कायमस्वरुपी उपाययोजना",
+      "subject_en": "Maharashtra Rural Drinking Water Policy 2026 announced"
     },
     {
       "number": 3,
@@ -316,7 +319,7 @@
         }
       ],
       "department_printed": "इलेक्ट्रॉनिक्स, माहिती तंत्रज्ञान व कृत्रिम बुध्दिमत्ता विभाग",
-      "subject": "महाराष्ट्र स्वयंचलित (मानवरहित) प्रणाली (Maharashtra Unmanned Systems P०।८क) धोरण-२०२६ जाहीर ड्रोन, रोबोटस, मानवविरहीत वाहन निर्मिती उद्योगांना प्रोत्साहन",
+      "subject": "महाराष्ट्र स्वयंचलित (मानवरहित) प्रणाली धोरण-२०२६ जाहीर",
       "subject_in_index": "महाराष्ट्र स्वयंचलित (मानवरहित) प्रणाली (Maharashtra Unmanned Systems Policy) धोरण-२०२६ जाहीर ड्रोन, रोबोटस, मानवविरहीत वाहन निर्मिती उद्योगांना प्रोत्साहन",
       "kicker": null,
       "outcome": "approved",
@@ -388,9 +391,10 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "subject_en_numbers_differ"
+        "subject_inferred"
       ],
-      "subject_en": "Maharashtra Unmanned Systems Policy-2026 announced; incentive to industries manufacturing drones, robots, and unmanned vehicles"
+      "subject_printed": "महाराष्ट्र स्वयंचलित (मानवरहित) प्रणाली (Maharashtra Unmanned Systems P०।८क) धोरण-२०२६ जाहीर ड्रोन, रोबोटस, मानवविरहीत वाहन निर्मिती उद्योगांना प्रोत्साहन",
+      "subject_en": "Maharashtra Autonomous (Unmanned) Systems Policy-2026 announced"
     },
     {
       "number": 4,

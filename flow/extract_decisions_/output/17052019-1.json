@@ -148,7 +148,7 @@
         }
       ],
       "department_printed": "सामान्य प्रशासन विभाग",
-      "subject": "(सामाजिक विकास समन्वय)",
+      "subject": "खाजगी महाविद्यालयात प्रवेश घ्यावा लागलेल्या विद्यार्थ्यांना शिष्यवृत्ती",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "unstated",
@@ -171,9 +171,11 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "not_in_index"
+        "not_in_index",
+        "subject_inferred"
       ],
-      "subject_en": "(Social Development Coordination)"
+      "subject_printed": "(सामाजिक विकास समन्वय)",
+      "subject_en": "Scholarship for students who had to take admission in private colleges"
     },
     {
       "number": 3,
@@ -183,7 +185,13 @@
         "date": "2019-05-17"
       },
       "index_serial": 2,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": "सामान्य प्रशासन (सामाजिक विकास समन्वय)",
       "subject": "एसईबीसी वर्गातील वैद्यकीय प्रवेशांच्या संरक्षणासाठी अध्यादेश",
       "subject_in_index": "खाजगी महाविद्यालयात प्रवेश घ्यावा लागलेल्या विद्यार्थ्यांना शिष्यवृत्ती एसईबीसी वर्गातील वैद्यकीय प्रवेशांच्या संरक्षणासाठी अध्यादेश",
@@ -224,7 +232,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Ordinance to protect medical admissions in SEBC category"
     }

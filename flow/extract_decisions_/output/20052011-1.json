@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
       "subject": "थुळे जिल्ह्यातील १५० मेगावॅट क्षमतेच्या महासौर प्रकल्पास राज्य शासनाची मंजुरी",
       "subject_in_index": null,
@@ -96,8 +102,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "State government's approval for 150 MW capacity mega solar project in Dhule district"
     },
@@ -109,7 +115,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "देवोळे गावातील ६५ घरांचे खास बाब म्हणून स्वेच्छा पुनर्वसन करण्याचा निर्णय",
       "subject_in_index": null,
@@ -155,8 +167,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Decision for voluntary rehabilitation of 65 houses in Devole village as a special case"
     },
@@ -168,7 +181,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "नागपूर सुधार प्रन्यासच्या अधिनियमात सुधारणा",
       "subject_in_index": null,
@@ -288,8 +307,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Amendment to the Nagpur Improvement Trust Act"
     }

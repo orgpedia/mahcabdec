@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"बेशिस्त वाहनचालकांना वचक बसविण्यासाठी शिक्षेच्या तरतूदीत वाढ व इतर निर्णय\",\n      \"sure\": true\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1763,"out":62,"thinking":0}}}

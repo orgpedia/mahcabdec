@@ -353,7 +353,13 @@
         "date": "2014-02-18"
       },
       "index_serial": 5,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": "सा.प्र.वि./विमान चालन",
       "subject": "बेलोरा विमानतळ विकासासाठी जमीन एअरपोर्ट ॲथॉरिटीला देणार",
       "subject_in_index": "बेलोरा विमानतळ विकासासाठी जमीन एअरपोर्ट ॲथॉरिटीला देणार",
@@ -414,7 +420,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Land to be given to Airport Authority for development of Belora airport"
     },

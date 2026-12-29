@@ -1,7 +1,7 @@
 """The decisions of one PDF as JSON, from its GovDoc: `mahcabdec extract` (the format: flow/extract_decisions_/README.md).
 
-Everything here is read by rules from the GovDoc: nothing is asked of a model, and nothing is guessed silently. What the
-rules doubt is named in a decision's `flags`.
+Everything here is read by rules from the GovDoc: nothing is asked of a model here, and nothing is guessed silently. What
+the rules doubt is named in a decision's `flags`, and so is what a model gave earlier (steps.py, cabinet_fill).
 """
 
 import json
@@ -49,8 +49,11 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
       decisions.append(_index_only(e, meetings, others))
   decisions, repeated = _once(decisions, index)
   english = {a.value["mr"]: a.value["en"] for a in file.annotations if a.label == "mahcabdec:subject_en"}
+  filled = {(a.doc_id, a.value["printed"]): a.value for a in file.annotations if a.label == "mahcabdec:filled"}
+  cover = f"MAHCABDEC_{record_key(file)}"
   for n, x in enumerate(decisions, 1):
     x["number"] = n
+    _fill(x, filled.get((x["id"] or cover, " ".join((x["subject"] or "").split())), {}))
     x["subject_en"] = english.get(" ".join((x["subject"] or "").split()))
     if x["subject_en"] and _numbers(x["subject"]) != _numbers(x["subject_en"]):
       x["flags"].append("subject_en_numbers_differ")
@@ -78,6 +81,18 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
     "index": index,
     "decisions": decisions,
   }
+
+
+def _fill(d: dict[str, Any], value: dict[str, Any]) -> None:
+  """What the model gave for what the print has not: the print's own words stay, in `subject_printed`."""
+  if value.get("subject"):
+    d["subject_printed"], d["subject"] = d["subject"], value["subject"]
+    d["flags"] = [f for f in d["flags"] if f != "long_subject"] + ["subject_inferred"]
+  if value.get("departments") and not d["departments"]:
+    d["departments"] = _named(value["departments"])
+    d["flags"] = [f for f in d["flags"] if f != "no_department"] + ["department_inferred"]
+    if not value.get("sure", True):
+      d["flags"].append("department_unsure")
 
 
 def _numbers(text: str) -> list[str]:

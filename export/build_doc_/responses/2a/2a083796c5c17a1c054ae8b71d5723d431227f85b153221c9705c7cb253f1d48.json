@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"महाराष्ट्र राष्ट्रीय विधि विद्यापीठाच्या नावामध्ये औरंगाबाद ऐवजी छत्रपती संभाजीनगर असा बदल करण्यास मान्यता\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1687,"out":57,"thinking":0}}}

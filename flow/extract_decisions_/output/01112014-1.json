@@ -38,7 +38,13 @@
         "date": "2014-11-01"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "parliamentary_affairs",
+          "mr": "संसदीय कार्य",
+          "en": "Parliamentary Affairs"
+        }
+      ],
       "department_printed": null,
       "subject": "विधिमंडळाचे विशेष अधिवेशन (तीन दिवसाचे) बोलाविण्याबाबत. सेवा हमी अधिनियम (विविध सेवांची हमी देणारा कायदा) करण्याबाबत विधेयक आणण्याचा निर्णय.",
       "subject_in_index": null,
@@ -60,8 +66,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "no_text"
+        "no_text",
+        "department_inferred"
       ],
       "subject_en": "Regarding convening a special session (of three days) of the Legislature. Decision to introduce a bill regarding enacting the Right to Services Act (an act guaranteeing various services)"
     }

@@ -38,9 +38,15 @@
         "date": "2014-12-03"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_resources",
+          "mr": "जलसंपदा",
+          "en": "Water Resources"
+        }
+      ],
       "department_printed": null,
-      "subject": "चितळे समितीच्या अहवालावर चर्चा.",
+      "subject": "चितळे समितीच्या अहवालावर चर्चा",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "unstated",
@@ -59,9 +65,11 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "no_text"
+        "no_text",
+        "subject_inferred",
+        "department_inferred"
       ],
+      "subject_printed": "चितळे समितीच्या अहवालावर चर्चा.",
       "subject_en": "Discussion on the report of the Chitale Committee"
     }
   ]

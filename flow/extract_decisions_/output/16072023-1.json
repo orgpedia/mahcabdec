@@ -242,7 +242,7 @@
         }
       ],
       "department_printed": "इतर मागास बहुजन कल्याण विभाग",
-      "subject": "विविध समाजांसाठी ४ उपकंपन्या",
+      "subject": "विविध समाजांसाठी ४ उपकंपन्या स्थापन करणार",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -297,8 +297,11 @@
         4
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "4 sub-companies for various communities"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "विविध समाजांसाठी ४ उपकंपन्या",
+      "subject_en": "4 subsidiary companies to be established for various communities"
     },
     {
       "number": 5,
@@ -1169,7 +1172,7 @@
         }
       ],
       "department_printed": "बंदरे विभाग",
-      "subject": "राज्याचे बंदर विकास धोरण",
+      "subject": "राज्याच्या सर्वंकष बंदर विकास धोरण-२०२३ ला मान्यता",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -1210,8 +1213,11 @@
         12
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "State's Port Development Policy"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "राज्याचे बंदर विकास धोरण",
+      "subject_en": "Approval to the State Comprehensive Port Development Policy-2023"
     },
     {
       "number": 21,

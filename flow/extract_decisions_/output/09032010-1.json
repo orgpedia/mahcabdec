@@ -33,7 +33,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "labour",
+          "mr": "कामगार",
+          "en": "Labour"
+        }
+      ],
       "department_printed": null,
       "subject": "किमान वेतन वसुली दावे चालवण्याचे अधिकार सहाय्यक कामगार आयुक्त यांना प्रदान करण्याचा निर्णय",
       "subject_in_index": null,
@@ -78,8 +84,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to confer powers to hear minimum wage recovery claims on Assistant Labour Commissioners"
     }

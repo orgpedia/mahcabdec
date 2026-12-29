@@ -16,6 +16,7 @@ dependencies = [
     "govdoc-studio",
     "mahdept",  # its page layout, style and pictures, for build_pages_
     "numpy>=2",
+    "google-genai>=1.20,<3",  # docflow's live Gemini call catches httpx's timeouts; 3 moved to httpx2
 ]
 
 [project.scripts]

@@ -40,7 +40,13 @@
         "date": "2011-10-19"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "animal_husbandry",
+          "mr": "पशुसंवर्धन, दुग्धव्यवसाय विकास व मत्स्यव्यवसाय",
+          "en": "Animal Husbandry, Dairy Development and Fisheries"
+        }
+      ],
       "department_printed": null,
       "subject": "सहकारी दूध संघांच्या थकीत कर्जाची व्याजासहित परतफेड",
       "subject_in_index": null,
@@ -121,8 +127,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Repayment of overdue loans of co-operative milk unions along with interest"
     },
@@ -134,7 +140,13 @@
         "date": "2011-10-19"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "industries",
+          "mr": "उद्योग",
+          "en": "Industries"
+        }
+      ],
       "department_printed": null,
       "subject": "उद्योगांसाठींची सामुहिक प्रोत्साहन योजना शासनाच्या सार्वजनिक उपक्रमांना लागू करणार",
       "subject_in_index": null,
@@ -198,8 +210,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Package Scheme of Incentives for industries to be made applicable to government public sector undertakings"
     }

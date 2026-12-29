@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"विभागीय आयुक्त, जिल्हाधिकारी कार्यालयातील कंत्राटी विधि अधिकाऱ्यांच्या मानधनात वाढ\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1845,"out":56,"thinking":0}}}

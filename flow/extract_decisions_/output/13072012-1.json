@@ -38,9 +38,15 @@
         "date": "2012-07-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
-      "subject": "दिनांक २१ जून २०१२ रोजी मंत्रालयाला लागलेल्या आगीसंदर्भात मंत्रिमंडळाची तातडीची विशेष बैठक घेण्यात आली.",
+      "subject": "मंत्रालयाला लागलेल्या आगीसंदर्भात मंत्रिमंडळाची तातडीची विशेष बैठक",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "unstated",
@@ -57,10 +63,12 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "no_text"
+        "no_text",
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "An urgent special meeting of the Cabinet was held regarding the fire that broke out at Mantralaya on 21 June 2012"
+      "subject_printed": "दिनांक २१ जून २०१२ रोजी मंत्रालयाला लागलेल्या आगीसंदर्भात मंत्रिमंडळाची तातडीची विशेष बैठक घेण्यात आली.",
+      "subject_en": "Urgent special cabinet meeting regarding the fire at Mantralaya"
     }
   ]
 }

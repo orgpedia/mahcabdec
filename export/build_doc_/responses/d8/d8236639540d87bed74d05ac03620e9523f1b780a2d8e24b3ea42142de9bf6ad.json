@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Satisfactory rainfall in the State; increase in water storage of dams\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":486,"out":46,"thinking":0}}}

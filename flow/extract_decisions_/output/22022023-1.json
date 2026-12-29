@@ -180,9 +180,15 @@
         "date": "2023-02-22"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_resources",
+          "mr": "जलसंपदा",
+          "en": "Water Resources"
+        }
+      ],
       "department_printed": null,
-      "subject": "१८२ गावांना सिंचनाचा लाभ",
+      "subject": "ऊर्ध्व प्रवरा प्रकल्पाच्या कामास गती देण्यासाठी ५१७७.३८ कोटींच्या खर्चास सुधारित मान्यता",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -222,10 +228,12 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "182 villages to get irrigation benefit"
+      "subject_printed": "१८२ गावांना सिंचनाचा लाभ",
+      "subject_en": "Revised approval to expenditure of 5177.38 crore to expedite the work of Upper Pravara Project"
     }
   ]
 }

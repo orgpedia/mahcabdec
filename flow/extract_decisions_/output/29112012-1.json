@@ -40,9 +40,15 @@
         "date": "2012-11-29"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
-      "subject": "८ अग्रहायण १९३४ (रात्रौ १०.०० वा.)",
+      "subject": "मंत्रिमंडळ बैठकीचे संक्षिप्त इतिवृत्त (२९ नोव्हेंबर २०१२)",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -72,9 +78,11 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "8 Agrahayana 1934 (10.00 pm)"
+      "subject_printed": "८ अग्रहायण १९३४ (रात्रौ १०.०० वा.)",
+      "subject_en": "Brief minutes of the cabinet meeting (29 November 2012)"
     },
     {
       "number": 2,
@@ -84,7 +92,13 @@
         "date": "2012-11-29"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "नगर रचना विभागातील उपसंचालकांच्या पदांची सहसंचालक पदात श्रेणीवाढ करण्यास मान्यता",
       "subject_in_index": null,
@@ -132,7 +146,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Approval to upgrade posts of Deputy Director in Town Planning Department to Joint Director post"
     },
@@ -144,7 +158,13 @@
         "date": "2012-11-29"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "महाराष्ट्र शिक्षण व रोजगार हमी (उपकर) अधिनियम १९६२ मध्ये सुधारणा करण्यास मान्यता",
       "subject_in_index": null,
@@ -187,7 +207,8 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "no_department"
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Approval to amend Maharashtra Education and Employment Guarantee (Cess) Act 1962"
     }

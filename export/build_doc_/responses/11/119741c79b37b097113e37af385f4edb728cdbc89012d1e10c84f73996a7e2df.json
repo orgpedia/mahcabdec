@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"राज्यात समाधानकारक पाऊस; धरणांच्या पाणी साठ्यात वाढ\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2160,"out":49,"thinking":0}}}

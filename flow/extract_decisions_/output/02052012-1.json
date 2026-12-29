@@ -127,7 +127,7 @@
         }
       ],
       "department_printed": "शालेय शिक्षण",
-      "subject": "ग्रामीण विद्यार्थ्यांसाठी",
+      "subject": "ग्रामीण विद्यार्थ्यांसाठी महत्वपूर्ण निर्णय",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "unstated",
@@ -151,9 +151,11 @@
       "text_from": "ocr",
       "flags": [
         "not_in_index",
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred"
       ],
-      "subject_en": "For rural students"
+      "subject_printed": "ग्रामीण विद्यार्थ्यांसाठी",
+      "subject_en": "Important decision for rural students"
     },
     {
       "number": 2,

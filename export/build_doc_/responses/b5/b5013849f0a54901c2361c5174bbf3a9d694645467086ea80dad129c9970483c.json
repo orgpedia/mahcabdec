@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"राष्ट्रीय आरोग्य अभियानातील १० वर्षे सेवा झालेल्या कंत्राटी कर्मचाऱ्यांचे नियमित पदांवर समायोजन\",\n      \"sure\": true\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1934,"out":61,"thinking":0}}}

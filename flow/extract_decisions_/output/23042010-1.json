@@ -33,7 +33,13 @@
         "date": "2010-04-23"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "planning",
+          "mr": "नियोजन",
+          "en": "Planning"
+        }
+      ],
       "department_printed": null,
       "subject": "विदर्भ, मराठवाडा व उर्वरित महाराष्ट्र या तिन्ही मंडळांना पाच वर्षांच्या मुदतवाढीची शिफारस",
       "subject_in_index": null,
@@ -65,8 +71,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Recommendation for a five-year extension to all three boards, namely Vidarbha, Marathwada and Rest of Maharashtra"
     }

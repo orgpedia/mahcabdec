@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"महाराष्ट्रातून देशाच्या विविध राज्यांत परतणाऱ्या मजुरांच्या वाहतूक व्यवस्थेचा आढावा\",\n      \"sure\": true\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2019,"out":63,"thinking":0}}}

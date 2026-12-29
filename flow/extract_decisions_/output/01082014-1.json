@@ -87,7 +87,13 @@
         "date": "2014-08-01"
       },
       "index_serial": 1,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": "-",
       "subject": "येळ्ळूर येथे मराठी भाषिकांवरील मारहाणीचा राज्य मंत्रिमंडळाकडुन तीव्र निषेध",
       "subject_in_index": "येळ्ळूर येथे मराठी भाषिकांवरील मारहाणीचा राज्य मंत्रिमंडळाकडुन तीव्र निषेध",
@@ -122,7 +128,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "State Cabinet strongly condemns assault on Marathi speakers in Yellur"
     },

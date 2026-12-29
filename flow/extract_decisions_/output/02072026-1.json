@@ -786,7 +786,7 @@
         }
       ],
       "department_printed": "सहकार व पणन, वस्त्रोद्योग विभाग",
-      "subject": "नाममात्र सभासद म्हणून सोने तारणावर कर्ज; दहा गुंठेधारक शेतकऱ्यांस कृषि पतपुरठा संस्थेचे सभासदत्व मिळणार महाराष्ट्र सहकारी संस्था अधिनियमातील बदलास मान्यता",
+      "subject": "महाराष्ट्र सहकारी संस्था अधिनियमात सुधारणा करण्यास मान्यता",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -833,9 +833,11 @@
       "text_from": "ocr",
       "flags": [
         "not_in_index",
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred"
       ],
-      "subject_en": "Loan against gold mortgage as nominal member; ten guntha holder farmers will get membership of agricultural credit society; approval to amendment in Maharashtra Co-operative Societies Act"
+      "subject_printed": "नाममात्र सभासद म्हणून सोने तारणावर कर्ज; दहा गुंठेधारक शेतकऱ्यांस कृषि पतपुरठा संस्थेचे सभासदत्व मिळणार महाराष्ट्र सहकारी संस्था अधिनियमातील बदलास मान्यता",
+      "subject_en": "Approval to amend the Maharashtra Co-operative Societies Act"
     },
     {
       "number": 10,

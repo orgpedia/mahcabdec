@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "animal_husbandry",
+          "mr": "पशुसंवर्धन, दुग्धव्यवसाय विकास व मत्स्यव्यवसाय",
+          "en": "Animal Husbandry, Dairy Development and Fisheries"
+        }
+      ],
       "department_printed": null,
       "subject": "आदिवासी गोवारी शहीद स्मृती शेळी संस्थेचा प्रकल्प अहिल्यादेवी महामंडळाकडे वर्ग करण्याचा निर्णय",
       "subject_in_index": null,
@@ -79,8 +85,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to transfer the project of Adivasi Gowari Shahid Smruti Sheli Sanstha to Ahilyadevi Corporation"
     },
@@ -92,7 +98,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "माजी उपराष्ट्रपती शेखावत आणि प्रा. प्रधान यांना राज्य मंत्रिमंडळाच्या बेठकीत श्रध्दांजली",
       "subject_in_index": null,
@@ -122,8 +134,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Tributes paid to former Vice President Shekhawat and Prof. Pradhan in the State Cabinet meeting"
     },
@@ -135,7 +147,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यातील १८३९ गावे आणि १२१४ वाड्यात टँकरने पाणीपुरवठा",
       "subject_in_index": null,
@@ -203,8 +221,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Water supply by tankers to 1839 villages and 1214 hamlets in the state"
     },
@@ -216,7 +234,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "cultural_affairs",
+          "mr": "सांस्कृतिक कार्य",
+          "en": "Cultural Affairs"
+        }
+      ],
       "department_printed": null,
       "subject": "रायगडावरील शिवराज्याभिषेक सोहळ्याला मुख्यमंत्र्यांच्या प्रयत्नांनंतर केंद्राची परवानगी",
       "subject_in_index": null,
@@ -246,8 +270,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Centre's permission for Shivrajyabhishek ceremony on Raigad after Chief Minister's efforts"
     },
@@ -259,7 +283,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "चार वर्षात ९८.६९ टक्के अर्ज निकाली माहितीच्या अधिकारांतर्गत महाराष्ट्राची भरीव कामगिरी - मुख्यमंत्री",
       "subject_in_index": null,
@@ -341,8 +371,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "98.69 percent applications disposed of in four years, Maharashtra's substantial performance under Right to Information - Chief Minister"
     },
@@ -354,7 +384,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "state_excise",
+          "mr": "राज्य उत्पादन शुल्क",
+          "en": "State Excise"
+        }
+      ],
       "department_printed": null,
       "subject": "अनुज्ञप्त्याच्या विशेषाधिकार शुल्कात वाढ",
       "subject_in_index": null,
@@ -431,8 +467,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increase in privilege fees for licensees"
     }

@@ -138,7 +138,7 @@
         }
       ],
       "department_printed": "वैद्यकीय शिक्षण व औषधी द्रव्ये विभाग",
-      "subject": "शासकोय भौतिकोपचार आणि व्यवसायोपचार पदवी, पदव्युत्तर पदवी विद्यार्थ्याच्या विद्यावेतनात वाढ; बी.एस्सी. नसिंग अभ्यासक्रमाच्या विद्यार्थ्यांनाही मिळणार विद्यावेतन. राज्यातील शासकीय भोतिकोपचार (फिजीओथेरपी) व्यवसायोपचार (ऑक्युपेशनल थेरपी) पदवी व पदव्युत्तर पदवी अभ्यासक्रमाच्या विद्यावेतनात वाढ करण्याचा आणि बी.एस्सी. नसिंग अभ्यासक्रमाच्या विद्यार्थ्यांना विद्यावेतन सुरू करण्याचा निर्णय आज झालेल्या मंत्रिमंडळाच्या बैठकीत घेण्यात आला. बैठकोच्या अध्यक्षस्थानी मुख्यमंत्री देवेंद्र फडणवीस होते.",
+      "subject": "शासकीय भौतिकोपचार आणि व्यवसायोपचार विद्यार्थ्यांच्या विद्यावेतनात वाढ; बी.एस्सी. नर्सिंग विद्यार्थ्यांनाही मिळणार विद्यावेतन",
       "subject_in_index": "शासकीय भौतिकोपचार, व्यवसायोपचार पदवी, पदव्युत्तर पदवी विद्यार्थ्यांच्या विद्यावेतनात वाढ; बी.एस्सी. नर्सिंग अभ्यासक्रमाच्या विद्यार्थ्यांनाही मिळणार विद्यावेतन.",
       "kicker": null,
       "outcome": "approved",
@@ -200,9 +200,10 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "long_subject"
+        "subject_inferred"
       ],
-      "subject_en": "Increase in stipend for students of degree and postgraduate degree in government physiotherapy and occupational therapy; students of B.Sc. Nursing course to also get stipend. Decision to increase stipend for degree and postgraduate degree courses in government physiotherapy and occupational therapy in the state and to start stipend for students of B.Sc. Nursing course taken in cabinet meeting held today. Chief Minister Devendra Fadnavis presided over the meeting."
+      "subject_printed": "शासकोय भौतिकोपचार आणि व्यवसायोपचार पदवी, पदव्युत्तर पदवी विद्यार्थ्याच्या विद्यावेतनात वाढ; बी.एस्सी. नसिंग अभ्यासक्रमाच्या विद्यार्थ्यांनाही मिळणार विद्यावेतन. राज्यातील शासकीय भोतिकोपचार (फिजीओथेरपी) व्यवसायोपचार (ऑक्युपेशनल थेरपी) पदवी व पदव्युत्तर पदवी अभ्यासक्रमाच्या विद्यावेतनात वाढ करण्याचा आणि बी.एस्सी. नसिंग अभ्यासक्रमाच्या विद्यार्थ्यांना विद्यावेतन सुरू करण्याचा निर्णय आज झालेल्या मंत्रिमंडळाच्या बैठकीत घेण्यात आला. बैठकोच्या अध्यक्षस्थानी मुख्यमंत्री देवेंद्र फडणवीस होते.",
+      "subject_en": "Increase in stipend of government physiotherapy and occupational therapy students; B.Sc. Nursing students will also get stipend"
     },
     {
       "number": 3,

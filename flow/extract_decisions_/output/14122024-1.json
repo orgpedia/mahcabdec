@@ -57,7 +57,7 @@
         }
       ],
       "department_printed": "विधिवन्यायविभाग",
-      "subject": "मा.राज्यपालांनी प्रख्यापित केलेले सन २०२४ चे महाराष्ट्र अध्यादेश क्रमांक ५ ते अध्यादेश क्रमांक २८ यांचे राज्य विधानमंडळाच्या अधिनियमात रूपांतर करण्याकरिता विधेयके मांडण्यास मान्यता.",
+      "subject": "राज्यपाल प्रख्यापित अध्यादेशांचे अधिनियमात रूपांतर करण्याकरिता विधेयके मांडण्यास मान्यता",
       "subject_in_index": "मा.राज्यपालांनी प्रख्यापित केलेले सन २०२४ चे महाराष्ट्र अध्यादेश क्रमांक ५ ते अध्यादेश क्रमांक २८ यांचे राज्य विधानमंडळाच्या अधिनियमात रूपांतर करण्याकरिता विधेयके मांडण्यास मान्यता.",
       "kicker": null,
       "outcome": "approved",
@@ -80,9 +80,11 @@
       ],
       "text_from": null,
       "flags": [
-        "index_only"
+        "index_only",
+        "subject_inferred"
       ],
-      "subject_en": "Approval to introduce bills for converting Maharashtra Ordinance Nos. 5 to 28 of 2024 promulgated by the Hon. Governor into Acts of the State Legislature"
+      "subject_printed": "मा.राज्यपालांनी प्रख्यापित केलेले सन २०२४ चे महाराष्ट्र अध्यादेश क्रमांक ५ ते अध्यादेश क्रमांक २८ यांचे राज्य विधानमंडळाच्या अधिनियमात रूपांतर करण्याकरिता विधेयके मांडण्यास मान्यता.",
+      "subject_en": "Approval to introduce bills to convert ordinances promulgated by the Governor into Acts"
     }
   ]
 }

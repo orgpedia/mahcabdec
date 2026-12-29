@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"मराठवाड्याच्या विकासासाठी एकूण ४६ हजार ५७९ कोटी ३४ लाख खर्च करणार\",\n      \"sure\": true\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2174,"out":62,"thinking":0}}}

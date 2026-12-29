@@ -233,7 +233,13 @@
         "date": "2012-10-04"
       },
       "index_serial": 3,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": "--",
       "subject": "बाबासाहेब कुपेकर यांना मंत्रिमंडळाची श्रद्धांजली",
       "subject_in_index": "बाबासाहेब कुपेकर यांनामंत्रिमंडळाची श्रद्धांजली",
@@ -275,7 +281,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Cabinet pays tribute to Babasaheb Kupekar"
     }

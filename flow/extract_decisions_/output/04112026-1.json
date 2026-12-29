@@ -874,7 +874,7 @@
         }
       ],
       "department_printed": "सहकार विभाग",
-      "subject": "वार्षिक उलाढाल ५०० कोटींहून अधिक असणाऱ्या सहकारी संघांत पाच शासकीय नामनिर्देशित सदस्य महाराष्ट्र सहकारी संस्था अधिनियमात सुधारणा व अध्यादेश काढण्यास मंजुरी",
+      "subject": "वार्षिक उलाढाल ५०० कोटींहून अधिक असणाऱ्या सहकारी संघांत पाच शासकीय नामनिर्देशित सदस्य",
       "subject_in_index": "वार्षिक उलाढाल ५०० कोटींहून अधिक असणाऱ्या सहकारी संघांत पाच शासकीय नामनिर्देशित सदस्य महाराष्ट्र सहकारी संस्था अधिनियमात सुधारणा व अध्यादेश काढण्यास मंजुरी",
       "kicker": null,
       "outcome": "approved",
@@ -931,8 +931,11 @@
         10
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Five government nominated members in co-operative federations with annual turnover over 500 crore; approval for amendment to Maharashtra Co-operative Societies Act and issuance of Ordinance"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "वार्षिक उलाढाल ५०० कोटींहून अधिक असणाऱ्या सहकारी संघांत पाच शासकीय नामनिर्देशित सदस्य महाराष्ट्र सहकारी संस्था अधिनियमात सुधारणा व अध्यादेश काढण्यास मंजुरी",
+      "subject_en": "Five government nominated members in cooperative societies having annual turnover of more than 500 crore"
     }
   ]
 }

@@ -113,7 +113,18 @@
         "date": "2022-05-26"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        },
+        {
+          "code": "water_resources",
+          "mr": "जलसंपदा",
+          "en": "Water Resources"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यातील धरणांमध्ये ३७ टक्के जलसाठा शिल्लक ४०१ टँकर्सद्वारे टंचाईग्रस्त भागात पाणीपुरवठा सुरु",
       "subject_in_index": null,
@@ -166,8 +177,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "37 percent water storage remaining in dams in the state, water supply underway through 401 tankers in scarcity-hit areas"
     },
@@ -179,7 +190,18 @@
         "date": "2022-05-26"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "cooperation",
+          "mr": "सहकार",
+          "en": "Cooperation"
+        },
+        {
+          "code": "marketing",
+          "mr": "पणन",
+          "en": "Marketing"
+        }
+      ],
       "department_printed": null,
       "subject": "हरभऱ्याची खरेदी २८ जून पर्यंत वाढविण्यासाठी पाठपुरावा सुरु",
       "subject_in_index": null,
@@ -214,8 +236,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Follow-up underway to extend gram procurement up to June 28"
     },
@@ -227,7 +249,13 @@
         "date": "2022-05-26"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "public_health",
+          "mr": "सार्वजनिक आरोग्य",
+          "en": "Public Health"
+        }
+      ],
       "department_printed": null,
       "subject": "कोरोना वाढतोय, मास्क वापरा - मुख्यमंत्री उद्धव ठाकरे",
       "subject_in_index": null,
@@ -263,8 +291,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Corona is increasing, use masks - Chief Minister Uddhav Thackeray"
     }

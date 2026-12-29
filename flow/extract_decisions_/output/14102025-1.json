@@ -109,7 +109,7 @@
         }
       ],
       "department_printed": "उद्योग विभाग",
-      "subject": "महाराष्ट्र बांबू उद्योग धोरण २०२५ जाहीर. ५० हजार कोटींची गुंतवणूक, पाच लाखांवर रोजगार निर्मिती. २५ समर्पित बांबू क्लस्टर्स; नगदी पिकांसारखा पर्यावरणपूरक, शाश्‍वत उत्पन्न पर्याय.",
+      "subject": "महाराष्ट्र बांबू उद्योग धोरण २०२५ जाहीर",
       "subject_in_index": "महाराष्ट्र बांबू उद्योग धोरण २०२५ जाहीर. ५० हजार कोटींची गुंतवणूक, पाच लाखांवर रोजगार निर्मिती. १५ समर्पित बांबू क्लस्टर्स; नगदी पिकांसारखा पर्यावरणपूरक, शाश्वत उत्पन्न पर्याय.",
       "kicker": null,
       "outcome": "approved",
@@ -222,8 +222,11 @@
         3
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Maharashtra Bamboo Industry Policy 2025 announced; investment of 50 thousand crore, over five lakh jobs to be created; 25 dedicated bamboo clusters; eco-friendly, sustainable income option like cash crops"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "महाराष्ट्र बांबू उद्योग धोरण २०२५ जाहीर. ५० हजार कोटींची गुंतवणूक, पाच लाखांवर रोजगार निर्मिती. २५ समर्पित बांबू क्लस्टर्स; नगदी पिकांसारखा पर्यावरणपूरक, शाश्‍वत उत्पन्न पर्याय.",
+      "subject_en": "Maharashtra Bamboo Industry Policy 2025 announced"
     },
     {
       "number": 2,

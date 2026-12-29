@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"departments\": [\n        \"relief\"\n      ],\n      \"subject\": \"राज्यातील पाऊस व पाणी परिस्थितीचा आढावा\",\n      \"sure\": false\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2138,"out":64,"thinking":0}}}

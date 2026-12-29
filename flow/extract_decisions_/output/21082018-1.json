@@ -429,7 +429,13 @@
         "date": "2018-08-21"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "वृत्त (१) अटलबिहारी वाजपेयी यांना राज्य मंत्रिमंडळाची श्रद्धांजली",
       "subject_in_index": null,
@@ -459,8 +465,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "News (1) State Cabinet pays homage to Atal Bihari Vajpayee"
     }

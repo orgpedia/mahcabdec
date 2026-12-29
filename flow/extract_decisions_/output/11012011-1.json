@@ -35,7 +35,13 @@
         "date": "2011-01-11"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_resources",
+          "mr": "जलसंपदा",
+          "en": "Water Resources"
+        }
+      ],
       "department_printed": null,
       "subject": "१. सिंचन व बिगरसिंचन पाणीपड़ीवरील पोकळ पाणीपड़ी आकारणीत सवलत",
       "subject_in_index": null,
@@ -82,8 +88,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "1. Concession in assessment of dry water cess on irrigation and non-irrigation water cess"
     },
@@ -95,7 +101,13 @@
         "date": "2011-01-11"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_resources",
+          "mr": "जलसंपदा",
+          "en": "Water Resources"
+        }
+      ],
       "department_printed": null,
       "subject": "सिंचन व बिगरसिचन पाणीपडट्टीवरील पोकळ पाणीपट्टी आकारणीत सवलत",
       "subject_in_index": null,
@@ -162,8 +174,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Concession in assessment of dry water cess on irrigation and non-irrigation water cess"
     },
@@ -175,7 +187,13 @@
         "date": "2011-01-11"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्य माहिती आयुक्त रामानंद तिवारी यांच्या गैरवर्तनाबाबत राज्यपालांकडे शिफारस",
       "subject_in_index": null,
@@ -216,8 +234,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Recommendation to Governor regarding misbehaviour of State Information Commissioner Ramanand Tiwari"
     },
@@ -229,7 +247,13 @@
         "date": "2011-01-11"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "करमणूक शुल्क आकारणीतील विसंगती दूर करण्याबाबत",
       "subject_in_index": null,
@@ -301,8 +325,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Regarding removal of anomalies in levy of entertainment duty"
     },
@@ -314,7 +338,13 @@
         "date": "2011-01-11"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्य लोकसेवा आयोगाच्या आस्थापनेवर सह सचिवांची दोन पदे मंजूर",
       "subject_in_index": null,
@@ -366,8 +396,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Two posts of Joint Secretary sanctioned on the establishment of State Public Service Commission"
     },
@@ -379,7 +409,13 @@
         "date": "2011-01-11"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_resources",
+          "mr": "जलसंपदा",
+          "en": "Water Resources"
+        }
+      ],
       "department_printed": null,
       "subject": "महाराष्ट्र जलसंपत्ती नियमन प्राधिकरण अधिनियम २००५ मध्ये सुधारणा करण्यास मान्यता",
       "subject_in_index": null,
@@ -427,8 +463,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to amend the Maharashtra Water Resources Regulatory Authority Act, 2005"
     }

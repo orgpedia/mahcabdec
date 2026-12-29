@@ -492,7 +492,13 @@
         "date": "2021-12-15"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "higher_technical_education",
+          "mr": "उच्च व तंत्र शिक्षण",
+          "en": "Higher and Technical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "विद्यापीठ अधिनियमात सुधारणा करण्याचा निर्णय",
       "subject_in_index": null,
@@ -561,8 +567,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Decision to amend University Act"
     },

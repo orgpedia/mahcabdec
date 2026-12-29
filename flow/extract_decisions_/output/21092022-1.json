@@ -773,7 +773,13 @@
         "date": "2022-09-21"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "public_health",
+          "mr": "सार्वजनिक आरोग्य",
+          "en": "Public Health"
+        }
+      ],
       "department_printed": null,
       "subject": "कोविड लसीकरणामध्ये देशात महाराष्ट्र अव्वल ठरेल -मुख्यमंत्री",
       "subject_in_index": null,
@@ -808,8 +814,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Maharashtra will top the country in Covid vaccination - Chief Minister"
     },
@@ -821,7 +827,13 @@
         "date": "2022-09-21"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "home",
+          "mr": "गृह",
+          "en": "Home"
+        }
+      ],
       "department_printed": null,
       "subject": "पोलीस भरतीची प्रक्रिया वेगाने व पारदर्शी व्हावी",
       "subject_in_index": null,
@@ -862,8 +874,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Police recruitment process should be speedy and transparent"
     }

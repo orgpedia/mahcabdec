@@ -846,7 +846,13 @@
         "date": "2026-02-26"
       },
       "index_serial": 10,
-      "departments": [],
+      "departments": [
+        {
+          "code": "information_technology",
+          "mr": "माहिती तंत्रज्ञान",
+          "en": "Information Technology"
+        }
+      ],
       "department_printed": "सामान्य प्रशासन विभाग (माहिती तंत्रज्ञान)",
       "subject": "(सामान्य प्रशासन विभाग (माहिती तंत्रज्ञान)) माहिती तंत्रज्ञान विषयक धोरण, प्रकल्प राबविणाऱ्या उच्चाधिकार समितीचे पुनरचना करण्यास मान्यता",
       "subject_in_index": "माहिती तंत्रज्ञान विषयक धोरण, प्रकल्प राबविणाऱ्या उच्चाधिकार समितीचे पुनर्रचना करण्यास मान्यता",
@@ -909,7 +915,7 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "(General Administration Department (Information Technology)) Approval to reconstitute High-Power Committee implementing information technology policies, projects"
     },

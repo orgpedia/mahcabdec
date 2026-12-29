@@ -137,7 +137,13 @@
         "date": "2016-02-17"
       },
       "index_serial": 2,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": "परिवहन (गृह)",
       "subject": "एसटी बसच्या प्रवास सवलत मूल्याची प्रतिपूर्ती गृह (परिवहन) विभागामार्फत करण्यास मंजुरी",
       "subject_in_index": "एसटी बसच्या प्रवास सवलत मूल्याची प्रतिपूर्ती गृह (परिवहन) विभागामार्फत करण्यास मंजुरी",
@@ -175,7 +181,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Approval for reimbursement of travel concession value of ST buses through Home (Transport) Department"
     },

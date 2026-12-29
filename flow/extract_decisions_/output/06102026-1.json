@@ -110,7 +110,7 @@
         }
       ],
       "department_printed": "गृह विभाग",
-      "subject": "पोलीस दलातील अधिकारी, कर्मचाऱ्यांना साहसी कामगिरीसाठी मुख्यमंत्री शौर्य पदक मनोबल उंचावण्यासाठीचा सन्मान, दरवर्षी महाराष्ट्र दिनाच्या पूर्वसंध्येला होणार घोषणा",
+      "subject": "पोलीस दलातील अधिकारी, कर्मचाऱ्यांना साहसी कामगिरीसाठी मुख्यमंत्री शौर्य पदक",
       "subject_in_index": "पोलीस दलातील अधिकारी, कर्मचाऱ्यांना साहसी कामगिरीसाठी मुख्यमंत्री शौर्य पदक मनोबल उंचावण्यासाठीचा सन्मान, दरवर्षी महाराष्ट्र दिनाच्या पूर्वसंध्येला होणार घोषणा",
       "kicker": null,
       "outcome": "approved",
@@ -170,8 +170,11 @@
         2
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Chief Minister Shaurya Padak for courageous performance to officers and personnel of police force; an honour to boost morale, announcement to be made every year on the eve of Maharashtra Day"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "पोलीस दलातील अधिकारी, कर्मचाऱ्यांना साहसी कामगिरीसाठी मुख्यमंत्री शौर्य पदक मनोबल उंचावण्यासाठीचा सन्मान, दरवर्षी महाराष्ट्र दिनाच्या पूर्वसंध्येला होणार घोषणा",
+      "subject_en": "Chief Minister's Gallantry Medal for courageous performance to officers and personnel in the police force"
     },
     {
       "number": 2,

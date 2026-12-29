@@ -136,7 +136,13 @@
         "date": "2021-06-23"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "housing",
+          "mr": "गृहनिर्माण",
+          "en": "Housing"
+        }
+      ],
       "department_printed": null,
       "subject": "कालबद्धरितीने पुनर्वसन करण्याच्या मुख्यमंत्रयांच्या सूचना",
       "subject_in_index": null,
@@ -255,8 +261,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Chief Minister's instructions to carry out rehabilitation in a time-bound manner"
     },

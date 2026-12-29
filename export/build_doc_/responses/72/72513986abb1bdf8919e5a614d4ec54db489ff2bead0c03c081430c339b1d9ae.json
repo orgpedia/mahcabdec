@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"महात्मा जोतिबा फुले शेतकरी कर्जमुक्ती योजनेसाठी आकस्मिकता निधी अग्रीमाद्वारे १० हजार कोटी उपलब्ध करणार\",\n      \"sure\": true\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1807,"out":69,"thinking":0}}}

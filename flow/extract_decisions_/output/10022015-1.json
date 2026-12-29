@@ -451,7 +451,13 @@
         "date": "2015-02-10"
       },
       "index_serial": 7,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": "--",
       "subject": "भालचंद्र नेमाडे यांचे मंत्रिमंडळ बैठकीत अभिनंदन",
       "subject_in_index": "भालचंद्र नेमाडे यांचे मंत्रिमंडळ बैठकीत अभिनंदन",
@@ -481,7 +487,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Bhalchandra Nemade congratulated in cabinet meeting"
     }

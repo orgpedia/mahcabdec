@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"आधार नोंदणी कार्यक्रमात महाराष्ट्र राज्य देशात प्रथम\",\n      \"sure\": true\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2030,"out":50,"thinking":0}}}

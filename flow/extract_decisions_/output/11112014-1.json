@@ -38,7 +38,13 @@
         "date": "2014-11-11"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "parliamentary_affairs",
+          "mr": "संसदीय कार्य",
+          "en": "Parliamentary Affairs"
+        }
+      ],
       "department_printed": null,
       "subject": "दि. १० ते १२ नोव्हेंबर २०१४ चे तीन दिवसाचे विशेष अधिवेशन",
       "subject_in_index": null,
@@ -63,7 +69,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Three-day special session from 10 to 12 November 2014"
     }

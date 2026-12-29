@@ -65,7 +65,7 @@
         }
       ],
       "department_printed": "संसदीय कार्य विभाग",
-      "subject": "महाराष्ट्र विधानमंडळाचे सन २०२४ चे विशेष अधिवेशन अभिनिमंत्रित व संस्थगित करणेबाबत तसेच मा.विधानसभा अध्यक्ष यांची निवड करण्यासाठी तारीख निश्चित करण्यास मान्यता.",
+      "subject": "महाराष्ट्र विधानमंडळाचे सन २०२४ चे विशेष अधिवेशन अभिनिमंत्रित व संस्थगित करण्यास मान्यता",
       "subject_in_index": "महाराष्ट्र विधानमंडळाचे सन २०२४ चे विशेष अधिवेशन अभिनिमंत्रित व संस्थगित करणेबाबत तसेच मा.विधानसभा अध्यक्ष यांची निवड करण्यासाठी तारीख निश्चित करण्यास मान्यता.",
       "kicker": null,
       "outcome": "approved",
@@ -82,9 +82,11 @@
       ],
       "text_from": null,
       "flags": [
-        "index_only"
+        "index_only",
+        "subject_inferred"
       ],
-      "subject_en": "Approval for summoning and proroguing Special Session 2024 of Maharashtra Legislature and fixing date for election of Hon'ble Speaker of Legislative Assembly"
+      "subject_printed": "महाराष्ट्र विधानमंडळाचे सन २०२४ चे विशेष अधिवेशन अभिनिमंत्रित व संस्थगित करणेबाबत तसेच मा.विधानसभा अध्यक्ष यांची निवड करण्यासाठी तारीख निश्चित करण्यास मान्यता.",
+      "subject_en": "Approval to summon and prorogue the special session of Maharashtra Legislature for the year 2024"
     },
     {
       "number": 2,

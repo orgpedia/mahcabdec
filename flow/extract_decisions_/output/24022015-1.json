@@ -353,7 +353,13 @@
         "date": "2015-02-24"
       },
       "index_serial": 5,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": "--",
       "subject": "माजी उपमुख्यमंत्री आर. आर. पाटील यांना मंत्रिमंडळाची श्रद्धांजली",
       "subject_in_index": "माजी उपमुख्यमंत्री आर. आर. पाटील यांना मंत्रिमंडळाची श्रद्धांजली",
@@ -383,7 +389,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Cabinet pays tributes to former Deputy Chief Minister R. R. Patil"
     }

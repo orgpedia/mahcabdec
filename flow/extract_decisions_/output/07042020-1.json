@@ -309,7 +309,13 @@
         "date": "2020-04-07"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "मंत्रिपरिषदेची बैठक व्हिडिओ कॉन्फरसींगद्वारे",
       "subject_in_index": null,
@@ -405,8 +411,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Council of Ministers meeting via video conferencing"
     }

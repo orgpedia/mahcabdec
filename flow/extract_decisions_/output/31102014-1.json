@@ -38,7 +38,13 @@
         "date": "2014-10-31"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "शपथविधी (वानखेडे स्टेडीयम) व त्यानंतर",
       "subject_in_index": null,
@@ -63,7 +69,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Oath-taking ceremony (Wankhede Stadium) and thereafter"
     }

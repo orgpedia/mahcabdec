@@ -38,7 +38,13 @@
         "date": "2022-06-30"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "शपथविधी (राजभवन) व त्यानंतर मंत्रालय येथे मंत्रिमंडळ बैठक",
       "subject_in_index": null,
@@ -57,8 +63,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "no_text"
+        "no_text",
+        "department_inferred"
       ],
       "subject_en": "Swearing-in ceremony (Raj Bhavan) followed by cabinet meeting at Mantralaya"
     }

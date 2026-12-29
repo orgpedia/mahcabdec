@@ -83,7 +83,7 @@
         }
       ],
       "department_printed": "क्रीडा विभाग",
-      "subject": "नॅशनल गेम्स, खेलो इंडिया स्पर्धसह, दिव्यांगांच्या आणखी सहा स्पर्धेचा रोख पारितोषिक योजनेत समावेश राष्ट्रीय क्रोडा स्पर्धेच्या पारितोषिकाच्या रकमेत भरीव वाढ",
+      "subject": "नॅशनल गेम्स, खेलो इंडियासह दिव्यांग स्पर्धांचा रोख पारितोषिक योजनेत समावेश, रकमेत भरीव वाढ",
       "subject_in_index": "नॅशनल गेम्स, खेलो इंडिया स्पर्धेसह, दिव्यांगांच्याआणखी सहा स्पर्धांचा रोख पारितोषिक योजनेत समावेश राष्ट्रीय क्रीडा स्पर्धेच्या पारितोषिकाच्या रकमेत भरीव वाढ",
       "kicker": null,
       "outcome": "approved",
@@ -174,8 +174,11 @@
         3
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Six more competitions for Divyangs included in cash prize scheme along with National Games, Khelo India tournament, substantial increase in prize money for National Games"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "नॅशनल गेम्स, खेलो इंडिया स्पर्धसह, दिव्यांगांच्या आणखी सहा स्पर्धेचा रोख पारितोषिक योजनेत समावेश राष्ट्रीय क्रोडा स्पर्धेच्या पारितोषिकाच्या रकमेत भरीव वाढ",
+      "subject_en": "Inclusion of Divyang competitions along with National Games, Khelo India in the cash prize scheme, substantial increase in the amount"
     },
     {
       "number": 2,

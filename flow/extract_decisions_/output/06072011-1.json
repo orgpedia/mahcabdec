@@ -40,7 +40,13 @@
         "date": "2011-07-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "जमीन हद्‌द मोजणीसाठी परवानाधारक भूमापकांची नियुक्ती करणार शासनाचा महत्वपूर्ण निर्णय",
       "subject_in_index": null,
@@ -133,8 +139,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Government's important decision to appoint licensed surveyors for land boundary demarcation"
     },
@@ -146,7 +152,13 @@
         "date": "2011-07-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "higher_technical_education",
+          "mr": "उच्च व तंत्र शिक्षण",
+          "en": "Higher and Technical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "नागपूर येथे न्याय सहायक विज्ञान संस्था सुरु करण्यास मान्यता",
       "subject_in_index": null,
@@ -223,8 +235,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to start Institute of Forensic Science at Nagpur"
     },
@@ -236,7 +248,13 @@
         "date": "2011-07-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "medical_education",
+          "mr": "वैद्यकीय शिक्षण",
+          "en": "Medical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "मुंबईतील कामा व आल्बेस रुग्णालयात २३ नवीन पदे",
       "subject_in_index": null,
@@ -316,8 +334,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "23 new posts in Cama & Albless Hospital in Mumbai"
     },
@@ -329,7 +347,13 @@
         "date": "2011-07-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यात सरासरी २७२.७५ मि.मीटर पाऊस आतापर्यंत २८.२६ लाख हेक्टर क्षेत्रात पेरणी",
       "subject_in_index": null,
@@ -430,8 +454,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Average 272.75 mm rainfall in the state, sowing in 28.26 lakh hectare area so far"
     }

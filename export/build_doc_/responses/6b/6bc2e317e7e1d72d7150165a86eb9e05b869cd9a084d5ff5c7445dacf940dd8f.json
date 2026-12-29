@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\"id\": 1, \"subject\": \"ग्रामीण विद्यार्थ्यांसाठी महत्वपूर्ण निर्णय\"}\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1648,"out":31,"thinking":0}}}

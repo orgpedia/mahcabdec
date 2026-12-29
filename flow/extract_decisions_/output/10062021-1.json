@@ -107,7 +107,7 @@
         }
       ],
       "department_printed": "सहकार विभाग",
-      "subject": "डॉ. पंजाबराव देशमुख व्याज सवलत योजना पीक कर्जाची नियमित परतफेड कऱणाऱ्या शेतकऱ्यांना तीन लाखांपर्यतच्या कर्जासाठी शून्य टक्के व्याज व्याज सवलतीमध्ये दोन टक्क्यांनी वाढ झाल्यामुळे शेतकऱ्यांना फायदा",
+      "subject": "पीक कर्जाची नियमित परतफेड करणाऱ्या शेतकऱ्यांना तीन लाखांपर्यंतच्या कर्जासाठी शून्य टक्के व्याज",
       "subject_in_index": "डॉ. पंजाबराव देशमुख व्याज सवलत योजना पीक कर्जाची नियमित परतफेड कऱणाऱ्या शेतकऱ्यांना तीन लाखांपर्यतच्या कर्जासाठी शून्य टक्के व्याज व्याज सवलतीमध्ये दोन टक्क्यांनी वाढ झाल्यामुळे शेतकऱ्यांना फायदा",
       "kicker": null,
       "outcome": "approved",
@@ -175,8 +175,11 @@
         2
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Dr. Panjabrao Deshmukh Interest Concession Scheme; zero percent interest on loans up to three lakh for farmers repaying crop loans regularly; farmers benefit as interest concession increases by two percent"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "डॉ. पंजाबराव देशमुख व्याज सवलत योजना पीक कर्जाची नियमित परतफेड कऱणाऱ्या शेतकऱ्यांना तीन लाखांपर्यतच्या कर्जासाठी शून्य टक्के व्याज व्याज सवलतीमध्ये दोन टक्क्यांनी वाढ झाल्यामुळे शेतकऱ्यांना फायदा",
+      "subject_en": "Zero percent interest on loans up to three lakh for farmers who repay crop loans regularly"
     },
     {
       "number": 2,

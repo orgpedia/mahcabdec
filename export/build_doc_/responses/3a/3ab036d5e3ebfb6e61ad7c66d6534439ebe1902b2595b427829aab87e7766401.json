@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Salute to the work of Punyashlok Ahilyadevi Holkar; 5 thousand 503 crore for development of pilgrimage sites in the state\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":502,"out":66,"thinking":0}}}

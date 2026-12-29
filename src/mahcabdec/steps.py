@@ -16,9 +16,11 @@
                   it cut into a paragraph of its own.
   cabinet_splitter  the cover with its index as one document and each decision as its child (parts.py says how).
   cabinet_tagger  the parts of both, as roles: the index's rows, a decision's department, subject and body.
+  cabinet_fill    a subject where the print has none that will do, and a department where it names none (fill.py; Gemini).
   cabinet_subjects  each decision's subject in English, by docflow's translator (Gemini; an answer is paid once and kept).
 """
 
+import json
 import re
 from typing import Any, Optional
 
@@ -27,15 +29,15 @@ import pypdfium2 as pdfium
 from pydantic import BaseModel, ConfigDict, Field
 
 from docflow.context import Context
-from docflow.task import task
+from docflow.task import Deferred, task
 from docflow.tasks.ocr import engine_words, tesseract_version
 from docflow.tasks.pdftables import TableFinderConfig, _paragraphs, _Tables, _Text, pdftable_finder
 from docflow.tasks.pdftext import PdfTextConfig, ocr_image, page_image, pdf_text
 from docflow.tasks.recognizers import box_iou
-from docflow.tasks.translate import TranslateConfig, _ask
+from docflow.tasks.translate import TranslateConfig, _ask, _read
 from docflow.util.spans import span
 from govdoc import Annotation, Block, BlocksTarget, CellsTarget, Document, GovFile, Issue, TextStyle, Word
-from mahcabdec import departments, facts, parts
+from mahcabdec import departments, facts, fill, parts
 
 UNCONVERTED = "unipdf:unconverted_char"
 LETTERS = re.compile(r"[\w\u0900-\u097f]")
@@ -461,6 +463,72 @@ def _runs(blocks: list[str], at: dict[str, int], key: Any) -> list[list[str]]:
   return out
 
 
+def _places(file: GovFile) -> Any:
+  """Where a decision's subject stands, for an annotation about it: (document id, target)."""
+  where = {a.doc_id: a.target for a in file.annotations if a.label == "mahcabdec:subject"}
+  first = {d.id: d.block_ids[:1] for d in file.documents}
+
+  def place(d: dict[str, Any]) -> tuple[str, Any]:
+    doc = d["id"] or f"MAHCABDEC_{record_key(file)}"
+    return doc, where.get(d["id"]) or BlocksTarget(kind="blocks", blocks=first[doc])
+  return place
+
+
+@task(name="cabinet_fill", version=3, tool="tagger", writes=["annotations", "issues"])
+def cabinet_fill(file: GovFile, config: fill.FillConfig, ctx: Context) -> GovFile:
+  """A role mahcabdec:filled on a decision's subject for what the model gave: {"printed", "subject", "departments",
+  "sure"}. Asked only of the decisions that need it (fill.asked), a few in one call; an answer is paid once and kept."""
+  from mahcabdec.extract import extract  # extract reads files with this module's file_items
+
+  asked = fill.asked(extract(file, "")["decisions"])
+  place, paying = _places(file), fill.Paying(ctx)
+  instructions = _read(ctx, config.instructions).replace("{departments}", fill.department_list())
+  got: dict[int, dict[str, Any]] = {}
+  deferred: Optional[Deferred] = None
+
+  def ask(chunk: list[tuple[int, list[str]]]) -> None:
+    nonlocal deferred
+    document = "\n\n".join(fill.piece(k, asked[i][0], want) for k, (i, want) in enumerate(chunk, 1))
+    try:
+      answer = paying.call("gemini", {"model": config.model, "instructions": instructions, "document": document,
+                                      "schema": fill.schema(), "temperature": 0.0, "thinking": config.thinking})
+    except Deferred as e:
+      deferred = e
+      return
+    try:
+      rows = {r["id"]: r for r in json.loads(answer["text"])["decisions"]}
+    except (ValueError, KeyError, TypeError):
+      rows = {}
+    for k, (i, want) in enumerate(chunk, 1):
+      got[i] = got.get(i, {}) | fill.usable(rows.get(k, {}), asked[i][0], want)
+
+  every = [(i, want) for i, (_, want) in enumerate(asked)]
+  for start in range(0, len(every), config.max_decisions):
+    ask(every[start:start + config.max_decisions])
+  for i, want in [] if deferred else every:  # what was not given, or will not do: once more, one thing at a time
+    for w in want:
+      if w not in got[i]:
+        ask([(i, [w])])
+  if deferred:
+    raise deferred
+  for i, (d, want) in enumerate(asked):
+    doc, target = place(d)
+    if "subject" in want and "subject" not in got[i] and 5 < len(fill.plain(d["subject_in_index"])) <= fill.LONG:
+      got[i]["subject"] = fill.plain(d["subject_in_index"])  # the PDF's own shorter words
+    if missing := [w for w in want if w not in got[i]]:
+      file.issues.append(Issue(id=ctx.new_id("i"), code="mahcabdec:not_filled", severity="warning", run=ctx.run_id,
+                               page=d["pages"][0], target=None, details={"document": doc, "asked": missing},
+                               message=f"{doc}: the model gave no {' or '.join(missing)} that will do"))
+    value = {"printed": fill.plain(d["subject"])} | {k: v for k, v in got[i].items() if k != "subject"}
+    if got[i].get("subject") and got[i]["subject"] != value["printed"]:
+      value["subject"] = got[i]["subject"]
+    if len(value) > 1:
+      file.annotations.append(Annotation(id=ctx.new_id("a"), layer="role", label="mahcabdec:filled", target=target,
+                                         doc_id=doc, value=value, run=ctx.run_id))
+  ctx.metric("asked", len(asked))
+  return file
+
+
 @task(name="cabinet_subjects", version=1, tool="tagger", writes=["annotations", "issues"])
 def cabinet_subjects(file: GovFile, config: TranslateConfig, ctx: Context) -> GovFile:
   """The English of each decision's subject, those only the index names too: a role mahcabdec:subject_en on the subject's
@@ -468,18 +536,15 @@ def cabinet_subjects(file: GovFile, config: TranslateConfig, ctx: Context) -> Go
   before is never paid for again, whatever changes round it."""
   from mahcabdec.extract import extract  # extract reads files with this module's file_items
 
-  where = {a.doc_id: a.target for a in file.annotations if a.label == "mahcabdec:subject"}
-  first = {d.id: d.block_ids[:1] for d in file.documents}
+  place = _places(file)
   asked: dict[str, tuple[Any, Any]] = {}
   for d in extract(file, "")["decisions"]:
     if parts.letters(d["subject"] or ""):
-      doc = d["id"] or f"MAHCABDEC_{record_key(file)}"
-      target = where.get(d["id"]) or BlocksTarget(kind="blocks", blocks=first[doc])
-      asked.setdefault(" ".join(d["subject"].split()), (doc, target))
+      asked.setdefault(" ".join(d["subject"].split()), place(d))
   items = [{"coded": mr, "gloss": [], "legend": {}, "unit": (t.blocks[0], None)} for mr, (_, t) in asked.items()]
   if not items:
     return file
-  got = _ask(ctx, config, items, file)
+  got = _ask(fill.Paying(ctx), config, items, file)
   for i, (mr, (doc, target)) in enumerate(asked.items()):
     if i in got:
       file.annotations.append(Annotation(id=ctx.new_id("a"), layer="role", label="mahcabdec:subject_en", target=target,

@@ -4,7 +4,7 @@ import re
 
 from mahcabdec.pages import RULE, SERIAL, page
 
-DECISION = {"subject": "<नवीन> पदे", "subject_in_index": None, "subject_en": "New posts & pay", "pages": [4, 5],
+DECISION = {"flags": [], "subject": "<नवीन> पदे", "subject_in_index": None, "subject_en": "New posts & pay", "pages": [4, 5],
             "departments": [{"code": "x", "mr": "विधि व न्याय", "en": "Law and Judiciary"}],
             "meeting": {"number": 94, "date": "2012-11-07"}}
 RECORD = {"date": "2012-11-07", "source": {"url": "https://maharashtra.gov.in/a%20b.pdf"}}

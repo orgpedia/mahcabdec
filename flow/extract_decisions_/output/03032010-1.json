@@ -33,7 +33,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "school_education",
+          "mr": "शालेय शिक्षण",
+          "en": "School Education"
+        }
+      ],
       "department_printed": null,
       "subject": "पूर्व माध्यमिक व माध्यमिक शाळा शिष्यवृत्ती दरात व संचात वाढ",
       "subject_in_index": null,
@@ -82,8 +88,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increase in pre-secondary and secondary school scholarship rates and sets"
     }

@@ -74,6 +74,29 @@ flow:
     task: value_tagger
     config: {kinds: [contact, identifier, date, financial_year, year, percent, provision]}
 
+  # Level 1 private data (docflow.md §C5): an Aadhaar number, a PAN and a person's bank account masked in the file itself,
+  # so nothing made from it, and no model asked below, sees them. A person's mobile number is masked by `text`.
+  - name: private
+    task: personal_tagger
+    config:
+      ids:
+        id_number: [आधार, आधार क्रमांक, आधार कार्ड, Aadhaar, Aadhar, UID]
+        tax_id: [पॅन, पॅन क्रमांक, पॅन कार्ड, PAN]
+        bank_account: [खाते क्रमांक, खाते क्र, बँक खाते, बचत खाते, Account No, A/c, Account Number]
+      name_headings: [नाव, नांव, अधिकाऱ्याचे नाव, कर्मचाऱ्याचे नाव, लाभार्थ्याचे नाव, Name]
+      persons: [श्री., श्रीमती, कु., डॉ., Shri, Smt., Ms., Mr., Dr.]
+      not_holder: [कार्यालय, बँक, संस्था, मंडळ, समिती, महामंडळ, कोषागार, Office, Bank, Society, Board, Treasury]
+      mask: &mask [id_number, tax_id, bank_account]
+  - name: mask
+    task: masker
+    config: {mask: *mask}
+
+  # A subject where the print has none that will do as a title, and a department where it names none (src/mahcabdec/fill.py).
+  # Paid, like the English below: `make live` asks one by one within one budget ($1, MAHCABDEC_BUDGET; fill.py).
+  - name: fill
+    task: cabinet_fill
+    config: {model: gemini-3.8-flash, instructions: prompts/fill.md}
+
   # Each decision's subject in English, and nothing else of it. `make flow` never pays: a subject whose answer is not kept
   # in responses/ is written to review/tmp/defer.jsonl for `make batch` (make count: what it would send, free).
   - name: subjects_en

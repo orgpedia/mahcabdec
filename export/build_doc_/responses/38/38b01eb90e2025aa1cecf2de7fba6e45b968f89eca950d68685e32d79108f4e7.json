@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\"decisions\": [{\"id\": 1, \"departments\": [\"public_health\"], \"subject\": \"'माता सुरक्षित तर घर सुरक्षित' मोहिमेसाठी प्रति जिल्हा २ कोटी रुपये निधी\", \"sure\": true}]}","model_version":"gemini-3.8-flash","tokens":{"in":2019,"out":43,"thinking":0}}}

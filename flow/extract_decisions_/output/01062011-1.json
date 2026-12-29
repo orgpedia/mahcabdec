@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "rural_development",
+          "mr": "ग्राम विकास",
+          "en": "Rural Development"
+        }
+      ],
       "department_printed": null,
       "subject": "स्वर्णजयंती ग्राम स्वरोजाणार योजनेचे राष्ट्रीय ग्रामीण जीवनोन्नती अभियानात (National Rural Livelihoods Mission) (NRLM) pुपांतर",
       "subject_in_index": null,
@@ -139,8 +145,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Conversion of Swarnjayanti Gram Swarozgar Yojana into National Rural Livelihoods Mission (NRLM)"
     },
@@ -152,7 +158,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "law_judiciary",
+          "mr": "विधि व न्याय",
+          "en": "Law and Judiciary"
+        }
+      ],
       "department_printed": null,
       "subject": "मुंबई न्यायालय फी अधिनियम, १९५९ मध्ये सुधारणा",
       "subject_in_index": null,
@@ -197,8 +209,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Amendment to Mumbai Court Fees Act, 1959"
     },
@@ -210,7 +222,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "social_justice",
+          "mr": "सामाजिक न्याय",
+          "en": "Social Justice"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्याचे व्यसनमुक्तीचे धोरण जाहीर करण्याचा निर्णय",
       "subject_in_index": null,
@@ -272,8 +290,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Decision to announce state's de-addiction policy"
     },
@@ -285,7 +304,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "animal_husbandry",
+          "mr": "पशुसंवर्धन, दुग्धव्यवसाय विकास व मत्स्यव्यवसाय",
+          "en": "Animal Husbandry, Dairy Development and Fisheries"
+        }
+      ],
       "department_printed": null,
       "subject": "दुधाळ संकरीत ०ई- म्हशींचे वाटप करण्याची नावीन्यपूर्ण योजना",
       "subject_in_index": null,
@@ -355,8 +380,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "read_by_ocr",
+        "department_inferred",
         "subject_en_numbers_differ"
       ],
       "subject_en": "Innovative scheme for distribution of milch hybrid cows and buffaloes"
@@ -369,7 +394,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "animal_husbandry",
+          "mr": "पशुसंवर्धन, दुग्धव्यवसाय विकास व मत्स्यव्यवसाय",
+          "en": "Animal Husbandry, Dairy Development and Fisheries"
+        }
+      ],
       "department_printed": null,
       "subject": "कंत्राटी पध्दतीने मांसल कुक्कुट पालन करण्याची नावीन्यपूर्ण योजना",
       "subject_in_index": null,
@@ -430,8 +461,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Innovative scheme for broiler poultry farming on contract basis"
     },
@@ -443,7 +474,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "animal_husbandry",
+          "mr": "पशुसंवर्धन, दुग्धव्यवसाय विकास व मत्स्यव्यवसाय",
+          "en": "Animal Husbandry, Dairy Development and Fisheries"
+        }
+      ],
       "department_printed": null,
       "subject": "१० शेळ्या आणि ९ बोकड 1ट वाटप करण्याची योजना",
       "subject_in_index": null,
@@ -496,8 +533,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "read_by_ocr",
+        "department_inferred",
         "subject_en_numbers_differ"
       ],
       "subject_en": "Scheme for distribution of 10 goats and 1 buck"
@@ -510,9 +547,15 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "higher_technical_education",
+          "mr": "उच्च व तंत्र शिक्षण",
+          "en": "Higher and Technical Education"
+        }
+      ],
       "department_printed": null,
-      "subject": "0खले राज्यशास्त्र व अर्थशास्त्र संस्थेतील शिक्षकीय पदांना सहावा वेतन आयो लाए,",
+      "subject": "गोखले राज्यशास्त्र व अर्थशास्त्र संस्थेतील शिक्षकीय पदांना सहावा वेतन आयोग लागू",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -553,11 +596,12 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "read_by_ocr",
-        "subject_en_numbers_differ"
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Sixth Pay Commission benefits to teaching posts in Gokhale Institute of Politics and Economics"
+      "subject_printed": "0खले राज्यशास्त्र व अर्थशास्त्र संस्थेतील शिक्षकीय पदांना सहावा वेतन आयो लाए,",
+      "subject_en": "Sixth Pay Commission applied to teaching posts in Gokhale Institute of Politics and Economics"
     },
     {
       "number": 8,
@@ -567,7 +611,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "माथेरान येथे तहसिल संवरतील अधिकारी नेमण्याचा निर्णय",
       "subject_in_index": null,
@@ -611,8 +661,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to appoint an officer of Tehsildar cadre at Matheran"
     },
@@ -624,7 +674,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "law_judiciary",
+          "mr": "विधि व न्याय",
+          "en": "Law and Judiciary"
+        }
+      ],
       "department_printed": null,
       "subject": "श्री साईबाबा संस्थान विश्वस्त व्यवस्था (शिर्डी) अधिनियमात सुधारणा करण्याचा निर्णय",
       "subject_in_index": null,
@@ -659,8 +715,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to amend Shree Saibaba Sansthan Trust (Shirdi) Act"
     }

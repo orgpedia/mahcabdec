@@ -228,9 +228,20 @@
         "date": "2014-12-05"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        },
+        {
+          "code": "rural_development",
+          "mr": "ग्राम विकास",
+          "en": "Rural Development"
+        }
+      ],
       "department_printed": null,
-      "subject": "मंत्रिपरिषदेचा महत्वपूर्ण निर्णय",
+      "subject": "ग्रामीण भागातील अनधिकृत बांधकामे रोखण्यासाठी अधिनियमांमध्ये सुधारणा",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -340,10 +351,12 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Important decision of council of ministers"
+      "subject_printed": "मंत्रिपरिषदेचा महत्वपूर्ण निर्णय",
+      "subject_en": "Amendment in Acts to curb unauthorized constructions in rural areas"
     }
   ]
 }

@@ -849,7 +849,13 @@
         "date": "2026-10-27"
       },
       "index_serial": 11,
-      "departments": [],
+      "departments": [
+        {
+          "code": "employment_guarantee",
+          "mr": "रोजगार हमी योजना",
+          "en": "Employment Guarantee Scheme"
+        }
+      ],
       "department_printed": "नियोजन विभाग-रोहयो",
       "subject": "(नियोजन विभाग-रोहयो) मातोश्री ग्रामसमृद्धी शेत पाणंद रस्ते योजनेतील खर्च मर्यादेत सुधारणा रस्त्यांच्या प्रकारानुसार अनुदानाची मर्यादा निश्चित",
       "subject_in_index": "मातोश्री ग्रामसमृद्धी शेत-पाणंद रस्ते योजनेतील खर्च मर्यादेत सुधारणा रस्त्यांच्या प्रकारानुसार अनुदानाची मर्यादा निश्चित",
@@ -944,7 +950,7 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "(Planning Department-EGS) Revision in expenditure limit under Matoshree Gramsamruddhi Farm Approach Road Scheme; subsidy limit fixed according to types of roads"
     },

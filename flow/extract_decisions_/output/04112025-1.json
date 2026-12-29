@@ -542,7 +542,7 @@
         }
       ],
       "department_printed": "अल्पसंख्याक विकास विभाग",
-      "subject": "श्री गुरु तेग बहादूर यांच्या ३५० व्या शहीदी शताब्दी समागम कार्यक्रमासाठी ९५ कोटी ३५ लाखांची तरतूद नांदेड, नागपूर व खारघरसह राज्यभरातील विविध ठिकाणी होणार कार्यक्रम",
+      "subject": "श्री गुरु तेग बहादूर यांच्या ३५० व्या शहीदी शताब्दी समागम कार्यक्रमासाठी ९५ कोटी ३५ लाखांची तरतूद",
       "subject_in_index": "श्री गुरु तेग बहादूर यांच्या ३५० व्या शहीदी शताब्दी समागम कार्यक्रमासाठी ९५ कोटी ३५ लाखांची तरतूद नांदेड, नागपूर व खारघरसह राज्यभरातील विविध ठिकाणी होणार कार्यक्रम",
       "kicker": null,
       "outcome": "approved",
@@ -637,9 +637,11 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred"
       ],
-      "subject_en": "Provision of 95 crore 35 lakh for Sri Guru Teg Bahadur's 350th Martyrdom Centenary Samagam event; programs to be held at various places across the state including Nanded, Nagpur, and Kharghar"
+      "subject_printed": "श्री गुरु तेग बहादूर यांच्या ३५० व्या शहीदी शताब्दी समागम कार्यक्रमासाठी ९५ कोटी ३५ लाखांची तरतूद नांदेड, नागपूर व खारघरसह राज्यभरातील विविध ठिकाणी होणार कार्यक्रम",
+      "subject_en": "Provision of 95 crore 35 lakh for the 350th martyrdom centenary samagam program of Shri Guru Tegh Bahadur"
     },
     {
       "number": 6,

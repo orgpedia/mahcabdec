@@ -512,7 +512,13 @@
         "date": "2023-02-14"
       },
       "index_serial": 7,
-      "departments": [],
+      "departments": [
+        {
+          "code": "planning",
+          "mr": "नियोजन",
+          "en": "Planning"
+        }
+      ],
       "department_printed": "--",
       "subject": "विविध विकास आराखड्यांचा आढावा कामांना अधिक गती देण्याच्या सूचना",
       "subject_in_index": "विविध विकास आराखड्यांचा आढावा कामांना अधिक गती देण्याच्या सूचना",
@@ -540,7 +546,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Review of various development plans; instructions to accelerate works further"
     },
@@ -552,7 +559,13 @@
         "date": "2023-02-14"
       },
       "index_serial": 8,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": "--",
       "subject": "राज्यपालांचा अभिनंदन ठराव",
       "subject_in_index": "राज्यपालांचा अभिनंदन ठराव",
@@ -579,7 +592,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Congratulatory resolution for Governor"
     }

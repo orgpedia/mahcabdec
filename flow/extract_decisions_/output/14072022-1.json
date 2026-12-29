@@ -625,7 +625,13 @@
         "date": "2022-07-14"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "public_health",
+          "mr": "सार्वजनिक आरोग्य",
+          "en": "Public Health"
+        }
+      ],
       "department_printed": null,
       "subject": "कोविडची मोफत बूस्टर मात्रा महाराष्ट्रात संपूर्ण अंमलबजावणी करणार मुख्यमंत्री एकनाथ शिंदे यांनी पंतप्रधानांना दिली ग्वाही",
       "subject_in_index": null,
@@ -662,8 +668,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Free booster dose of Covid to be fully implemented in Maharashtra, Chief Minister Eknath Shinde assures Prime Minister"
     },
@@ -675,7 +681,13 @@
         "date": "2022-07-14"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "गडचिरोली पूर परिस्थिती: जादा बचाव पथके पाठवावी, स्थलांतरीत नागरिकांची पुरेशी व्यवस्था करावी मुख्यमंत्रयांचे राज्य मंत्रिमंडळात प्रशासनाला निर्देश",
       "subject_in_index": null,
@@ -717,8 +729,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Gadchiroli flood situation: Send extra rescue teams, make adequate arrangements for relocated citizens, Chief Minister directs administration in State Cabinet"
     },
@@ -730,7 +742,13 @@
         "date": "2022-07-14"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "cooperation",
+          "mr": "सहकार",
+          "en": "Cooperation"
+        }
+      ],
       "department_printed": null,
       "subject": "शेतकऱ्यांना प्रोत्साहनपर अनुदानाचा निर्णय पुढील मंत्रिमंडळ बैठकीत",
       "subject_in_index": null,
@@ -770,8 +788,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Decision on incentive subsidy to farmers in the next cabinet meeting"
     }

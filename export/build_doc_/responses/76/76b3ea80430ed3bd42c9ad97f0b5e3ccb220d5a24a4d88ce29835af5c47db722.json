@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\"id\": 1, \"subject\": \"पुणे, सोलापूर, गडचिरोली आणि चंद्रपूर जिल्ह्यात विविध न्यायालये स्थापन करणार\"},\n    {\"id\": 2, \"subject\": \"\"}\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1897,"out":59,"thinking":0}}}

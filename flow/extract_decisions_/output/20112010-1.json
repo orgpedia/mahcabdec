@@ -35,7 +35,13 @@
         "date": "2010-11-20"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "सर्वसामान्यांच्या अपेक्षा पूर्ण करण्यासाठी काम करू या, पहिल्या मंत्री परिषदेत मुख्यमंत्र्यांचे आवाहन.",
       "subject_in_index": null,
@@ -60,8 +66,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Let us work to fulfill the expectations of the common people, Chief Minister's appeal in the first Council of Ministers"
     },
@@ -73,7 +79,13 @@
         "date": "2010-11-20"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "सर्वसामान्यांच्या अपेक्षा पूर्ण करण्यासाठी काम करू या पहिल्या मंत्री परिषदेत मुख्यमंत्र्यांचे आवाहन",
       "subject_in_index": null,
@@ -140,8 +152,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Let us work to fulfill the expectations of the common people, Chief Minister's appeal in the first Council of Ministers"
     },
@@ -153,7 +165,13 @@
         "date": "2010-11-20"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यात रब्बी पिकाच्या पेरण्या लांबल्या पाणीसाठा समाधानकारक",
       "subject_in_index": null,
@@ -267,8 +285,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Rabi crop sowing delayed in the state; water storage satisfactory"
     }

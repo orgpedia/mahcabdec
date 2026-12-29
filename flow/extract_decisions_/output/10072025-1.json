@@ -356,7 +356,7 @@
         }
       ],
       "department_printed": "पशु संवर्धन विभाग",
-      "subject": "पशु संवर्धन व्यवसायास कृषि समकक्ष दर्जा राज्यातील पशुपालकांच्या उत्पन्नात वाढ होण्याबरोबरच राज्याच्या सकल उत्पन्नात पशुसंवर्धन व्यवसायाचा सहभाग वाढावा यासाठी पशुसंवर्धन व्यवसायास कृषि समकक्ष दर्जा देण्यास आज झालेल्या मंत्रिमंडळ बैठकीत मान्यता देण्यात आली. बैठकीच्या अध्यक्षस्थानी मुख्यमंत्री देवेंद्र फडणवीस होते.",
+      "subject": "पशु संवर्धन व्यवसायास कृषि समकक्ष दर्जा",
       "subject_in_index": "पशु संवर्धन व्यवसायास कृषि समकक्ष दर्जा",
       "kicker": null,
       "outcome": "approved",
@@ -396,9 +396,11 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred"
       ],
-      "subject_en": "Status equivalent to agriculture for animal husbandry business: in the Cabinet meeting held today, approval was given to grant status equivalent to agriculture to animal husbandry business so that along with an increase in the income of livestock farmers in the State, the contribution of animal husbandry business to the gross income of the State increases. The meeting was chaired by Chief Minister Devendra Fadnavis."
+      "subject_printed": "पशु संवर्धन व्यवसायास कृषि समकक्ष दर्जा राज्यातील पशुपालकांच्या उत्पन्नात वाढ होण्याबरोबरच राज्याच्या सकल उत्पन्नात पशुसंवर्धन व्यवसायाचा सहभाग वाढावा यासाठी पशुसंवर्धन व्यवसायास कृषि समकक्ष दर्जा देण्यास आज झालेल्या मंत्रिमंडळ बैठकीत मान्यता देण्यात आली. बैठकीच्या अध्यक्षस्थानी मुख्यमंत्री देवेंद्र फडणवीस होते.",
+      "subject_en": "Status equivalent to agriculture for animal husbandry business"
     },
     {
       "number": 6,

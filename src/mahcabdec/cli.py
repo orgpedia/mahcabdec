@@ -5,6 +5,8 @@
   extract   the decisions of each GovDoc file in input/ as output/<key>.json, and all of them, one a line, in
             output/decisions.jsonl (run in flow/extract_decisions_/)
   pages     a web page of each decision and a picture of the PDF's page it starts on (run in flow/build_pages_/)
+  pack      what the flow made that is not in git, as two archives in LFS/mahcabdec/flow/ for the dataset (made.py)
+  unpack    those archives' files into flow/build_doc_/, only what is new here
 """
 
 import argparse
@@ -85,7 +87,8 @@ def extract_all(source: Path, target: Path, jobs: int, link: Optional[Path] = No
 def main() -> int:
   ap = argparse.ArgumentParser(prog="mahcabdec", description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
   sub = ap.add_subparsers(dest="program", required=True)
-  sub.add_parser("sources")
+  for name in ("sources", "pack", "unpack"):
+    sub.add_parser(name)
   ex = sub.add_parser("extract")
   ex.add_argument("--source", type=Path, default=Path("input"))
   ex.add_argument("--link", type=Path, help="first link this folder's GovDoc files into the source folder")
@@ -104,4 +107,8 @@ def main() -> int:
 
     link_files(args.link, args.source)
     return make(args.source, args.target, args.pdfs, args.infos, args.jobs)
+  if args.program in ("pack", "unpack"):
+    from mahcabdec.made import COMMANDS
+
+    return COMMANDS[args.program](Path.cwd(), Path("LFS/mahcabdec"))
   return sources(Path.cwd()) if args.program == "sources" else extract_all(args.source, args.target, args.jobs, args.link)

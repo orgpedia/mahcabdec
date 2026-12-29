@@ -1568,7 +1568,13 @@
         "date": "2019-08-28"
       },
       "index_serial": 20,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": "विमान चालन (साप्रवि)",
       "subject": "मि हानसाठी ९९२ कोटींच्या अति रि क्त खर्चास मान्यता",
       "subject_in_index": "मि हानसाठी ९९२ कोटींच्या अति रि क्त खर्चास मान्यता",
@@ -1621,7 +1627,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Approval for additional expenditure of 992 crore for MIHAN"
     },

@@ -471,7 +471,18 @@
         "date": "2023-10-03"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        },
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "सोयाबीनवरील रोगाच्या प्रादुर्भावाचे तातडीने पंचनामे करा विमा मिळण्यासाठी शेतकऱ्यांना दिलासा राज्य मंत्रिमंडळ बैठकीत कृषी, मदत व पुनर्वसनला निर्देश",
       "subject_in_index": null,
@@ -517,8 +528,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Conduct panchnamas of pest infestation on soybean immediately, relief to farmers to get insurance, directions to Agriculture, Relief and Rehabilitation in State Cabinet meeting"
     }

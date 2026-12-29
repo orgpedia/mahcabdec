@@ -384,7 +384,13 @@
         "date": "2020-04-27"
       },
       "index_serial": 6,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": "‘",
       "subject": "विधानपरिषद रिक्त जागेबाबत राज्यपालांना केलेल्या विनंतीचा पुनरुच्चार",
       "subject_in_index": "विधानपरिषद रिक्त जागेबाबत राज्यपालांना केलेल्या विनंतीचा पुनरुच्चार",
@@ -416,7 +422,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Reiteration of request made to Governor regarding vacant Legislative Council seat"
     }

@@ -1084,7 +1084,13 @@
         "date": "2024-02-25"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "माजी मुख्यमंत्री मनोहर जोशी यांना श्रद्धांजली",
       "subject_in_index": null,
@@ -1109,8 +1115,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Tributes paid to former Chief Minister Manohar Joshi"
     }

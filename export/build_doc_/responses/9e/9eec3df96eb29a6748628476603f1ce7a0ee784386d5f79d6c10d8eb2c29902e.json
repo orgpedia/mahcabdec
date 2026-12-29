@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"महानिर्मिती राज्यात विविध ठिकाणी सौर ऊर्जा प्रकल्प उभारणार\",\n      \"sure\": true\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2112,"out":53,"thinking":0}}}

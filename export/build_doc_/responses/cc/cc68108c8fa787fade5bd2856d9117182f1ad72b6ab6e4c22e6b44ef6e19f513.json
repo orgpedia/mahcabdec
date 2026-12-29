@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"समृद्धी महामार्गाला वाढवण बंदर 'फ्रेट कॉरिडॉर'ने जोडणार\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2171,"out":56,"thinking":0}}}

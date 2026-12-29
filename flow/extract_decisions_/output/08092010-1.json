@@ -35,9 +35,15 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
-      "subject": "१७ भाद्रपद १९३२ शके(सायं ५.३० वा.)",
+      "subject": "मंत्रिमंडळ बैठक निर्णय",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "unstated",
@@ -54,11 +60,13 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "no_text",
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "17 Bhadrapada 1932 Saka (5.30 PM)"
+      "subject_printed": "१७ भाद्रपद १९३२ शके(सायं ५.३० वा.)",
+      "subject_en": "Cabinet meeting decisions"
     },
     {
       "number": 2,
@@ -68,7 +76,13 @@
         "date": "2010-09-08"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "महाराष्ट्र प्रादेशिक व नगररचना अधिनियमातील बदलास मान्यता",
       "subject_in_index": null,
@@ -115,8 +129,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to change in Maharashtra Regional and Town Planning Act"
     },
@@ -128,7 +142,13 @@
         "date": "2010-09-08"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "public_health",
+          "mr": "सार्वजनिक आरोग्य",
+          "en": "Public Health"
+        }
+      ],
       "department_printed": null,
       "subject": "मानवी अवयव प्रत्यारोपण सुधारित कायदा राज्य विधी मंडळात मंजूर करण्यास मान्यता",
       "subject_in_index": null,
@@ -162,8 +182,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to pass Transplantation of Human Organs Amendment Act in the State Legislature"
     },
@@ -175,7 +195,13 @@
         "date": "2010-09-08"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "ports",
+          "mr": "बंदरे",
+          "en": "Ports"
+        }
+      ],
       "department_printed": null,
       "subject": "एशियन डेव्हलपमेंट बँक अर्थसहाय्यित शाश्वत किनारा संरक्षण व व्यवस्थापन प्रकल्प राबविण्यास मान्यता",
       "subject_in_index": null,
@@ -247,8 +273,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to implement Asian Development Bank assisted Sustainable Coastal Protection and Management Project"
     },
@@ -260,7 +286,13 @@
         "date": "2010-09-08"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "ports",
+          "mr": "बंदरे",
+          "en": "Ports"
+        }
+      ],
       "department_printed": null,
       "subject": "तळाशी ३६० मी. लांबीर्च Offshore Submerged Cup Shaped Geotextile Reef",
       "subject_in_index": null,
@@ -345,8 +377,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "360 m. length Offshore Submerged Cup Shaped Geotextile Reef at the bottom"
     },
@@ -358,7 +390,13 @@
         "date": "2010-09-08"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यात खरीप पिकांची वाढ समाधानकारक",
       "subject_in_index": null,
@@ -392,8 +430,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Growth of kharif crops in the State satisfactory"
     },
@@ -405,7 +443,13 @@
         "date": "2010-09-08"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यात १४० लाख हेक्टर क्षेत्रात पेरणी",
       "subject_in_index": null,
@@ -548,8 +592,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Sowing in 140 lakh hectares of area in the state"
     }

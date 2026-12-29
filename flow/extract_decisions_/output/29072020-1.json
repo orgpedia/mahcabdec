@@ -497,7 +497,13 @@
         "date": "2020-07-29"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "१० वी उत्तीर्ण विद्यार्थ्यांचे अभिनंदन",
       "subject_in_index": null,
@@ -522,8 +528,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Congratulations to students who passed Class 10"
     },
@@ -535,7 +541,13 @@
         "date": "2020-07-29"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": null,
       "subject": "एसटी कर्मचाऱ्यांच्या पगाराबाबत लवकरच बैठक",
       "subject_in_index": null,
@@ -560,8 +572,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Meeting soon regarding salaries of ST employees"
     },
@@ -573,7 +585,13 @@
         "date": "2020-07-29"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
       "subject": "वाढीव वीज बिलांबाबत पुढील बैठकीत प्रस्ताव आणणार",
       "subject_in_index": null,
@@ -598,8 +616,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Proposal regarding increased electricity bills to be brought in next meeting"
     },
@@ -611,7 +629,13 @@
         "date": "2020-07-29"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "सहकार व पणन मंत्रयांना वाढदिवसाच्या शुभेच्छा",
       "subject_in_index": null,
@@ -636,8 +660,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Birthday greetings to Minister for Cooperation and Marketing"
     },
@@ -649,7 +673,13 @@
         "date": "2020-07-29"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "public_health",
+          "mr": "सार्वजनिक आरोग्य",
+          "en": "Public Health"
+        }
+      ],
       "department_printed": null,
       "subject": "कोविड रुग्णांचा शोध आणि संपर्क शोधण्यावर अधिक भर द्यावा – मुख्यमंत्री",
       "subject_in_index": null,
@@ -688,8 +718,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "More emphasis should be given on tracing COVID patients and contact tracing – Chief Minister"
     }

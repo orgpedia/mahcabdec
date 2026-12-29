@@ -38,7 +38,13 @@
         "date": "2019-12-30"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "parliamentary_affairs",
+          "mr": "संसदीय कार्य",
+          "en": "Parliamentary Affairs"
+        }
+      ],
       "department_printed": null,
       "subject": "जनतेच्या प्रश्ांची चांगली जाण असलेली आपली ‘ बेस्ट टीम विस्तारानंतरच्या पहिल्या मंत्रिपरिषदेत मुख्यमंत्री उद्धव ठाकरे",
       "subject_in_index": null,
@@ -83,7 +89,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Our 'best team' has a good understanding of public issues: Chief Minister Uddhav Thackeray in the first Council of Ministers meeting after expansion"
     }

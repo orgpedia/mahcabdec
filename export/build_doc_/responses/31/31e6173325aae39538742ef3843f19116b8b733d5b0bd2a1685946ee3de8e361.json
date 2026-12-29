@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Decision to apply the Maharashtra Municipal Corporations Act to all municipal corporations in the state except Mumbai\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":487,"out":50,"thinking":0}}}

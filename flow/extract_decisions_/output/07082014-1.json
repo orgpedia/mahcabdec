@@ -458,7 +458,13 @@
         "date": "2014-08-07"
       },
       "index_serial": 6,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": "--",
       "subject": "गावाचे उत्तम दर्जाचे पुनर्वसन करण्याचा शासनाचा निर्णय",
       "subject_in_index": "गावाचे उत्तम दर्जाचे पुनर्वसन करण्याचा शासनाचा निर्णय माळीण दुर्घटनेतील मृत्यु पावलेल्या प्रत्येक व्यक्तीमागे कायदेशीर वारसाला पाच लाख रु. मिळणार : मुख्यमंत्री",
@@ -519,7 +525,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Government decision to carry out high quality rehabilitation of the village"
     },

@@ -40,9 +40,15 @@
         "date": "2021-09-08"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
-      "subject": "ऊर्जा विभाग (निर्णय-२)",
+      "subject": "महानिर्मिती राज्यात विविध ठिकाणी सौर ऊर्जा प्रकल्प उभारणार",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -130,9 +136,11 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Energy Department (Decision-2)"
+      "subject_printed": "ऊर्जा विभाग (निर्णय-२)",
+      "subject_en": "Mahagenco to set up solar power projects at various locations in the state"
     },
     {
       "number": 2,

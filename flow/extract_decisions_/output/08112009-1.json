@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "food_civil_supplies",
+          "mr": "अन्न व नागरी पुरवठा",
+          "en": "Food and Civil Supplies"
+        }
+      ],
       "department_printed": null,
       "subject": "जीवनावश्यक वस्तू डिसेंबर अखेरपर्यंत सवलतीच्या दरात देण्याचा निर्णय",
       "subject_in_index": null,
@@ -124,8 +130,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to provide essential commodities at subsidized rates till end of December"
     },
@@ -137,7 +143,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "parliamentary_affairs",
+          "mr": "संसदीय कार्य",
+          "en": "Parliamentary Affairs"
+        }
+      ],
       "department_printed": null,
       "subject": "९ नोव्हेंबर पासून विधानसभेचे आणि ९९ नोव्हेंबर रोजी विधानपरिषदेचे अधिवेशन",
       "subject_in_index": null,
@@ -179,8 +191,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "read_by_ocr",
+        "department_inferred",
         "subject_en_numbers_differ"
       ],
       "subject_en": "Session of Legislative Assembly from 9 November and of Legislative Council on 19 November"
@@ -193,7 +205,18 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "marketing",
+          "mr": "पणन",
+          "en": "Marketing"
+        },
+        {
+          "code": "cooperation",
+          "mr": "सहकार",
+          "en": "Cooperation"
+        }
+      ],
       "department_printed": null,
       "subject": "कापूस खरेदीसाठी नाफेडची सब-एजंट म्हणून कापूस पणन महासंघाची नियुक्ती",
       "subject_in_index": null,
@@ -251,8 +274,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Appointment of Cotton Marketing Federation as sub-agent of NAFED for cotton procurement"
     },
@@ -264,7 +287,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
       "subject": "२०१२ पर्यंत राज्य भारनियमन मुक्त करण्यासाठी सर्वोच्च प्राधान्य",
       "subject_in_index": null,
@@ -348,8 +377,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Top priority to make state load shedding free by 2012"
     }

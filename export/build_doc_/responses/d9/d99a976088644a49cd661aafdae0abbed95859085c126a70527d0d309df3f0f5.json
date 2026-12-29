@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"विविध समाजांसाठी ४ उपकंपन्या स्थापन करणार\"\n    },\n    {\n      \"id\": 2,\n      \"subject\": \"राज्याच्या सर्वंकष बंदर विकास धोरण-२०२३ ला मान्यता\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2191,"out":83,"thinking":0}}}

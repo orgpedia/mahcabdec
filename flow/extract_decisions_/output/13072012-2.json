@@ -67,7 +67,13 @@
         "date": "2012-07-13"
       },
       "index_serial": 1,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "जलाशयातील पाणी पिण्यासाठीच राखून ठेवण्याचे मुख्यमंत्र्यांचे आदेश",
       "subject_in_index": "जलाशयातील पाणी पिण्यासाठीच राखून ठेवण्याचे मुख्यमंत्र्यांचे आदेश मंत्रीमंडळ बैठकीत पाणी टंचाईचा आढावा.",
@@ -146,7 +152,7 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Chief Minister orders reserving water in reservoirs only for drinking"
     },

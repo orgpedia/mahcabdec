@@ -572,7 +572,13 @@
         "date": "2021-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "लखीमपूर खेरी घटनेसंदर्भात मंत्रिमंडळाकडून खेद व्यक्त",
       "subject_in_index": null,
@@ -597,8 +603,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Cabinet expresses grief regarding Lakhimpur Kheri incident"
     }

@@ -97,7 +97,7 @@
         }
       ],
       "department_printed": "मदत व पुनर्वसन",
-      "subject": "राज्यात समाधानकारक पाऊस; धरणांच्या पाणी साठ्यात वाढ ७३ टक्के क्षेत्रावर पेरण्या पूर्ण छावण्या, टँकर्स सुरु ठेवण्याबाबत जिल्हाधिकाऱ्यांचे अहवाल मागविणार",
+      "subject": "राज्यात समाधानकारक पाऊस; धरणांच्या पाणी साठ्यात वाढ",
       "subject_in_index": "राज्यात समाधानकारक पाऊस; धरणांच्या पाणी साठ्यात वाढ ७३ टक्के क्षेत्रावर पेरण्या पूर्ण छावण्या, टँकर्स सुरु ठेवण्याबाबत जिल्हाधिकाऱ्यांचे अहवाल मागविणार",
       "kicker": null,
       "outcome": "reported",
@@ -211,8 +211,11 @@
         3
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Satisfactory rainfall in the state; increase in water storage of dams, sowing completed on 73 percent area, collectors' reports to be sought regarding continuation of camps and tankers"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "राज्यात समाधानकारक पाऊस; धरणांच्या पाणी साठ्यात वाढ ७३ टक्के क्षेत्रावर पेरण्या पूर्ण छावण्या, टँकर्स सुरु ठेवण्याबाबत जिल्हाधिकाऱ्यांचे अहवाल मागविणार",
+      "subject_en": "Satisfactory rainfall in the State; increase in water storage of dams"
     },
     {
       "number": 2,

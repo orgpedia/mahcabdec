@@ -35,7 +35,13 @@
         "date": "2011-02-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "medical_education",
+          "mr": "वैद्यकीय शिक्षण",
+          "en": "Medical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "गोकुळदास तेजपाल रुग्णालयात नवीन पद निर्मिती करण्यास मान्यता",
       "subject_in_index": null,
@@ -90,8 +96,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to create new posts in Gokuldas Tejpal Hospital"
     },
@@ -103,7 +109,13 @@
         "date": "2011-02-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "cooperation",
+          "mr": "सहकार",
+          "en": "Cooperation"
+        }
+      ],
       "department_printed": null,
       "subject": "नागपूर जिल्हा फळे व भाजीपाला खरेदी-विक्री सहकारी संस्थेला शीतगृह उभारणीसाठी वाढीव अर्थसहाय्य",
       "subject_in_index": null,
@@ -152,8 +164,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increased financial assistance to Nagpur District Fruits and Vegetables Purchase and Sale Cooperative Society for setting up cold storage"
     },
@@ -165,7 +177,13 @@
         "date": "2011-02-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "नागरी संरक्षण दलात सुधारणा योजनेंतर्गत रत्नागिरी व सिंधुदुर्गात दोन नवीन कार्यालये",
       "subject_in_index": null,
@@ -225,8 +243,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Two new offices in Ratnagiri and Sindhudurg under Civil Defence Corps Revamp Scheme"
     },
@@ -238,7 +257,13 @@
         "date": "2011-02-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "medical_education",
+          "mr": "वैद्यकीय शिक्षण",
+          "en": "Medical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "शासकीय आणि शासन अनुदानित (आयुर्वेद व युनानी) महाविद्यालयाच्या शेक्षणिक शुल्कात वाढ",
       "subject_in_index": null,
@@ -388,8 +413,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Hike in academic fees of government and government-aided (Ayurveda and Unani) colleges"
     }

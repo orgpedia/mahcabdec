@@ -1019,7 +1019,13 @@
         "date": "2023-05-30"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "industries",
+          "mr": "उद्योग",
+          "en": "Industries"
+        }
+      ],
       "department_printed": null,
       "subject": "९५ हजार कोटींची गुंतवणूक आकर्षित करणार",
       "subject_in_index": null,
@@ -1370,8 +1376,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Will attract investment of 95 thousand crore"
     }
