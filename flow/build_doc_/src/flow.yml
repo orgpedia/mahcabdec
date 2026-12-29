@@ -92,7 +92,7 @@ flow:
     config: {mask: *mask}
 
   # A subject where the print has none that will do as a title, and a department where it names none (src/mahcabdec/fill.py).
-  # Paid, like the English below: `make live` asks one by one within one budget ($1, MAHCABDEC_BUDGET; fill.py).
+  # Paid, like the English below: `make flow LIVE=1` asks one by one within one budget ($1, MAHCABDEC_BUDGET; fill.py).
   - name: fill
     task: cabinet_fill
     config: {model: gemini-3.8-flash, instructions: prompts/fill.md}
