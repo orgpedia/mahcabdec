@@ -50,9 +50,16 @@ time writes: once the jobs are on, only they push (import.md §I7a).
 document a decision), the decisions as JSON (`flow/extract_decisions_/`, its README has the format), and a web page and
 a 200 px picture of each decision in `docs/`, for <https://mahcabdec.orgpedia.in> (`flow/build_pages_/`, its README says how).
 `INDEXING.md` tells how to put the decisions in a search index. It needs
-Tesseract with `script/Devanagari` for the pages whose fonts give no usable text. Only the English of the
-subjects is paid (Gemini, `make batch`; `make flow` never pays), and the answers are kept in git. The code is
-`src/mahcabdec/`.
+Tesseract with `script/Devanagari` for the pages whose fonts give no usable text. The code is `src/mahcabdec/`.
+
+Paid (Gemini) are a subject where the print has none that will do as a title, a department where it names none, and the
+subjects' English. `make flow` alone never pays; `make flow LIVE=1` asks at once, up to $1 a run (`MAHCABDEC_BUDGET=`).
+The answers are kept in git and never asked again.
+
+On a new machine, `make pull_sources pull_made` before `make flow`: the PDFs, and from the dataset's `flow/` the GovDoc
+files with their status records and Tesseract's answers. Then only what is new or changed is made. `make push_made`
+sends them back; it refuses to send fewer files than the dataset has. The private packages (orgpedia/doc,
+orgpedia/template.mahdept) need a GitHub login that can read them.
 
 ## Status
 

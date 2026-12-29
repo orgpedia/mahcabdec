@@ -15,7 +15,7 @@ flow:
   - name: import
     task: import_manifest
     config: {paths: ["../input/pdfs/*/*.pdf"], portal: mahcabdec, publisher: Government of Maharashtra,
-             records: ["../input/infos/urlinfos/*.jsonl"], url_field: source_url,
+             records: ["../../../import/infos/urlinfos/*.jsonl"], url_field: source_url,
              record_map: {Title: title_en, "Title (Marathi)": title_mr, Date: record_date, Meetings: meeting_nos,
                           Unique Code: record_key}}
 

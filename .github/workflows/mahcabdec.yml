@@ -1,4 +1,5 @@
-# mahcabdec: the import jobs (orgpedia/doc specs/import.md §I7e): fetch, then archive, in one run.
+# mahcabdec: the import jobs (orgpedia/doc specs/import.md §I7e): fetch, then flow (the decisions and their pages), then
+# archive, in one run. Secrets: HF_WRITE_TOKEN, CODE_READ_TOKEN, GOOGLE_CREDENTIALS (SPEC.md C17).
 # Archive is commented out until archive.org has made the collection (SPEC.md C5): then set archive.collection in
 # import/config/settings.yml and take the `# ` off the archive job and the archive input below.
 name: mahcabdec
@@ -33,6 +34,12 @@ jobs:
           test -n "$HF_TOKEN" || { echo "::error::HF_WRITE_TOKEN missing: give this repository access to it"; exit 1; }
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
+      - env: {CODE_READ_TOKEN: "${{ secrets.CODE_READ_TOKEN }}"}   # reads orgpedia/doc and orgpedia/template.mahdept (private)
+        run: |
+          test -n "$CODE_READ_TOKEN" || { echo "::error::CODE_READ_TOKEN missing: make install cannot read orgpedia/doc and orgpedia/template.mahdept"; exit 1; }
+          for r in doc template.mahdept; do
+            git config --global url."https://x-access-token:$CODE_READ_TOKEN@github.com/orgpedia/$r".insteadOf "https://github.com/orgpedia/$r"
+          done
       - run: make install                      # the crawl needs no browser
       - run: make import
       - run: make $MODE
@@ -49,6 +56,57 @@ jobs:
       - if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
         with: {name: "pdfs-${{ github.run_id }}", path: import/pdfs/, retention-days: 14, if-no-files-found: ignore}
+
+  # The decisions of the new PDFs, their pages and pictures (README.md, The flow). What earlier runs made comes from git
+  # and the dataset, so only a new PDF is read, and only its subjects and departments are asked of Gemini, up to $1 a run.
+  flow:
+    needs: fetch
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    concurrency: {group: mahcabdec-flow, cancel-in-progress: false}
+    permissions: {contents: write, pages: write}
+    env:
+      GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}    # the branch as it is now: with fetch's commit
+      - uses: astral-sh/setup-uv@v6
+      - run: sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr tesseract-ocr-script-deva
+      - env: {CODE_READ_TOKEN: "${{ secrets.CODE_READ_TOKEN }}"}   # reads orgpedia/doc and orgpedia/template.mahdept (private)
+        run: |
+          test -n "$CODE_READ_TOKEN" || { echo "::error::CODE_READ_TOKEN missing: make install cannot read orgpedia/doc and orgpedia/template.mahdept"; exit 1; }
+          for r in doc template.mahdept; do
+            git config --global url."https://x-access-token:$CODE_READ_TOKEN@github.com/orgpedia/$r".insteadOf "https://github.com/orgpedia/$r"
+          done
+      - run: make install
+      - run: make pull_sources pull_made
+      - if: ${{ env.GOOGLE_CREDENTIALS != '' }}
+        uses: google-github-actions/auth@v2
+        with: {credentials_json: "${{ secrets.GOOGLE_CREDENTIALS }}"}   # sets GOOGLE_CLOUD_PROJECT too
+      - run: |
+          if [ -n "$GOOGLE_CREDENTIALS" ] && [ -z "$DRY_RUN" ]; then make flow LIVE=1
+          else echo "::warning::Gemini not asked: new subjects stay without English, and some without a department"; make flow; fi
+      - run: make test
+      - if: ${{ env.DRY_RUN == '' }}
+        run: make push_made                      # the dataset before git: git never names what the dataset has not
+      - if: ${{ env.DRY_RUN == '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- docs flow/extract_decisions_/output export/build_doc_/responses
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "decisions: $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; [ $i = 3 ] && exit 1; sleep $((i * 15)); done
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"   # a push by this token may not start one
+        env: {GH_TOKEN: "${{ github.token }}"}
+      - if: ${{ !cancelled() }}
+        run: |
+          { echo "## flow"; echo '```'; cat flow/build_doc_/logs/info.log 2>/dev/null; git log -1 --stat --format='%h %s' | tail -5
+            cat flow/build_doc_/review/tmp/spent-*.jsonl 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with: {name: "flow-logs-${{ github.run_id }}", path: flow/build_doc_/logs/, retention-days: 14, if-no-files-found: ignore}
 
   # archive:
   #   needs: fetch

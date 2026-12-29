@@ -47,12 +47,12 @@ A file has `record_key`, `title.mr`, `title.en`, `date`, `source.url` (the PDF),
 
 | Field | Use | Notes |
 |---|---|---|
-| `subject` | title, searched and shown | Marathi, always present |
+| `subject` | title, searched and shown | Marathi, always present. For 98 it is a machine's (flag `subject_inferred`), and `subject_printed` has the print's words |
 | `subject_en` | English title, searched and shown | Always present today. **Made by a machine** (Gemini), so label it so where you show it |
 | `paragraphs[]` | the text | In reading order. Each has `block`, `page` and exactly one of `text`, `heading` or `table` (a list of rows, each a list of cells) |
 | `meeting.date` | the date, for filters and sorting | `null` for 116: use the file's `date` instead |
 | `meeting.number` | shown | `null` for some |
-| `departments[]` | filter | `code`, `mr`, `en`. None for 380, more than one for 30. 49 codes in all |
+| `departments[]` | filter | `code`, `mr`, `en`. Always present. For 380 it is a machine's (flag `department_inferred`; `department_unsure` for 28): label it so. 49 codes in all |
 | `topics[]` | filter or facet | 14 codes such as `scheme`, `legislation`, `land`, `posts`. Guessed from set phrases |
 | `districts[]` | filter or facet | English names. A city's name counts as its district |
 | `outcome` | label | `approved`, `reported` (news, reviews), `unstated`. Guessed from set phrases |
@@ -104,14 +104,13 @@ An example, shortened:
 ## 5. What to be careful of
 
 - **2009 to 2011 is the weakest part.** The text there is OCR, with misspelt words and some wrong digits, and most
-  decisions have no department. Some entries are news (rain, sowing) and not decisions. Do not hide them, but label them.
+  departments are a machine's (`department_inferred`). Some entries are news (rain, sowing) and not decisions. Do not hide them, but label them.
 - **69 decisions have no text** (the 29 without an id among them). Index them by subject only.
-- **`subject_en_numbers_differ` (53)**: the numbers in the Marathi and the English differ. Usually the Marathi was misread.
+- **`subject_en_numbers_differ` (40)**: the numbers in the Marathi and the English differ. Usually the Marathi was misread.
 - **Digits are Devanagari** in the text (`२०२४`). Fold them to 0–9 for both the text and the query.
 - **Marathi joins endings to words** (`योजना`, `योजनेच्या`, `योजनेसाठी`), so plain whole-word matching misses most forms.
 - **Department codes are ours**, taken from the printed names. They are not the codes of the departments' GR sites.
 - Three PDFs of October 2025 print the whole note twice; each decision is given once (`printed_twice` in the file's `flags`).
-- Decisions with no department have an empty list. Show them as "not known"; do not guess.
 - We searched the texts for Aadhaar and PAN numbers by pattern and found none. The texts do name some people, such as
   award winners and those paid tribute to.
 

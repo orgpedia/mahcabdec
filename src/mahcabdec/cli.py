@@ -44,7 +44,10 @@ def _extract(path: Path) -> dict[str, Any]:
 
   with path.open("rb") as f:
     file = GovFile.model_validate_json(zstandard.ZstdDecompressor().stream_reader(f).read())
-  return extract(file, path.name)
+  out, key = extract(file, path.name), path.name.removesuffix(SUFFIX)
+  if out["record_key"] != key:  # its pages would get another address
+    raise SystemExit(f"{key}: imported without its record of import/infos/urlinfos/ (it says {out['record_key']})")
+  return out
 
 
 def _order(name: str) -> tuple[str, str]:

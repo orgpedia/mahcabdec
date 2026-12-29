@@ -2,8 +2,8 @@
 machine or a GitHub runner makes nothing again:
 
   flow/build_doc_/output.tar     each PDF's GovDoc file and its status record (which steps ran, with what)
-  flow/build_doc_/cache.tar.zst  the free answers, Tesseract's: a step that reads a page again gets the same words, on a
-                                 machine with another Tesseract too
+  flow/build_doc_/cache.tar.zst  the free answers (Tesseract's, unipdf's): a step that reads a page again gets the same
+                                 words. Tesseract's are kept by its version: another version reads the page itself
 
 The paid answers (export/build_doc_/responses/) are in git. The same files make the same archive, byte for byte, so
 nothing is sent when nothing changed. Never less for more: an archive that would lose a file of the last is not made.

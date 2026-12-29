@@ -24,7 +24,8 @@ Each decision:
 | `meeting`, `index_serial` | the meeting; the serial in `index` |
 | `departments[]`, `department_printed` | `code`, `mr`, `en`; the line as printed |
 | `subject_en` | the subject in English, by Gemini 3.8 Flash from the Marathi alone; null when not translated yet |
-| `subject`, `subject_in_index`, `kicker` | the heading; the index's wording; a line above the heading |
+| `subject`, `subject_in_index`, `kicker` | the heading, or a model's where that will not do as a title; the index's wording; a line above the heading |
+| `subject_printed` | only with the flag `subject_inferred`: the heading as printed |
 | `outcome` | `approved` when a sentence says so, `reported` for news and reviews, `unstated` otherwise |
 | `topics[]` | kinds of decision: posts, legislation, scheme, committee, ... |
 | `decision_text[]` | the sentences that decide |
@@ -35,7 +36,7 @@ Each decision:
 
 ## Flags
 
-`read_by_ocr`, `no_department`, `department_from_index`, `department_differs_from_index`, `not_in_index` (mostly news
+`subject_inferred`, `department_inferred`, `department_unsure` (Gemini's: `src/mahcabdec/fill.py`), `read_by_ocr`, `no_department`, `department_from_index`, `department_differs_from_index`, `not_in_index` (mostly news
 printed after the decisions), `index_only` and `text_not_found` (in the index, without text), `no_text`, `no_heading`,
 `long_subject`, `weak_index_match`, `subject_en_numbers_differ` (the English has not the same numbers in digits). On a file: `no_index`, `index_entries_without_text`, `no_decisions`,
 `printed_twice` (the PDF has the same decisions twice, word for word: each is given once).
