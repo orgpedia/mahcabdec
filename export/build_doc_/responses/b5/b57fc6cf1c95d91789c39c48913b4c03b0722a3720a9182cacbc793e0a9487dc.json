@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"आदिवासींचे जीवनमान उंचावण्यासाठी रोजगार, स्वयंरोजगाराच्या २ योजना\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1842,"out":52,"thinking":0}}}

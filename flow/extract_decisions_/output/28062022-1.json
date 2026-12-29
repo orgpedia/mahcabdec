@@ -47,7 +47,13 @@
         "date": "2022-06-28"
       },
       "index_serial": 1,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": "--",
       "subject": "पाऊस असमाधानकारक, पेरण्या खोळंबल्या मंत्रिमंडळ बैठकीत खरीप हंगामाचा आढावा",
       "subject_in_index": "पाऊस असमाधानकारक, पेरण्या खोळंबल्या मंत्रिमंडळ बैठकीत खरीप हंगामाचा आढावा",
@@ -117,7 +123,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Rainfall unsatisfactory, sowing stalled; review of Kharif season in cabinet meeting"
     }

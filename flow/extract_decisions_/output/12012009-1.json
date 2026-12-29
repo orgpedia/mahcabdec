@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": null,
       "subject": "टॅक्सी, ऑटोरिक्षा परवाना हस्तांतरण करण्यास मान्यता",
       "subject_in_index": null,
@@ -99,8 +105,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to transfer of taxi and autorickshaw permits"
     },
@@ -112,7 +118,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": null,
       "subject": "स्लीपर कोच शयनिकांच्या संख्येत वाढ २५ कोटीचा अतिरिक्त महसूल मिळणार",
       "subject_in_index": null,
@@ -199,8 +211,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increase in number of sleeper coach berths; additional revenue of 25 crore to be received"
     },
@@ -212,7 +224,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "rural_development",
+          "mr": "ग्राम विकास",
+          "en": "Rural Development"
+        }
+      ],
       "department_printed": null,
       "subject": "स्थानिक स्वराज्य संस्था निवडणूक विहित मुदतीत खर्चाचा हिशेब सादर न केल्यास उमेदवार अपात्र ठरणार",
       "subject_in_index": null,
@@ -280,8 +298,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Local self-government bodies elections: candidates will be disqualified if expenditure accounts not submitted within prescribed period"
     },
@@ -293,7 +311,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
       "subject": "ऊर्जा विभागाचे वित्तीय स्त्रोत वाढविण्याचा निर्णय",
       "subject_in_index": null,
@@ -415,8 +439,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to enhance financial resources of Energy Department"
     },
@@ -428,7 +452,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
       "subject": "विद्युत संच निरीक्षण शुल्क दरवाढ",
       "subject_in_index": null,
@@ -523,8 +553,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Hike in electrical installation inspection fees"
     },
@@ -536,7 +566,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "law_judiciary",
+          "mr": "विधि व न्याय",
+          "en": "Law and Judiciary"
+        }
+      ],
       "department_printed": null,
       "subject": "मुंबई न्यायालय शुल्क (सुधारणा) अध्यादेश २००९ पुर्नप्रख्यापित करण्यास मान्यता",
       "subject_in_index": null,
@@ -588,8 +624,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to repromulgate Mumbai Court Fees (Amendment) Ordinance 2009"
     },
@@ -601,7 +637,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "higher_technical_education",
+          "mr": "उच्च व तंत्र शिक्षण",
+          "en": "Higher and Technical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "आर्थिकदृष्ट्या मागास विद्यार्थ्यांची आर्थिक मर्यादा वाढविण्यास मान्यता",
       "subject_in_index": null,
@@ -640,8 +682,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to raise income limit for economically backward students"
     },
@@ -653,7 +695,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "social_justice",
+          "mr": "सामाजिक न्याय",
+          "en": "Social Justice"
+        }
+      ],
       "department_printed": null,
       "subject": "आंतरजातीय विवाह योजनेच्या अर्थसहाय्यात रु.१७ हजार वरुन रु.५० हजार वाढ करण्याचा निर्णय",
       "subject_in_index": null,
@@ -753,8 +801,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to increase financial assistance for Inter-Caste Marriage Scheme from Rs 17 thousand to Rs 50 thousand"
     },
@@ -766,7 +814,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "animal_husbandry",
+          "mr": "पशुसंवर्धन, दुग्धव्यवसाय विकास व मत्स्यव्यवसाय",
+          "en": "Animal Husbandry, Dairy Development and Fisheries"
+        }
+      ],
       "department_printed": null,
       "subject": "महाराष्ट्र पशु व मत्स्य व्यवसाय विज्ञान विद्यापीठाच्या कुलगुरूपदाच्या निवडीसाठी अधिनियमात सुधारणा",
       "subject_in_index": null,
@@ -852,8 +906,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Amendment to Act for selection to the post of Vice-Chancellor of Maharashtra Animal and Fishery Sciences University"
     },
@@ -865,7 +919,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "खरीप २०९० साठी स्फुरदयुक्त/पालाशयुक्त व संयुक्त खताचा संरक्षित साठी (बफर्स स्टॉक) करण्यास मान्यता",
       "subject_in_index": null,
@@ -930,8 +990,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "read_by_ocr",
+        "department_inferred",
         "subject_en_numbers_differ"
       ],
       "subject_en": "Approval to create buffer stock of phosphatic/potassic and complex fertilizers for Kharif 2010"
@@ -944,7 +1004,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_supply",
+          "mr": "पाणी पुरवठा व स्वच्छता",
+          "en": "Water Supply and Sanitation"
+        }
+      ],
       "department_printed": null,
       "subject": "पाणीपुरवठा व स्वच्छता सुविधेच्या सार्वत्रिकरणास मान्यता",
       "subject_in_index": null,
@@ -1030,8 +1096,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval for universalization of water supply and sanitation facilities"
     },
@@ -1043,7 +1109,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "law_judiciary",
+          "mr": "विधि व न्याय",
+          "en": "Law and Judiciary"
+        }
+      ],
       "department_printed": null,
       "subject": "ठाणे जिल्हा महानगरपालिका हद्दीसाठी कौटुंबिक न्यायालय मंजूर",
       "subject_in_index": null,
@@ -1110,8 +1182,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Family Court approved for Thane Municipal Corporation limits"
     },
@@ -1123,7 +1195,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "public_health",
+          "mr": "सार्वजनिक आरोग्य",
+          "en": "Public Health"
+        }
+      ],
       "department_printed": null,
       "subject": "वैद्यकीय सेवा पुरविणाऱ्या व्यक्ती व संस्था यांच्यावर होत असलेल्या विध्वंसक कारवाया व मोडतोड थांबविण्यासाठीचा अध्यादेश पूर्नप्रख्यापित करण्याचा निर्णय",
       "subject_in_index": null,
@@ -1162,8 +1240,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to repromulgate Ordinance to prevent violent acts and damage against medical service providers and institutions"
     },
@@ -1175,7 +1253,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_supply",
+          "mr": "पाणी पुरवठा व स्वच्छता",
+          "en": "Water Supply and Sanitation"
+        }
+      ],
       "department_printed": null,
       "subject": "ग्रामीण पाणी पुरवठा क्षेत्रात जलस्वराज्य टप्पा २ राबविण्यास मान्यता",
       "subject_in_index": null,
@@ -1237,8 +1321,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to implement Jalswarajya Phase 2 in rural water supply sector"
     },
@@ -1250,7 +1334,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "textiles",
+          "mr": "वस्त्रोद्योग",
+          "en": "Textiles"
+        }
+      ],
       "department_printed": null,
       "subject": "महाराष्ट्र राज्य हातमाग महामंडळातील कर्मचाऱ्यांना ५ वा वेतन आयोग लागू करण्याचा निर्णय",
       "subject_in_index": null,
@@ -1286,8 +1376,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to apply 5th Pay Commission to employees in Maharashtra State Handlooms Corporation"
     },
@@ -1299,7 +1389,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "food_civil_supplies",
+          "mr": "अन्न व नागरी पुरवठा",
+          "en": "Food and Civil Supplies"
+        }
+      ],
       "department_printed": null,
       "subject": "सवलतीच्या दरात ५ जीवनावश्यक वस्तूंच्या वितरणाची योजना मार्च, २०२० पर्यन्त चालू राहणार",
       "subject_in_index": null,
@@ -1391,8 +1487,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "read_by_ocr",
+        "department_inferred",
         "subject_en_numbers_differ"
       ],
       "subject_en": "Scheme for distribution of 5 essential commodities at concessional rates to continue till March 2010"
@@ -1405,7 +1501,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "\" महाराष्ट्र सुवर्ण जयंती नगरोत्थान महाअभियान\" राबविण्यास मान्यता",
       "subject_in_index": null,
@@ -1519,8 +1621,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to implement \"Maharashtra Suvarna Jayanti Nagarotthan Maha-Abhiyan\""
     },
@@ -1532,7 +1634,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "labour",
+          "mr": "कामगार",
+          "en": "Labour"
+        }
+      ],
       "department_printed": null,
       "subject": "मुंबई दुकाने व आस्थापना अधिनियम १९४८ मध्ये सुधारणा",
       "subject_in_index": null,
@@ -1581,8 +1689,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Amendment to Mumbai Shops and Establishments Act 1948"
     },
@@ -1594,7 +1702,18 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "home",
+          "mr": "गृह",
+          "en": "Home"
+        },
+        {
+          "code": "food_drugs",
+          "mr": "अन्न व औषध प्रशासन",
+          "en": "Food and Drug Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "भेसळीचे अपराध करणाऱ्या व्यक्तींना जन्मठेपेची शिक्षा",
       "subject_in_index": null,
@@ -1656,8 +1775,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Life imprisonment for persons committing offences of adulteration"
     }

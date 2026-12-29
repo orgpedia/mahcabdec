@@ -191,7 +191,13 @@
         "date": "2013-09-30"
       },
       "index_serial": 2,
-      "departments": [],
+      "departments": [
+        {
+          "code": "animal_husbandry",
+          "mr": "पशुसंवर्धन, दुग्धव्यवसाय विकास व मत्स्यव्यवसाय",
+          "en": "Animal Husbandry, Dairy Development and Fisheries"
+        }
+      ],
       "department_printed": "दुग्धव्यवसाय",
       "subject": "विदर्भ, मराठवाड्यातील दूध उत्पादन वाढीसाठी राष्ट्रीय दुग्ध विकास मंडळाशी सामंजस्य करण्यास मान्यता",
       "subject_in_index": "विदर्भ, मराठवाड्यातील दूध उत्पादन वाढीसाठी राष्ट्रीय दुग्ध विकास मंडळाशी सामंजस्य करण्यास मान्य",
@@ -230,7 +236,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Approval for MoU with National Dairy Development Board for increasing milk production in Vidarbha, Marathwada"
     },
@@ -242,7 +248,13 @@
         "date": "2013-09-30"
       },
       "index_serial": 3,
-      "departments": [],
+      "departments": [
+        {
+          "code": "animal_husbandry",
+          "mr": "पशुसंवर्धन, दुग्धव्यवसाय विकास व मत्स्यव्यवसाय",
+          "en": "Animal Husbandry, Dairy Development and Fisheries"
+        }
+      ],
       "department_printed": "दुग्धव्यवसाय",
       "subject": "भिवंडी येथील शासकीय दूध योजना राष्ट्रीय दूग्ध विकास मंडळाकडे हस्तांतरीत करण्याचा निर्णय",
       "subject_in_index": "भिवंडी येथील शासकीय दूध योजना राष्ट्रीय दूग्ध विकास मंडळाकडे हस्तांतरीत करण्याचा निर्णय",
@@ -294,7 +306,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Decision to transfer Government Milk Scheme at Bhiwandi to National Dairy Development Board"
     },

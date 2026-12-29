@@ -107,7 +107,7 @@
         }
       ],
       "department_printed": "सामान्य प्रशासन विभाग",
-      "subject": "मुख्यमंत्री उद्धव ठाकरे यांचा राज्यातील अधिकाऱ्यांना मोठा दिलासा अधिकाऱ्यांचा सेवेत असतांना मृत्यू झाल्यास कुटुंबातील सदस्यास नोकरी राज्य मंत्रिमंडळाचा महत्वाचा निर्णय",
+      "subject": "अधिकाऱ्यांचा सेवेत असताना मृत्यू झाल्यास कुटुंबातील सदस्यास अनुकंपा तत्त्वावर नोकरी",
       "subject_in_index": "मुख्यमंत्री उद्धव ठाकरे यांचा राज्यातील अधिकाऱ्यांना मोठा दिलासा- अधिकाऱ्यांचा सेवेत असतांना मृत्यू झाल्यास कुटुंबातील सदस्यास नोकरी. राज्य मंत्रिमंडळाचा महत्वाचा निर्णय",
       "kicker": null,
       "outcome": "approved",
@@ -144,8 +144,11 @@
         2
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Chief Minister Uddhav Thackeray provides major relief to officers of the state; job to family member in case of death of an officer while in service; important decision of State Cabinet"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "मुख्यमंत्री उद्धव ठाकरे यांचा राज्यातील अधिकाऱ्यांना मोठा दिलासा अधिकाऱ्यांचा सेवेत असतांना मृत्यू झाल्यास कुटुंबातील सदस्यास नोकरी राज्य मंत्रिमंडळाचा महत्वाचा निर्णय",
+      "subject_en": "Compassionate appointment to a family member in case of death of officers while in service"
     },
     {
       "number": 2,

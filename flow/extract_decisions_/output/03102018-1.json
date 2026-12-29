@@ -734,7 +734,13 @@
         "date": "2018-10-03"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "बातमी प्रधानमंत्री नरेंद्र मोदी यांचे महाराष्ट्राकडून अभिनंदन!",
       "subject_in_index": null,
@@ -759,8 +765,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "News: Congratulations to Prime Minister Narendra Modi from Maharashtra!"
     }

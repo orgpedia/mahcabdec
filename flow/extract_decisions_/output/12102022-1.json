@@ -40,9 +40,15 @@
         "date": "2022-10-12"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
-      "subject": "सोबत इतर बातम्या-४",
+      "subject": "इतर निर्णय",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "unstated",
@@ -59,10 +65,13 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "no_text"
+        "no_text",
+        "subject_inferred",
+        "department_inferred",
+        "department_unsure"
       ],
-      "subject_en": "Other news along with-4"
+      "subject_printed": "सोबत इतर बातम्या-४",
+      "subject_en": "Other decisions"
     },
     {
       "number": 2,
@@ -311,9 +320,15 @@
         "date": "2022-10-12"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
-      "subject": "विविध वीज प्रकल्पांना गती येणार",
+      "subject": "अति उच्च दाब पारेषण वाहिन्यांच्या मनोऱ्यांसाठी जमिनीचा मोबदला देण्याकरिता सुधारित धोरण",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -378,9 +393,11 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Various power projects to gain momentum"
+      "subject_printed": "विविध वीज प्रकल्पांना गती येणार",
+      "subject_en": "Revised policy for paying compensation for land for extra high voltage transmission line towers"
     },
     {
       "number": 5,
@@ -390,9 +407,15 @@
         "date": "2022-10-12"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
-      "subject": "खरीप पेरण्या १०० टक्के",
+      "subject": "राज्यात खरीप पेरण्या १०० टक्के, कोविड सद्यस्थिती, योजनांचा आढावा व इतर",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "reported",
@@ -450,9 +473,12 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "subject_inferred",
+        "department_inferred",
+        "department_unsure"
       ],
-      "subject_en": "Kharif sowing 100 percent"
+      "subject_printed": "खरीप पेरण्या १०० टक्के",
+      "subject_en": "100 percent kharif sowing in the state, current Covid situation, review of schemes and others"
     }
   ]
 }

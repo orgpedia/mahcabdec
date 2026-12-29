@@ -243,7 +243,13 @@
         "date": "2026-05-26"
       },
       "index_serial": 4,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": "महसूल व मुद्रांक शुल्क व नोंदणी",
       "subject": "(महसूल व मुद्रांक शुल्क व नोंदणी विभाग) नवीन नागपूर, बाह्यवळण रस्त्याच्या भूसंपादन व्यवहारावरील मुद्रांक, नोंदणी शुल्क माफ",
       "subject_in_index": "नवीन नागपूर, बाह्यवळण रस्त्याच्या भूसंपादन व्यवहारावरील मुद्रांक, नोंदणी शुल्क माफ",
@@ -299,7 +305,7 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "(Revenue and Stamp Duty and Registration Department) Stamp duty, registration fee waived on land acquisition transactions for New Nagpur, bypass road"
     }

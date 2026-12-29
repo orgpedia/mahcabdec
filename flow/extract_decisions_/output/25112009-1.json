@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "चक्रीवादळ, अवेळी पाऊस आणि अतिवृष्टीमुळे झालेल्या नुकसानीसाठी शेतकऱ्यांना भरीव मदत",
       "subject_in_index": null,
@@ -82,8 +88,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Substantial assistance to farmers for losses caused by cyclone, unseasonal rain and heavy rainfall"
     },
@@ -95,7 +101,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "कोकणात चक्रीवादळामुळे झालेल्या नुकसानीची भरपाई",
       "subject_in_index": null,
@@ -142,8 +154,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Compensation for damage caused by cyclone in Konkan"
     },
@@ -155,7 +167,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "finance",
+          "mr": "वित्त",
+          "en": "Finance"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्य सार्वजनिक उपक्रमातील कर्मचाऱ्यांना सुधारित वेतनश्रेणी",
       "subject_in_index": null,
@@ -194,8 +212,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Revised pay scale for employees in state public undertakings"
     },
@@ -207,7 +225,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "school_education",
+          "mr": "शालेय शिक्षण",
+          "en": "School Education"
+        }
+      ],
       "department_printed": null,
       "subject": "प्राथमिक शिक्षणाची व्याख्या स्पष्ट",
       "subject_in_index": null,
@@ -266,8 +290,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Definition of primary education clarified"
     }

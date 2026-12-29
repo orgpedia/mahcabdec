@@ -117,7 +117,7 @@
         }
       ],
       "department_printed": "महिला व बाल विकास",
-      "subject": "महिलांच्या पुनर्वसनासाठी मनोधैर्य योजना २ ऑक्टोबर पासून राज्यात राबविणार निर्णय :",
+      "subject": "महिलांच्या पुनर्वसनासाठी मनोधैर्य योजना २ ऑक्टोबर पासून राज्यात राबविणार",
       "subject_in_index": "महिलांच्या पुनर्वसनासाठी मनोधैर्य योजना २ ऑक्टोबर पासून राज्यात राबविणार",
       "kicker": null,
       "outcome": "approved",
@@ -200,8 +200,11 @@
         2
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Decision: Manodhairya Scheme to be implemented in the state from 2 October for rehabilitation of women"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "महिलांच्या पुनर्वसनासाठी मनोधैर्य योजना २ ऑक्टोबर पासून राज्यात राबविणार निर्णय :",
+      "subject_en": "Manodhairya Scheme to be implemented in the state from 2 October for rehabilitation of women"
     },
     {
       "number": 2,
@@ -219,7 +222,7 @@
         }
       ],
       "department_printed": "महिला व बाल विकास विभाग",
-      "subject": "पोलीस ठाण्यांमधील समुपदेशकांचे मानधन वाढविण्याचा निर्णय; ५४ समुपदेशन केंद्रे सुरु करणार निर्णय :",
+      "subject": "पोलीस ठाण्यांमधील समुपदेशकांचे मानधन वाढविण्याचा निर्णय; ५४ समुपदेशन केंद्रे सुरु करणार",
       "subject_in_index": "पोलीस ठाण्यांमधील समुपदेशकांचे मानधन वाढविण्याचा निर्णय; ५४ समुपदेशन केंद्रे सुरु करणार",
       "kicker": null,
       "outcome": "approved",
@@ -309,8 +312,11 @@
         3
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Decision: Decision to increase honorarium of counsellors in police stations; 54 counselling centres to be started"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "पोलीस ठाण्यांमधील समुपदेशकांचे मानधन वाढविण्याचा निर्णय; ५४ समुपदेशन केंद्रे सुरु करणार निर्णय :",
+      "subject_en": "Decision to increase honorarium of counselors in police stations; 54 counseling centers to be started"
     },
     {
       "number": 3,
@@ -328,7 +334,7 @@
         }
       ],
       "department_printed": "ग्राम विकास",
-      "subject": "महाराष्ट्र जमीन सुधारणा परियोजना अधिनियम जिल्हा मंडळांची रचना सुधारणा निर्णय :",
+      "subject": "महाराष्ट्र जमीन सुधारणा परियोजना अधिनियमातील जिल्हा मंडळांच्या रचनेत सुधारणा",
       "subject_in_index": "महाराष्ट्र जमीन सुधारणा परियोजना अधिनियम जिल्हा मंडळांची रचना सुधारणा",
       "kicker": null,
       "outcome": "approved",
@@ -382,9 +388,11 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "department_differs_from_index"
+        "department_differs_from_index",
+        "subject_inferred"
       ],
-      "subject_en": "Decision: Maharashtra Land Improvement Schemes Act amendment to composition of district boards"
+      "subject_printed": "महाराष्ट्र जमीन सुधारणा परियोजना अधिनियम जिल्हा मंडळांची रचना सुधारणा निर्णय :",
+      "subject_en": "Amendment to the constitution of District Boards under the Maharashtra Land Improvement Schemes Act"
     },
     {
       "number": 4,
@@ -402,7 +410,7 @@
         }
       ],
       "department_printed": "जलसंपदा विभाग",
-      "subject": "जलसंपदा विभागाच्या प्रकल्पातून घरगुती प्रयोजनासाठीच्या बिगर सिंचन पाणी आरक्षणास मान्यता निर्णय :",
+      "subject": "जलसंपदा विभागाच्या प्रकल्पातून घरगुती प्रयोजनासाठीच्या बिगर सिंचन पाणी आरक्षणास मान्यता",
       "subject_in_index": "जलसंपदा विभागाच्या प्रकल्पातून घरगुती प्रयोजनासाठीच्या बिगर सिंचन पाणी आरक्षणास मान्यता",
       "kicker": null,
       "outcome": "approved",
@@ -539,8 +547,11 @@
         5
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Decision: Approval to non-irrigation water reservation for domestic purposes from Water Resources Department projects"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "जलसंपदा विभागाच्या प्रकल्पातून घरगुती प्रयोजनासाठीच्या बिगर सिंचन पाणी आरक्षणास मान्यता निर्णय :",
+      "subject_en": "Approval to non-irrigation water reservation for domestic purposes from Water Resources Department projects"
     },
     {
       "number": 5,
@@ -558,7 +569,7 @@
         }
       ],
       "department_printed": "कामगार",
-      "subject": "कै.नारायण मेघाजी लोखंडे महाराष्ट्र श्रम विज्ञान संस्थेच्या अध्यापकांच्या सेवानिवृत्तीच्या वयोमर्यादेत वाढ निर्णय :",
+      "subject": "कै.नारायण मेघाजी लोखंडे महाराष्ट्र श्रम विज्ञान संस्थेच्या अध्यापकांच्या सेवानिवृत्तीच्या वयोमर्यादेत वाढ",
       "subject_in_index": "कै.नारायण मेघाजी लोखंडे महाराष्ट्र श्रम विज्ञान संस्थेच्या अध्यापकांच्या सेवानिवृत्तीच्या वयोमर्यादेत वाढ",
       "kicker": null,
       "outcome": "approved",
@@ -611,8 +622,11 @@
         6
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Decision: Increase in retirement age of faculty of Late Narayan Meghaji Lokhande Maharashtra Institute of Labour Studies"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "कै.नारायण मेघाजी लोखंडे महाराष्ट्र श्रम विज्ञान संस्थेच्या अध्यापकांच्या सेवानिवृत्तीच्या वयोमर्यादेत वाढ निर्णय :",
+      "subject_en": "Increase in the retirement age limit of teachers of Late Narayan Meghaji Lokhande Maharashtra Institute of Labour Studies"
     },
     {
       "number": 6,

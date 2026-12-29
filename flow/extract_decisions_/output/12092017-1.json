@@ -376,9 +376,15 @@
         "date": "2017-09-12"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
-      "subject": "राज्यातील पाऊस-पाणी परिस्थिती",
+      "subject": "राज्यातील पाऊस व पाणी परिस्थितीचा आढावा",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "reported",
@@ -486,10 +492,13 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "subject_inferred",
+        "department_inferred",
+        "department_unsure"
       ],
-      "subject_en": "Rainfall and water situation in the state"
+      "subject_printed": "राज्यातील पाऊस-पाणी परिस्थिती",
+      "subject_en": "Review of the rainfall and water situation in the state"
     }
   ]
 }

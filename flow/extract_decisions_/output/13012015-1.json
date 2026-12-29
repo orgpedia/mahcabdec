@@ -216,7 +216,7 @@
         }
       ],
       "department_printed": "कौशल्य विकास व उद्योजकता विभाग",
-      "subject": "केंद्र शासनाच्या धर्तीवर राज्यातही कौशल्य विकास व उद्योजकता विभाग निर्माण करण्यास आज मंत्रिमंडळाच्या बैठकीत मान्यता देण्यात आली. यापूर्वीचा रोजगार व स्वयंरोजगार विभाग आता कौशल्य विकास व उद्योजकता विभाग म्हणून ओळखला जाईल. या विभागासाठी प्रधान सचिव दर्जाचे स्वतंत्र पद निर्माण करण्यास मान्यता देण्यात आली.",
+      "subject": "कौशल्य विकास व उद्योजकता या स्वतंत्र विभागाची निर्मिती",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -241,9 +241,11 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "not_in_index"
+        "not_in_index",
+        "subject_inferred"
       ],
-      "subject_en": "In today's cabinet meeting, approval was given to create the Skill Development and Entrepreneurship Department in the state on the lines of the Central Government. The earlier Employment and Self-Employment Department will now be known as the Skill Development and Entrepreneurship Department. Approval was given to create an independent post of Principal Secretary rank for this department"
+      "subject_printed": "केंद्र शासनाच्या धर्तीवर राज्यातही कौशल्य विकास व उद्योजकता विभाग निर्माण करण्यास आज मंत्रिमंडळाच्या बैठकीत मान्यता देण्यात आली. यापूर्वीचा रोजगार व स्वयंरोजगार विभाग आता कौशल्य विकास व उद्योजकता विभाग म्हणून ओळखला जाईल. या विभागासाठी प्रधान सचिव दर्जाचे स्वतंत्र पद निर्माण करण्यास मान्यता देण्यात आली.",
+      "subject_en": "Creation of an independent Department of Skill Development and Entrepreneurship"
     }
   ]
 }

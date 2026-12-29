@@ -331,7 +331,7 @@
         }
       ],
       "department_printed": "दिव्यांग कल्याण विभाग",
-      "subject": "दिव्यांग, अव्यंग विवाहाच्या प्रोत्साहन अनुदानात वाढ. दिव्यांगांना सामाजिक सुरक्षा प्रदान करण्याच्या उद्देशाने राबविण्यात येणाऱ्या दिव्यांग दिव्यांग आणि दिव्यांग अव्यंग अशा विवाहांना प्रोत्साहन मिळावे यासाठी अनुदानाच्या रकमेत भरीव वाढ करण्याचा",
+      "subject": "दिव्यांग, अव्यंग विवाहाच्या प्रोत्साहन अनुदानात वाढ",
       "subject_in_index": "दिव्यांग, अव्यंग विवाहाच्या प्रोत्साहन अनुदानात वाढ नवदांपत्याला दीड लाख ते अडीच लाख रूपये मिळणार",
       "kicker": null,
       "outcome": "approved",
@@ -386,8 +386,11 @@
         4
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Increase in incentive subsidy for marriage of persons with disabilities and non-disabled. Substantial increase in subsidy amount to encourage marriages between disabled and disabled and disabled and non-disabled implemented with the aim of providing social security to persons with disabilities"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "दिव्यांग, अव्यंग विवाहाच्या प्रोत्साहन अनुदानात वाढ. दिव्यांगांना सामाजिक सुरक्षा प्रदान करण्याच्या उद्देशाने राबविण्यात येणाऱ्या दिव्यांग दिव्यांग आणि दिव्यांग अव्यंग अशा विवाहांना प्रोत्साहन मिळावे यासाठी अनुदानाच्या रकमेत भरीव वाढ करण्याचा",
+      "subject_en": "Increase in incentive subsidy for marriage between persons with disabilities and persons without disabilities"
     },
     {
       "number": 5,

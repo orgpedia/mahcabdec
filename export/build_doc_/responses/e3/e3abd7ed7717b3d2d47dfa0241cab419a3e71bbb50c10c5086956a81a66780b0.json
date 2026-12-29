@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"वार्षिक उलाढाल ५०० कोटींहून अधिक असणाऱ्या सहकारी संघांत पाच शासकीय नामनिर्देशित सदस्य\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2047,"out":57,"thinking":0}}}

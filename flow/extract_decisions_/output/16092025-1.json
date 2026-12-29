@@ -127,7 +127,7 @@
         }
       ],
       "department_printed": "उद्योग विभाग",
-      "subject": "महाराष्ट्र अॅनिमेशन, व्हिज्युअल इफेक्ट्स, गेमिंग, कॉमिक्स आणि एक्सटेंडेड रिअॅलिटी धोरण २०२५ सन २०५० पर्यंतचे नियोजन. सुमारे ३ हजार २६८ कोटी रुपयांचा आराखडा नवीन २ लाख रोजगार संधी, ५० हजार कोटींची गुंतवणूक येणार",
+      "subject": "महाराष्ट्र ॲनिमेशन, व्हिज्युअल इफेक्ट्स, गेमिंग, कॉमिक्स आणि एक्सटेंडेड रिॲलिटी धोरण २०२५",
       "subject_in_index": "महाराष्ट्र ॲनिमेशन, व्हिज्युअल गेमिंग, कॉमिक्स आणि एक्सटेंडेड रिॲलिटी धोरण २०२५ ~ वि सन २०५० पर्यंतचे नियोजन. सुमारे ३ हजार २६८ कोटी रुपयांचा आराखडा नवीन २ लाख रोजगार संधी, ५० हजार कोटींची गुंतवणूक येणार",
       "kicker": null,
       "outcome": "approved",
@@ -250,8 +250,11 @@
         3
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Maharashtra Animation, Visual Effects, Gaming, Comics and Extended Reality Policy 2025 Planning up to year 2050. Plan of about Rs 3 thousand 268 crore 2 lakh new employment opportunities, Rs 50 thousand crore investment will come"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "महाराष्ट्र अॅनिमेशन, व्हिज्युअल इफेक्ट्स, गेमिंग, कॉमिक्स आणि एक्सटेंडेड रिअॅलिटी धोरण २०२५ सन २०५० पर्यंतचे नियोजन. सुमारे ३ हजार २६८ कोटी रुपयांचा आराखडा नवीन २ लाख रोजगार संधी, ५० हजार कोटींची गुंतवणूक येणार",
+      "subject_en": "Maharashtra Animation, Visual Effects, Gaming, Comics and Extended Reality Policy 2025"
     },
     {
       "number": 2,

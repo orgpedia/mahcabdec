@@ -805,7 +805,13 @@
         "date": "2015-09-30"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "सिंहस्थ कुंभमेळ्याच्या यशस्वी आयोजनाबद्दल जलसंपदा मंत्री गिरीश महाजन यांचा सत्कार",
       "subject_in_index": null,
@@ -844,8 +850,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Water Resources Minister Girish Mahajan felicitated for successful organization of Simhastha Kumbh Mela"
     }

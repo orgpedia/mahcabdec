@@ -219,7 +219,7 @@
         }
       ],
       "department_printed": "सार्वजनिक बांधकाम विभाग",
-      "subject": "हिंदू हदयसम्राट बाळासाहेब ठाकरे महाराष्ट्र समृध्दी महामार्गाला वाढवण बंदर 'फ्रेट कॉरिडॉर' ने जोडणार १०४. ८९८ किलोमीटरचा शिपघ्रसंचार द्रुतगती महामार्ग, अंतर, वेळ, इंधनाची बचत",
+      "subject": "समृद्धी महामार्गाला वाढवण बंदर 'फ्रेट कॉरिडॉर'ने जोडणार",
       "subject_in_index": "वाढवण बंदर फ्रेट कॉरिडॉर' ने हिंदू हृदयसम्राट बाळासाहेब ठाकरे महाराष्ट्र समृध्दी महामार्गाला जोडणार १०४. ८९८ किलोमीटरचा शिघ्रसंचार द्रुतगती महामार्ग, अंतर, वेळ, इंधनाची बचत",
       "kicker": null,
       "outcome": "approved",
@@ -277,9 +277,10 @@
       "text_from": "ocr",
       "flags": [
         "read_by_ocr",
-        "subject_en_numbers_differ"
+        "subject_inferred"
       ],
-      "subject_en": "Vadhavan Port to be connected to Hindu Hrudaysamrat Balasaheb Thackeray Maharashtra Samruddhi Mahamarg by 'freight corridor', 104.898 km access-controlled expressway, saving of distance, time, fuel"
+      "subject_printed": "हिंदू हदयसम्राट बाळासाहेब ठाकरे महाराष्ट्र समृध्दी महामार्गाला वाढवण बंदर 'फ्रेट कॉरिडॉर' ने जोडणार १०४. ८९८ किलोमीटरचा शिपघ्रसंचार द्रुतगती महामार्ग, अंतर, वेळ, इंधनाची बचत",
+      "subject_en": "Samruddhi Mahamarg to be connected to Vadhavan Port via 'Freight Corridor'"
     },
     {
       "number": 3,

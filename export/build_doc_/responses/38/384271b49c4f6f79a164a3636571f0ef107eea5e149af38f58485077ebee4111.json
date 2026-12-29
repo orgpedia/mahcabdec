@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\"decisions\": [{\"id\": 1, \"departments\": [\"general_administration\"], \"sure\": true}, {\"id\": 2, \"departments\": [\"relief\"], \"sure\": false}]}","model_version":"gemini-3.8-flash","tokens":{"in":2073,"out":40,"thinking":0}}}

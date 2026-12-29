@@ -90,7 +90,13 @@
         "date": "2010-01-20"
       },
       "index_serial": 1,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्याचे करमणूक शुल्कापासून मिळणारे उत्पन्न वाढविण्यासाठी उपाययोजना (अ) क्रिकेट सामन्यांवर करमणूक शुल्काची आकारणी करण्याबाबत- मुंबई करमणूक",
       "subject_in_index": "करमणूक शुल्कातून मिळणारे उत्पन्न वाढविण्यासाठी उपाययोजना.",
@@ -189,8 +195,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Measures to increase the state's revenue from entertainment duty (a) Regarding levy of entertainment duty on cricket matches - Mumbai Entertainment"
     },
@@ -202,7 +208,13 @@
         "date": "2010-01-20"
       },
       "index_serial": 2,
-      "departments": [],
+      "departments": [
+        {
+          "code": "labour",
+          "mr": "कामगार",
+          "en": "Labour"
+        }
+      ],
       "department_printed": null,
       "subject": "संघटित व असंघटित कामगारांना बोनस व किमान घरभाडे भत्ता देण्यासंदर्भात अधिनियमात सुधारणा",
       "subject_in_index": "संघटित व असंघटित कामगारांना बोनस व किमान घरभाडे भत्ता देण्यासंदर्भात अधिनियमात सुधारणा.",
@@ -257,8 +269,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Amendment to the Act regarding payment of bonus and minimum house rent allowance to organized and unorganized workers"
     },
@@ -270,7 +282,13 @@
         "date": "2010-01-20"
       },
       "index_serial": 3,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
       "subject": "१२२० मेगावॅटच्या उरण वायू विस्तार प्रकल्पास मान्यता",
       "subject_in_index": "१२२० मेगावॅटच्या उरण वायू विस्तार प्रकल्पास मान्यता.",
@@ -338,8 +356,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to the 1220 MW Uran gas expansion project"
     },
@@ -351,7 +369,13 @@
         "date": "2010-01-20"
       },
       "index_serial": 4,
-      "departments": [],
+      "departments": [
+        {
+          "code": "cooperation",
+          "mr": "सहकार",
+          "en": "Cooperation"
+        }
+      ],
       "department_printed": null,
       "subject": "तेलबियाणे महामंडळाच्या सेवकांना ५ वा वेतन आयोग लागू",
       "subject_in_index": "तेलबियाणे महामंडळाच्या सेवकांना ५ वा वेतन आयोग लागू.",
@@ -398,8 +422,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "5th Pay Commission applicable to employees of Oilseeds Corporation"
     },
@@ -411,7 +435,13 @@
         "date": "2010-01-20"
       },
       "index_serial": 5,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "गौण खनिजावरील स्वामित्वधनात वाढ",
       "subject_in_index": "गौण खनिजावरील स्वामित्वधनात वाढ.",
@@ -641,8 +671,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increase in royalty on minor minerals"
     },
@@ -654,7 +684,13 @@
         "date": "2010-01-20"
       },
       "index_serial": 6,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "बेटिंग शुल्क १० टक्याने वाढविण्याचा निर्णय",
       "subject_in_index": "बेटिंग शुल्क १० टक्‍्याने वाढविण्याचा निर्णय.",
@@ -683,8 +719,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to increase betting fee by 10 percent"
     },
@@ -696,7 +732,13 @@
         "date": "2010-01-20"
       },
       "index_serial": 7,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "स्व. ज्योती बसू यांना मंत्रिमंडळाची श्रध्दांजली",
       "subject_in_index": "स्व. ज्योती बसू यांना मंत्रिमंडळाची श्रध्दांजली",
@@ -731,8 +773,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Cabinet pays tribute to late Jyoti Basu"
     }

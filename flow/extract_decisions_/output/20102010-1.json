@@ -98,7 +98,13 @@
         "date": "2010-10-20"
       },
       "index_serial": 1,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "वाळू उपशाच्या नवीन धोरणाला राज्यमंत्रीमंडळाची मान्यता",
       "subject_in_index": "वाळू उपशाच्या नवीन धोरणाला राज्यमंत्रीमंडळाची मान्यता.",
@@ -238,8 +244,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "State Cabinet approval to new sand dredging policy"
     },
@@ -251,7 +257,13 @@
         "date": "2010-10-20"
       },
       "index_serial": 2,
-      "departments": [],
+      "departments": [
+        {
+          "code": "housing",
+          "mr": "गृहनिर्माण",
+          "en": "Housing"
+        }
+      ],
       "department_printed": null,
       "subject": "'झोपु' योजनेतील घरांच्या हस्तांतरणास १० वर्षापर्यंत मनाई",
       "subject_in_index": "'झोपु' योजनेतील घरांच्या हस्तांतरणास १० वर्षापर्यंत मनाइ.",
@@ -306,8 +318,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Prohibition on transfer of houses under SRA scheme for up to 10 years"
     },
@@ -319,7 +331,13 @@
         "date": "2010-10-20"
       },
       "index_serial": 3,
-      "departments": [],
+      "departments": [
+        {
+          "code": "higher_technical_education",
+          "mr": "उच्च व तंत्र शिक्षण",
+          "en": "Higher and Technical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "शिक्षण प्रतिपूर्तीची शुल्क योजना मार्च २०११ पर्यंत सुरु ठेवण्याचा निर्णय",
       "subject_in_index": "शिक्षण शुल्क प्रतिपूर्तीची योजना मार्च २०११ पर्यंत सुरु ठेवण्याचा निर्णय.",
@@ -359,8 +377,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Decision to continue education fee reimbursement scheme till March 2011"
     },
@@ -372,7 +391,13 @@
         "date": "2010-10-20"
       },
       "index_serial": 4,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
       "subject": "खाजगी साखर कारखान्यांना सहवीजनिर्मिती प्रकल्पासाठी ऊस खरेदीच्या ३ टक्के करात सवलत",
       "subject_in_index": "खाजगी साखर कारखान्यांना सहवीजनिर्मिती प्रकल्पासाठी ऊस खरेदीच्या ३ टक्के करात सवलत.",
@@ -409,8 +434,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Concession of 3 percent in sugarcane purchase tax for private sugar factories for co-generation projects"
     },
@@ -422,7 +448,13 @@
         "date": "2010-10-20"
       },
       "index_serial": 5,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्याचे नाव उज्ज्वल केलेल्या खेळाडूंना शासकीय सेवेत थेट नियुक्ती",
       "subject_in_index": "राज्याचे नाव उज्ज्वल केलेल्या खेळाडूंना शासकीय सेवेत थेट नियुक्ती.",
@@ -464,8 +496,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Direct appointment in government service for sportspersons who bring glory to the state"
     },
@@ -477,7 +510,13 @@
         "date": "2010-10-20"
       },
       "index_serial": 6,
-      "departments": [],
+      "departments": [
+        {
+          "code": "environment",
+          "mr": "पर्यावरण",
+          "en": "Environment"
+        }
+      ],
       "department_printed": null,
       "subject": "माध्यमिक, उच्च माध्यमिक शाळांमध्ये `पर्यावरण सेवा योजना राबविण्याचा निर्णय",
       "subject_in_index": "माध्यमिक, उच्च माध्यमिक शाळांमध्ये `पर्यावरण सेवा योजनाः राबविण्याचा निर्णय.",
@@ -543,8 +582,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to implement 'Paryavaran Seva Yojana' in secondary and higher secondary schools"
     },
@@ -556,7 +595,13 @@
         "date": "2010-10-20"
       },
       "index_serial": 7,
-      "departments": [],
+      "departments": [
+        {
+          "code": "law_judiciary",
+          "mr": "विधि व न्याय",
+          "en": "Law and Judiciary"
+        }
+      ],
       "department_printed": null,
       "subject": "ग्रामीण दुर्गम भागात ग्राम न्यायालये स्थापन करण्याचा निर्णय",
       "subject_in_index": "ग्रामीण दुर्गम भागात ग्राम न्यायालये स्थापन करण्याचा निर्णय.",
@@ -632,8 +677,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to establish Gram Nyayalayas in rural and remote areas"
     },
@@ -645,7 +690,13 @@
         "date": "2010-10-20"
       },
       "index_serial": 8,
-      "departments": [],
+      "departments": [
+        {
+          "code": "law_judiciary",
+          "mr": "विधि व न्याय",
+          "en": "Law and Judiciary"
+        }
+      ],
       "department_printed": null,
       "subject": "सीबीआयचे खटले चालविण्यासाठी राज्यात सहा न्यायालये स्थापन करण्यास राज्य मंत्रीमंडळाची मान्यता",
       "subject_in_index": "सीबीआयचे खटले चालविण्यासाठी राज्यात सहा न्यायालये स्थापन करण्यास राज्य मंत्रीमंडळाची मान्यता.",
@@ -696,8 +747,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "State Cabinet approval to establish six courts in the state to conduct CBI cases"
     }

@@ -60,7 +60,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "कालावधीतील बैठका ) दिनांक : ३ जुलै ते २० जुलै २०१८",
       "subject_in_index": null,
@@ -125,7 +131,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Meetings during the period) Date: 3 July to 20 July 2018"
     },

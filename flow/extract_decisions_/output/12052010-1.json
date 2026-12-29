@@ -35,7 +35,13 @@
         "date": "2010-05-12"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार हमी योजनेत सुधारणा करण्याचा निर्णय काजू प्रक्रिया उद्योगास प्रोत्साहन.",
       "subject_in_index": null,
@@ -78,8 +84,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Decision to amend Mahatma Gandhi National Rural Employment Guarantee Scheme, boost to cashew processing industry"
     },
@@ -91,7 +98,13 @@
         "date": "2010-05-12"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "employment_guarantee",
+          "mr": "रोजगार हमी योजना",
+          "en": "Employment Guarantee Scheme"
+        }
+      ],
       "department_printed": null,
       "subject": "महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार हमी योजनेत सुधारणा करण्याचा निर्णय",
       "subject_in_index": null,
@@ -180,8 +193,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to amend Mahatma Gandhi National Rural Employment Guarantee Scheme"
     },
@@ -193,7 +206,18 @@
         "date": "2010-05-12"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "industries",
+          "mr": "उद्योग",
+          "en": "Industries"
+        },
+        {
+          "code": "finance",
+          "mr": "वित्त",
+          "en": "Finance"
+        }
+      ],
       "department_printed": null,
       "subject": "काजू प्रक्रिया उद्योगास प्रोत्साहन",
       "subject_in_index": null,
@@ -233,8 +257,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Boost to cashew processing industry"
     },
@@ -246,7 +270,13 @@
         "date": "2010-05-12"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "finance",
+          "mr": "वित्त",
+          "en": "Finance"
+        }
+      ],
       "department_printed": null,
       "subject": "बेदाणा व मनुका वरील मूल्यवर्धित कराचा दर शुन्य टक्के",
       "subject_in_index": null,
@@ -273,8 +303,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Value Added Tax rate on bedana and raisins zero percent"
     },
@@ -286,7 +316,13 @@
         "date": "2010-05-12"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "medical_education",
+          "mr": "वैद्यकीय शिक्षण",
+          "en": "Medical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "शासकीय वैद्यकीय महाविद्यालयात १४ नवीन पदे",
       "subject_in_index": null,
@@ -336,8 +372,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "14 new posts in Government Medical College"
     },
@@ -349,7 +385,13 @@
         "date": "2010-05-12"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "labour",
+          "mr": "कामगार",
+          "en": "Labour"
+        }
+      ],
       "department_printed": null,
       "subject": "इमारत व इतर बांधकाम कामगार कल्याण उपकर राज्यात प्रभावीपणे वसूल करण्यासंदर्भातील कार्यपध्दती निश्चित करणेबाबत",
       "subject_in_index": null,
@@ -395,8 +437,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Regarding determination of procedure for effective recovery of Building and Other Construction Workers' Welfare Cess in the state"
     }

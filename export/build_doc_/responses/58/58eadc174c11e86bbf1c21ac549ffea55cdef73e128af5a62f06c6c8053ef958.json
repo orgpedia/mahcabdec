@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"महाराष्ट्रातील माजी अग्निवीरांसाठी शासकीय नोकरीत दहा टक्के समांतर आरक्षण\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2159,"out":50,"thinking":0}}}

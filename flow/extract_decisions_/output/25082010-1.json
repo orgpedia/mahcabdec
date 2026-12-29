@@ -35,7 +35,13 @@
         "date": "2010-08-25"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
       "subject": "भुसावळ येथे औष्णिक विद्युत प्रकल्प उभारणीसाठी मान्यता",
       "subject_in_index": null,
@@ -110,8 +116,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval for setting up thermal power project at Bhusawal"
     },
@@ -123,7 +129,13 @@
         "date": "2010-08-25"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "medical_education",
+          "mr": "वैद्यकीय शिक्षण",
+          "en": "Medical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "महाराष्ट्र आरोग्य विज्ञान विद्यापीठ अधिनियमात दुरुस्ती करण्याचा निर्णय",
       "subject_in_index": null,
@@ -194,8 +206,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to amend Maharashtra University of Health Sciences Act"
     },
@@ -207,7 +219,13 @@
         "date": "2010-08-25"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "public_health",
+          "mr": "सार्वजनिक आरोग्य",
+          "en": "Public Health"
+        }
+      ],
       "department_printed": null,
       "subject": "राजीव गांधी जीवनदायी आरोग्य योजना सोसायटीसाठी पदांना मान्यता",
       "subject_in_index": null,
@@ -257,8 +275,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to posts for Rajiv Gandhi Jeevandayee Arogya Yojana Society"
     },
@@ -270,7 +288,13 @@
         "date": "2010-08-25"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "school_education",
+          "mr": "शालेय शिक्षण",
+          "en": "School Education"
+        }
+      ],
       "department_printed": null,
       "subject": "अपंग एकात्मिक शिक्षण योजनेतील विशेष शिक्षकांना सामावून घेण्यास मान्यता",
       "subject_in_index": null,
@@ -334,8 +358,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to absorb special teachers in Inclusive Education for Disabled at Secondary Stage scheme"
     },
@@ -347,7 +371,13 @@
         "date": "2010-08-25"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यातील २९ जिल्ह्यात ९०० टक्क्यांपेक्षा अधिक पाऊस",
       "subject_in_index": null,
@@ -416,8 +446,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "read_by_ocr",
+        "department_inferred",
         "subject_en_numbers_differ"
       ],
       "subject_en": "Over 100 percent rainfall in 29 districts of the state"
@@ -430,7 +460,13 @@
         "date": "2010-08-25"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यात १३८ लाख हेक्टर क्षेत्रात पेरणी",
       "subject_in_index": null,
@@ -573,8 +609,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Sowing across 138 lakh hectares in the state"
     },
@@ -586,7 +622,13 @@
         "date": "2010-08-25"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "higher_technical_education",
+          "mr": "उच्च व तंत्र शिक्षण",
+          "en": "Higher and Technical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "स्वामी रामानंदतीर्थ मराठवाडा विद्यापीठासाठी प्र-कुलगुरु आणि शिक्षकीय १४ पदांना मान्यता",
       "subject_in_index": null,
@@ -664,8 +706,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval for Pro-Vice-Chancellor and 14 teaching posts for Swami Ramanand Teerth Marathwada University"
     }

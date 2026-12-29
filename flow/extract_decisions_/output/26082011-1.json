@@ -40,9 +40,15 @@
         "date": "2011-08-26"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
-      "subject": "मुंबई, दि. २६ : राज्य मंत्रिमंडळाच्या आज झालेल्या बैठकोत पुढील निर्णय घेण्यात आला.",
+      "subject": "राज्य मंत्रिमंडळाचे निर्णय",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -59,11 +65,13 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "no_text",
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Mumbai, 26th: Following decision was taken in the meeting of the state cabinet held today"
+      "subject_printed": "मुंबई, दि. २६ : राज्य मंत्रिमंडळाच्या आज झालेल्या बैठकोत पुढील निर्णय घेण्यात आला.",
+      "subject_en": "State cabinet decisions"
     },
     {
       "number": 2,
@@ -73,7 +81,13 @@
         "date": "2011-08-26"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "नागपूर महापालिकेमध्ये आता १४५ सदस्य राज्य मंत्रिमंडळाची मान्यता",
       "subject_in_index": null,
@@ -134,8 +148,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Now 145 members in Nagpur Municipal Corporation, state cabinet's approval"
     }

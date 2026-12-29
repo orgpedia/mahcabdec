@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"राज्य मुद्रांक आणि नोंदणी कार्यालय अधिक लोकाभिमुख करण्याबाबतच्या कृती आराखड्यास मान्यता व इतर निर्णय\",\n      \"sure\": true\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1699,"out":64,"thinking":0}}}

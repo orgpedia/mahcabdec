@@ -329,9 +329,15 @@
         "date": "2024-03-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "public_health",
+          "mr": "सार्वजनिक आरोग्य",
+          "en": "Public Health"
+        }
+      ],
       "department_printed": null,
-      "subject": "हजारो कर्मचाऱ्यांना होणार लाभ",
+      "subject": "राष्ट्रीय आरोग्य अभियानातील १० वर्षे सेवा झालेल्या कंत्राटी कर्मचाऱ्यांचे नियमित पदांवर समायोजन",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -370,10 +376,12 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Thousands of employees to benefit"
+      "subject_printed": "हजारो कर्मचाऱ्यांना होणार लाभ",
+      "subject_en": "Adjustment of contractual employees in National Health Mission with 10 years of service on regular posts"
     },
     {
       "number": 3,

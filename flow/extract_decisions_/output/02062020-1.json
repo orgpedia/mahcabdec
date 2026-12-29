@@ -107,7 +107,7 @@
         }
       ],
       "department_printed": "सार्वजनिक आरोग्य विभाग",
-      "subject": "कोरोना उपाययोजनांवर मंत्रिमंडळ बैठकीत चर्चा रुग्णांना नाकारू नये यासाठी खासगी रुग्णालयांमध्ये पालिकेचे अधिकारी नियुक्त करण्याचे मुख्यमंत्रयांचे निर्देश",
+      "subject": "कोरोना उपाययोजनांवर मंत्रिमंडळ बैठकीत चर्चा",
       "subject_in_index": "कोरोना उपाययोजनांवर मंत्रिमंडळ बैठकीत चर्चा रुग्णांना नाकारू नये यासाठी खासगी रुग्णालयांमध्ये पालिकेचे अधिकारी नियुक्त करण्याचे मुख्यमंत्रयांचे निर्देश",
       "kicker": null,
       "outcome": "unstated",
@@ -169,8 +169,11 @@
         2
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Corona relief measures discussed in cabinet meeting; Chief Minister directs deployment of municipal officers in private hospitals to ensure patients are not refused"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "कोरोना उपाययोजनांवर मंत्रिमंडळ बैठकीत चर्चा रुग्णांना नाकारू नये यासाठी खासगी रुग्णालयांमध्ये पालिकेचे अधिकारी नियुक्त करण्याचे मुख्यमंत्रयांचे निर्देश",
+      "subject_en": "Discussion on corona measures in cabinet meeting"
     },
     {
       "number": 2,

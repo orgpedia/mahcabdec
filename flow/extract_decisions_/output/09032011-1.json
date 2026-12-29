@@ -35,7 +35,18 @@
         "date": "2011-03-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "rural_development",
+          "mr": "ग्राम विकास",
+          "en": "Rural Development"
+        },
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "महिला आरक्षणात ५० टक्क्यांपर्यंत बाढ करण्याचा निर्णय.",
       "subject_in_index": null,
@@ -99,8 +110,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to increase women's reservation up to 50 percent"
     },
@@ -112,7 +123,18 @@
         "date": "2011-03-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "rural_development",
+          "mr": "ग्राम विकास",
+          "en": "Rural Development"
+        },
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "महिला आरक्षणात ५० टक्क्यांपर्यंत वाढ करण्याचा निर्णय",
       "subject_in_index": null,
@@ -202,8 +224,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to increase women's reservation up to 50 percent"
     },
@@ -215,7 +237,13 @@
         "date": "2011-03-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "food_civil_supplies",
+          "mr": "अन्न व नागरी पुरवठा",
+          "en": "Food and Civil Supplies"
+        }
+      ],
       "department_printed": null,
       "subject": "गहू, तांदूळ व पामतेल या शिधावस्तूंच्या किंमती ३१ मार्चपर्यंत स्थिर ठेवण्याचा निर्णय",
       "subject_in_index": null,
@@ -255,8 +283,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to keep prices of ration commodities wheat, rice, and palm oil stable till March 31"
     },
@@ -268,7 +296,13 @@
         "date": "2011-03-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
       "subject": "कोराडी युनिट क्र. ६च्या आधुनिकीकरणासाठी जागतिक बँकेचे अर्थसहाय्य घेण्याचा निर्णय",
       "subject_in_index": null,
@@ -333,8 +367,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to avail World Bank financial assistance for modernization of Koradi Unit No. 6"
     },
@@ -346,7 +380,13 @@
         "date": "2011-03-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "जिल्हा परिषदांसह स्थानिक स्वराज्य संस्थांचे सर्वच पदाधिकारी लोकायुक्त यांच्या कक्षेत",
       "subject_in_index": null,
@@ -408,8 +448,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "All office bearers of local self-government bodies including Zilla Parishads under Lokayukta's purview"
     },
@@ -421,7 +461,13 @@
         "date": "2011-03-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "महानगरपालिकांचे लेखापरीक्षण स्थानिक निधी लेखा कार्यालयामार्फत होणार",
       "subject_in_index": null,
@@ -468,8 +514,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Audit of Municipal Corporations to be conducted through Local Fund Audit Office"
     },
@@ -481,7 +527,13 @@
         "date": "2011-03-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "finance",
+          "mr": "वित्त",
+          "en": "Finance"
+        }
+      ],
       "department_printed": null,
       "subject": "मुंबई स्थानिक निधी लेखा परीक्षण अधिनियमात सुधारणा",
       "subject_in_index": null,
@@ -530,8 +582,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Amendment to Mumbai Local Fund Audit Act"
     },
@@ -543,7 +596,13 @@
         "date": "2011-03-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "cooperation",
+          "mr": "सहकार",
+          "en": "Cooperation"
+        }
+      ],
       "department_printed": null,
       "subject": "या वर्षीच्या साखर कारखाना गळीत हंगामासाठी वाहतूक अनुदान देण्याचा निर्णय",
       "subject_in_index": null,
@@ -587,8 +646,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to provide transport subsidy for this year's sugar factory crushing season"
     },
@@ -600,7 +659,13 @@
         "date": "2011-03-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "भांडवली मूल्यावर आधारीत मालमत्ता कर आकारणीसाठी महानगरपालिका व नगरपरिषद अधिनियमात सुधारणा करण्यासाठी अध्यादेश",
       "subject_in_index": null,
@@ -688,8 +753,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Ordinance to amend Municipal Corporation and Municipal Council Acts for capital value-based property tax assessment"
     }

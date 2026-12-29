@@ -206,7 +206,13 @@
         "date": "2013-10-09"
       },
       "index_serial": 2,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": "साप्रवि",
       "subject": "साप्रवि माहिती व जनसंपर्क महासंचालनालयातील अधिकाऱ्यांची पदे लोकसेवा आयोगामार्फत भरणार",
       "subject_in_index": "माहिती व जनसंपर्क महासंचालनालयातील अधिकाऱ्यांची पदे लोकसेवा आयोगामार्फत भरणार",
@@ -252,7 +258,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "GAD: Posts of officers in Directorate General of Information and Public Relations to be filled through Public Service Commission"
     },
@@ -272,7 +278,7 @@
         }
       ],
       "department_printed": "जलसंपदा विभाग",
-      "subject": "पिण्याच्या पाण्याच्या ५ प्रस्तावांना मंजुरी निर्णय :",
+      "subject": "पिण्याच्या पाण्याच्या ५ प्रस्तावांना मंजुरी",
       "subject_in_index": "पिण्याच्या पाण्याच्या ५ प्रस्तावांना मंजुरी",
       "kicker": null,
       "outcome": "approved",
@@ -358,8 +364,11 @@
         3
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Approval to 5 drinking water proposals Decision :"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "पिण्याच्या पाण्याच्या ५ प्रस्तावांना मंजुरी निर्णय :",
+      "subject_en": "Approval to 5 drinking water proposals"
     },
     {
       "number": 4,
@@ -377,7 +386,7 @@
         }
       ],
       "department_printed": "ग्रामविकास",
-      "subject": "अतिरिक्त मुख्य कार्यकारी अधिकारी पदांना निवडश्रेणी लागू करण्याचा निर्णय निर्णय :",
+      "subject": "अतिरिक्त मुख्य कार्यकारी अधिकारी पदांना निवडश्रेणी लागू करण्याचा निर्णय",
       "subject_in_index": "अतिरिक्त मुख्य कार्यकारी अधिकारी पदांना निवडश्रेणी लागू करण्याचा निर्णय",
       "kicker": null,
       "outcome": "approved",
@@ -439,8 +448,11 @@
         4
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Decision to apply selection grade to posts of Additional Chief Executive Officer Decision :"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "अतिरिक्त मुख्य कार्यकारी अधिकारी पदांना निवडश्रेणी लागू करण्याचा निर्णय निर्णय :",
+      "subject_en": "Decision to apply selection grade to posts of Additional Chief Executive Officer"
     },
     {
       "number": 5,

@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "industries",
+          "mr": "उद्योग",
+          "en": "Industries"
+        }
+      ],
       "department_printed": null,
       "subject": "सूक्ष्म व लघु उद्योगांसाठी सुधारित सामुहिक प्रोत्साहन योजनेस मान्यता",
       "subject_in_index": null,
@@ -70,8 +76,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval of revised Collective Incentive Scheme for micro and small enterprises"
     },
@@ -83,7 +89,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "industries",
+          "mr": "उद्योग",
+          "en": "Industries"
+        }
+      ],
       "department_printed": null,
       "subject": "सुक्ष्म व लघु उद्योगांना ५ टक्के व्याज अनुदान",
       "subject_in_index": null,
@@ -110,8 +122,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "5 percent interest subsidy to micro and small enterprises"
     },
@@ -123,7 +135,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "industries",
+          "mr": "उद्योग",
+          "en": "Industries"
+        }
+      ],
       "department_printed": null,
       "subject": "औद्योगिक विकास अनुदानाची टक्केवारी मध्ये वाढ",
       "subject_in_index": null,
@@ -150,8 +168,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increase in percentage of Industrial Development Grant"
     },
@@ -163,7 +181,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "industries",
+          "mr": "उद्योग",
+          "en": "Industries"
+        }
+      ],
       "department_printed": null,
       "subject": "विस्तारीकरणाच्या व्याख्येत सुधारणा",
       "subject_in_index": null,
@@ -202,8 +226,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Revision in definition of expansion"
     },
@@ -215,7 +239,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "industries",
+          "mr": "उद्योग",
+          "en": "Industries"
+        }
+      ],
       "department_printed": null,
       "subject": "शून्य मूल्यवर्धीत कर असलेल्या सूक्ष्म व लघु उद्योग घटकांना औद्योगिक विकास अनुदान देय करणे",
       "subject_in_index": null,
@@ -242,8 +272,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Making Industrial Development Grant payable to micro and small enterprise units having zero Value Added Tax"
     },
@@ -255,7 +285,13 @@
         "date": "2010-06-30"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "जकाती ऐवजी स्थानिक संस्था कर लागू करण्यासंदर्भात अधिनियमात सुधारणा",
       "subject_in_index": null,
@@ -304,8 +340,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Amendment to Act regarding implementation of Local Body Tax in lieu of octroi"
     },
@@ -317,7 +353,13 @@
         "date": "2010-06-30"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "animal_husbandry",
+          "mr": "पशुसंवर्धन, दुग्धव्यवसाय विकास व मत्स्यव्यवसाय",
+          "en": "Animal Husbandry, Dairy Development and Fisheries"
+        }
+      ],
       "department_printed": null,
       "subject": "महाराष्ट्र पशु व मत्स्यविज्ञान विद्यापीठ अधिनियमात सुधारणेसाठी अध्यादेश जारी करण्याचा निर्णय",
       "subject_in_index": null,
@@ -379,8 +421,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to issue ordinance for amendment to Maharashtra Animal and Fishery Sciences University Act"
     }

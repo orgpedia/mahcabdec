@@ -243,7 +243,18 @@
         "date": "2020-03-17"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "public_health",
+          "mr": "सार्वजनिक आरोग्य",
+          "en": "Public Health"
+        },
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "कोरोना संदर्भात मंत्रिमंडळ बैठकीत चर्चा शासकीय कार्यालये, सार्वजनिक वाहतूक बंद राहणार नाहीत अनावश्यक गर्दी, प्रवास टाळण्याचे मुख्यमंत्रयांचे आवाहन",
       "subject_in_index": null,
@@ -335,8 +346,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Discussion in cabinet meeting regarding Corona; government offices, public transport will not remain closed; Chief Minister's appeal to avoid unnecessary crowd and travel"
     }

@@ -188,7 +188,7 @@
         }
       ],
       "department_printed": "उच्च व तंत्र शिक्षण विभाग",
-      "subject": "महाराष्ट्र खाजगी विद्यापीठे (स्थापना व विनियमन) अधिनियम, २०२३ मध्ये सुधारणा- कलम ५(९)(ख) मधील सुधारणा अनुसूची भाग-२ मध्ये अथर्व विद्यापीठ, मुंबई, इंदिरा विद्यापीठ, पुणे ब नयनता विद्यापीठ, पुणे या विद्यापीठांच्या नावाचा समावेश करण्यास मान्यता.",
+      "subject": "अथर्व, इंदिरा आणि नयनता या खाजगी विद्यापीठांच्या नावाचा समावेश करण्यास मान्यता",
       "subject_in_index": "महाराष्ट्र खाजगी विद्यापीठे (स्थापना व विनियमन) अधिनियम, २०२३ मध्ये सुधारणा- कलम ५(९)(ख) मधील सुधारणा अनुसूची भाग-२ मध्ये अथर्व विद्यापीठ, मुंबई, इंदिरा विद्यापीठ, पुणे ब नयनता विद्यापीठ, पुणे या विद्यापीठांच्या नावाचा समावेश करण्यास मान्यता.",
       "kicker": null,
       "outcome": "approved",
@@ -215,9 +215,11 @@
       ],
       "text_from": null,
       "flags": [
-        "index_only"
+        "index_only",
+        "subject_inferred"
       ],
-      "subject_en": "Amendment to the Maharashtra Private Universities (Establishment and Regulation) Act, 2023 - amendment in Section 5(9)(b), approval to include the names of Atharva University, Mumbai, Indira University, Pune, and Nayanta University, Pune in Schedule Part-2"
+      "subject_printed": "महाराष्ट्र खाजगी विद्यापीठे (स्थापना व विनियमन) अधिनियम, २०२३ मध्ये सुधारणा- कलम ५(९)(ख) मधील सुधारणा अनुसूची भाग-२ मध्ये अथर्व विद्यापीठ, मुंबई, इंदिरा विद्यापीठ, पुणे ब नयनता विद्यापीठ, पुणे या विद्यापीठांच्या नावाचा समावेश करण्यास मान्यता.",
+      "subject_en": "Approval to include names of Atharva, Indira and Nayanta private universities"
     },
     {
       "number": 4,
@@ -322,7 +324,7 @@
         }
       ],
       "department_printed": "मदत व पुनर्वसन विभाग",
-      "subject": "ऑगस्ट, २०२४ या कालावधीत वर्धा जिल्ह्यातील आवी येथे संत्रा पिकाच्या फळगळतीमुळे झालेल्या नुकसानीसाठी तसेच जुलै ते ऑगस्ट, २०२४ या कालावधीत अमरावती, अकोला व बुलढाणा जिल्ह्यातील सततच्या पावसामुळे संत्रा पिकाच्या फळगळतीमुळे झालेल्या नुकसानीस विशेष बाब म्हणून मदत देण्याबाबत",
+      "subject": "वर्धा, अमरावती, अकोला व बुलढाणा जिल्ह्यात संत्रा फळगळतीमुळे झालेल्या नुकसानीस विशेष मदत",
       "subject_in_index": "ऑगस्ट, २०२४ या कालावधीत वर्धा जिल्ह्यातील आवी येथे संत्रा पिकाच्या फळगळतीमुळे झालेल्या नुकसानीसाठी तसेच जुलै ते ऑगस्ट, २०२४ या कालावधीत अमरावती, अकोला व बुलढाणा जिल्ह्यातील सततच्या पावसामुळे संत्रा पिकाच्या फळगळतीमुळे झालेल्या नुकसानीस विशेष बाब म्हणून मदत देण्याबाबत",
       "kicker": null,
       "outcome": "reported",
@@ -346,9 +348,11 @@
       ],
       "text_from": null,
       "flags": [
-        "index_only"
+        "index_only",
+        "subject_inferred"
       ],
-      "subject_en": "Regarding providing relief as a special case for the loss caused due to fruit drop of orange crop at Aavi in Wardha district during August, 2024, as well as for the loss caused due to fruit drop of orange crop due to continuous rains in Amravati, Akola and Buldhana districts during July to August, 2024"
+      "subject_printed": "ऑगस्ट, २०२४ या कालावधीत वर्धा जिल्ह्यातील आवी येथे संत्रा पिकाच्या फळगळतीमुळे झालेल्या नुकसानीसाठी तसेच जुलै ते ऑगस्ट, २०२४ या कालावधीत अमरावती, अकोला व बुलढाणा जिल्ह्यातील सततच्या पावसामुळे संत्रा पिकाच्या फळगळतीमुळे झालेल्या नुकसानीस विशेष बाब म्हणून मदत देण्याबाबत",
+      "subject_en": "Special assistance for damage caused by orange fruit drop in Wardha, Amravati, Akola and Buldhana districts"
     },
     {
       "number": 7,

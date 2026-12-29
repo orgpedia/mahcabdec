@@ -104,3 +104,42 @@ def test_masking_runs_before_the_step_returns():
   from mahcabdec import steps
   src = inspect.getsource(steps.cabinet_text.__wrapped__ if hasattr(steps.cabinet_text, "__wrapped__") else steps.cabinet_text)
   assert src.index("without_mobiles(") < src.rindex("return file")
+
+
+def test_subjects_asked_for():
+  from mahcabdec import fill
+  assert fill.doubted("") and fill.doubted("मंत्रिपरिषदेचा महत्वपूर्ण निर्णय") and fill.doubted("(सामाजिक विकास समन्वय)")
+  assert fill.doubted("हजारो कर्मचाऱ्यांना लाभ") and not fill.doubted("महाराष्ट्र कॅसिनो कायदा रद्द", "महाराष्ट्र कॅसिनो कायदा रद्द")
+  assert not fill.doubted("मुख्यमंत्री बळीराजा वीज सवलत योजना")
+  assert fill.doubted("१७ भाद्रपद १९३२ शके(सायं ५.३० वा.)")  # the Indian calendar's date
+
+
+def test_an_answer_with_a_number_of_its_own_will_not_do():
+  from mahcabdec import fill
+  d = {"subject": "आकस्मिकता निधीत २०० कोटींनी वाढ", "subject_in_index": None, "kicker": None, "department_printed": None,
+       "paragraphs": []}
+  assert fill.usable({"subject": "आकस्मिकता निधीत 200 कोटींची वाढ"}, d, ["subject"])
+  assert not fill.usable({"subject": "आकस्मिकता निधीत ३०० कोटींची वाढ"}, d, ["subject"])
+  assert not fill.usable({"departments": ["no_such"]}, d, ["departments"])
+  assert fill.usable({"subject": ""}, d, ["subject", "departments"]) == {"subject": ""}  # one of two
+
+
+def test_calls_stop_at_the_budget(tmp_path, monkeypatch):
+  import types
+
+  import pytest
+  from mahcabdec import fill
+  monkeypatch.delenv("DOCFLOW_DEFER", raising=False)
+  monkeypatch.setenv("MAHCABDEC_SPENT", str(tmp_path / "spent.jsonl"))
+  ctx = types.SimpleNamespace(calls={"made": 0}, file_id="f", key=lambda m, r: "k", cached=lambda k: None)
+
+  def call(model, request):
+    ctx.calls["made"] += 1
+    return {"text": "", "tokens": {"in": 800_000, "out": 0, "thinking": 0}}
+  ctx.call = call
+  monkeypatch.setattr(fill, "price", lambda day: (0.75, 3.75))
+  paying = fill.Paying(ctx)
+  paying.call("gemini", {}), paying.call("gemini", {})
+  with pytest.raises(fill.OverBudget):
+    paying.call("gemini", {})
+  assert ctx.calls["made"] == 2 and round(paying.spent(), 2) == 1.2

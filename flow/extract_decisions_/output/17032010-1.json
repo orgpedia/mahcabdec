@@ -35,7 +35,13 @@
         "date": "2010-03-17"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "गुंठेवारी योजनेतर्गत नियमानुकूल करावयाच्या बांधकामाबाबत निर्णय",
       "subject_in_index": null,
@@ -90,8 +96,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision regarding constructions to be regularized under the Gunthewari Scheme"
     },
@@ -103,7 +109,13 @@
         "date": "2010-03-17"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_supply",
+          "mr": "पाणी पुरवठा व स्वच्छता",
+          "en": "Water Supply and Sanitation"
+        }
+      ],
       "department_printed": null,
       "subject": "जीवन संजिवनी योजनेस मुदतवाढ",
       "subject_in_index": null,
@@ -153,8 +165,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Extension to Jeevan Sanjivani Scheme"
     },
@@ -166,7 +178,13 @@
         "date": "2010-03-17"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "अहेरी येथे अपर जिल्हाधिकारी कार्यालय स्थापन करण्याचा निर्णय",
       "subject_in_index": null,
@@ -212,8 +230,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to establish Additional Collector Office at Aheri"
     },
@@ -225,7 +243,13 @@
         "date": "2010-03-17"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "विंदा करंदीकर, भाऊसाहेब थोरात यांना मंत्रीमंडळाची श्रध्दांजली",
       "subject_in_index": null,
@@ -287,8 +311,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Cabinet pays tribute to Vinda Karandikar, Bhausaheb Thorat"
     }

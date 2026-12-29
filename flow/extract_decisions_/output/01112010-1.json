@@ -33,7 +33,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "९९ नोव्हेंबर २०२० ते ३० जून २०९१ पर्यंत झालेल्या मंत्रिमंडळ बैठका",
       "subject_in_index": null,
@@ -238,8 +244,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "read_by_ocr",
+        "department_inferred",
         "subject_en_numbers_differ"
       ],
       "subject_en": "Cabinet meetings held from 19 November 2020 to 30 June 2021"

@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"departments\": [\"general_administration\"],\n      \"subject\": \"महिला बुद्धिबळ विश्‍वचषक विजेत्या ग्रॅण्डमास्टर दिव्या देशमुख यांचे अभिनंदन\",\n      \"sure\": true\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1727,"out":70,"thinking":0}}}

@@ -47,9 +47,15 @@
         "date": "2012-08-16"
       },
       "index_serial": 1,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
-      "subject": "विलासराव देशमुख व प्रभाकर कुंटे यांना मंत्रिमंडळाची श्रद्धांजली राज्याच्या विकास व प्रगतीत विलासरावांचे योगदान अतुलनीय, तर प्रभाकर कुंटे हे प्रखर राष्ट्रप्रेमी नेते",
+      "subject": "विलासराव देशमुख व प्रभाकर कुंटे यांना मंत्रिमंडळाची श्रद्धांजली",
       "subject_in_index": "विलासराव देशमुख व प्रभाकर कुंटे यांना मंत्रिमंडळाची श्रद्धांजली राज्याच्या विकास व प्रगतीत विलासरावांचे योगदान अतुलनीय, तर प्रभाकर कुंटे हे प्रखर राष्ट्रप्रेमी नेते",
       "kicker": null,
       "outcome": "reported",
@@ -112,9 +118,11 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "no_department"
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Cabinet pays tribute to Vilasrao Deshmukh and Prabhakar Kunte; Vilasrao's contribution to state's development and progress incomparable, while Prabhakar Kunte was a staunch patriotic leader"
+      "subject_printed": "विलासराव देशमुख व प्रभाकर कुंटे यांना मंत्रिमंडळाची श्रद्धांजली राज्याच्या विकास व प्रगतीत विलासरावांचे योगदान अतुलनीय, तर प्रभाकर कुंटे हे प्रखर राष्ट्रप्रेमी नेते",
+      "subject_en": "Cabinet pays tribute to Vilasrao Deshmukh and Prabhakar Kunte"
     }
   ]
 }

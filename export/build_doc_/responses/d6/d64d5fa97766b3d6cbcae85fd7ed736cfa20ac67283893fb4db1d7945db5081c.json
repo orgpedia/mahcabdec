@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"पीक कर्जाची नियमित परतफेड करणाऱ्या शेतकऱ्यांना तीन लाखांपर्यंतच्या कर्जासाठी शून्य टक्के व्याज\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2093,"out":57,"thinking":0}}}

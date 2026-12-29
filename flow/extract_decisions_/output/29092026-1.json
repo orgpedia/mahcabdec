@@ -132,7 +132,7 @@
         }
       ],
       "department_printed": "सामान्य प्रशासन विभाग",
-      "subject": "महाराष्ट्रातील माजी अग्निवीरांसाठी शासकीय नोकरीत दहा टक्के समांतर आरक्षण शासकोय, निमशासकीय गटक गणवेशधारी सेवांमध्ये भरतीचे धोरण निश्चित नोदलाच्या ४२५ अग्निवीरांना कोस्टल पोलिसांच्या खलाशी पदावर थेट नियुक्ती",
+      "subject": "महाराष्ट्रातील माजी अग्निवीरांसाठी शासकीय नोकरीत दहा टक्के समांतर आरक्षण",
       "subject_in_index": "महाराष्ट्रातील माजी अग्निवीरांसाठी शासकीयनोकरीत दहा टक्के समांतर आरक्षण शासकीय, निमशासकीय गटक गणवेशधारी सेवांमध्ये भरतीचे धोरण निश्चित नौदलाच्या ४२५ अग्निवीरांना कोस्टल पोलिसांच्या खलाशी पदावर थेट नियुक्ती",
       "kicker": null,
       "outcome": "approved",
@@ -211,9 +211,11 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred"
       ],
-      "subject_en": "Ten percent horizontal reservation in government jobs for ex-Agniveers of Maharashtra; policy finalised for recruitment in Group C uniformed services of government and semi-government; direct appointment of 425 Navy Agniveers to sailor posts in Coastal Police"
+      "subject_printed": "महाराष्ट्रातील माजी अग्निवीरांसाठी शासकीय नोकरीत दहा टक्के समांतर आरक्षण शासकोय, निमशासकीय गटक गणवेशधारी सेवांमध्ये भरतीचे धोरण निश्चित नोदलाच्या ४२५ अग्निवीरांना कोस्टल पोलिसांच्या खलाशी पदावर थेट नियुक्ती",
+      "subject_en": "Ten percent horizontal reservation in government jobs for former Agniveers in Maharashtra"
     },
     {
       "number": 2,

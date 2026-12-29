@@ -40,7 +40,18 @@
         "date": "2011-07-20"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        },
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "पूरक प्रवासी वहातुकीचे कंत्राटी परवाने देण्यासंदर्भात उपसमितीची स्थापना",
       "subject_in_index": null,
@@ -163,8 +174,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Setting up of sub-committee regarding granting contract permits for supplementary passenger transport"
     },
@@ -184,7 +195,7 @@
         }
       ],
       "department_printed": "सार्वजनिक आरोग्य विभागाच्या",
-      "subject": "औषधी खरेदी धोरणात बदल",
+      "subject": "औषधी खरेदी धोरणात बदल व इतर निर्णय",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -233,9 +244,11 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred"
       ],
-      "subject_en": "Change in medicine procurement policy"
+      "subject_printed": "औषधी खरेदी धोरणात बदल",
+      "subject_en": "Changes in medicine procurement policy and other decisions"
     },
     {
       "number": 3,
@@ -245,7 +258,13 @@
         "date": "2011-07-20"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यात पावसाची सर्वत्र नोंद आतापर्यंत ७१ टक्के क्षेत्रात पेरणी",
       "subject_in_index": null,
@@ -334,8 +353,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Widespread rainfall recorded in state, sowing completed in 71 percent area so far"
     }

@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"हरे कृष्णा मुव्हमेंट चॅरिटेबल फाऊंडेशनला भाडेपट्टयासाठी मुद्रांक शुल्कात सवलत\"\n    },\n    {\n      \"id\": 2,\n      \"subject\": \"\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2158,"out":82,"thinking":0}}}

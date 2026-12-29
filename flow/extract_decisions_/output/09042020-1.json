@@ -46,7 +46,13 @@
         "date": "2020-04-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यपाल नियुक्त एका जागेसाठी शिफारस",
       "subject_in_index": "राज्यपाल नियुक्त एका जागेसाठी शिफारस आर्थिक पुनरुज्जीवनासाठी दोन समित्या सर्व विधिमंडळ सदस्यांच्या वेतनात ३० टक्के कपात ध्वजारोहण साधेपणाने करणार निवारा केंद्रांमध्ये भोजनाची क्षमता वाढविणे",
@@ -127,7 +133,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Recommendation for one Governor-nominated seat"
     }

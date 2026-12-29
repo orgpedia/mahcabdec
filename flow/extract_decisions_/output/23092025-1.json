@@ -127,7 +127,7 @@
         }
       ],
       "department_printed": "आरोग्य विभाग",
-      "subject": "पाच लाख रुपयांहून अधिक खर्चाच्या दुर्धर ९ आजारांवरील उपचारांसाठी रुग्णांना निधी मिळणार जन आरोग्य योजनांच्या दाव्यांतून मिळणाऱ्या राखीव निधीचा आरोग्य हमी सोसायटीकडून विनियोग",
+      "subject": "पाच लाख रुपयांहून अधिक खर्चाच्या दुर्धर ९ आजारांवरील उपचारांसाठी रुग्णांना निधी मिळणार",
       "subject_in_index": "पाच लाख रुपयांहून अधिक खर्चाच्या दुर्धर ९ आजारांवरील उपचारांसाठी रुग्णांना निधी मिळणार जन आरोग्य योजनांच्या दाव्यांतून मिळणाऱ्या राखीव निधीचा आरोग्य हमी सोसायटीकडून विनियोग",
       "kicker": null,
       "outcome": "approved",
@@ -204,8 +204,11 @@
         2
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Patients to receive funds for treatment of 9 serious ailments costing over five lakh rupees; State Health Assurance Society to utilize reserve fund received from Jan Arogya Yojana claims"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "पाच लाख रुपयांहून अधिक खर्चाच्या दुर्धर ९ आजारांवरील उपचारांसाठी रुग्णांना निधी मिळणार जन आरोग्य योजनांच्या दाव्यांतून मिळणाऱ्या राखीव निधीचा आरोग्य हमी सोसायटीकडून विनियोग",
+      "subject_en": "Patients to receive funds for treatment of 9 serious illnesses costing more than five lakh rupees"
     },
     {
       "number": 2,

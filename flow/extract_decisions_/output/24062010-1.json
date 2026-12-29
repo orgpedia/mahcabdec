@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "marathi_language",
+          "mr": "मराठी भाषा",
+          "en": "Marathi Language"
+        }
+      ],
       "department_printed": null,
       "subject": "स्वतंत्र मराठी भाषा विभाग स्थापन करण्याचा राज्य मंत्रिमंडळाचा निर्णय",
       "subject_in_index": null,
@@ -112,8 +118,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "State cabinet's decision to establish an independent Marathi Language Department"
     },
@@ -125,7 +131,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "महापालिका अधिकारी-कर्मचाऱ्यांवर खटला भरण्याचे अधिकार आता मनपा आयुक्तांना",
       "subject_in_index": null,
@@ -190,8 +202,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Powers to prosecute municipal corporation officers-employees now with Municipal Commissioners"
     },
@@ -203,7 +215,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "medical_education",
+          "mr": "वैद्यकीय शिक्षण",
+          "en": "Medical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "महाराष्ट्र आरोग्य विज्ञान विद्यापीठ अधिनियमात सुधारणेस मान्यता",
       "subject_in_index": null,
@@ -255,8 +273,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval for amendment to Maharashtra University of Health Sciences Act"
     },
@@ -268,7 +286,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "social_justice",
+          "mr": "सामाजिक न्याय",
+          "en": "Social Justice"
+        }
+      ],
       "department_printed": null,
       "subject": "अपंग व्यक्तींच्या स्वयंरोजगार योजनेसाठी उत्पन्न व प्रकल्प मर्यादा वाढविण्यास मान्यता",
       "subject_in_index": null,
@@ -319,8 +343,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to increase income and project limits for self-employment scheme for persons with disabilities"
     },
@@ -332,7 +356,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "ports",
+          "mr": "बंदरे",
+          "en": "Ports"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्याचे बंदर विषयक धोरण सुधारणा करण्यास मान्यता",
       "subject_in_index": null,
@@ -433,8 +463,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to amend State's Port Policy"
     },
@@ -446,7 +476,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "“शासकोय कर्तव्यां? बाबतच्या तरतुदी आता महापालिका-नगरपालिका कर्मचाऱ्यांना लागू",
       "subject_in_index": null,
@@ -504,8 +540,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Provisions regarding official duties now applicable to municipal corporation and municipal council employees"
     },
@@ -517,7 +553,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "cooperation",
+          "mr": "सहकार",
+          "en": "Cooperation"
+        }
+      ],
       "department_printed": null,
       "subject": "शेतकऱ्यांना ५० हजार रुपयांपर्यंत कर्ज बिनव्याजी",
       "subject_in_index": null,
@@ -570,8 +612,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Interest-free loans up to 50 thousand rupees to farmers"
     },
@@ -583,7 +625,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "school_education",
+          "mr": "शालेय शिक्षण",
+          "en": "School Education"
+        }
+      ],
       "department_printed": null,
       "subject": "बेस्ट ऑफ फाईव्ह संदर्भात सर्वोच्च न्यायालयात जाणार",
       "subject_in_index": null,
@@ -620,8 +668,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "To approach Supreme Court regarding Best of Five"
     },
@@ -633,7 +681,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": null,
       "subject": "शालेय विद्यार्थ्याच्या सुरक्षित वाहतूक धोरणास राज्य मंत्रिमंडळाची मंजुरी",
       "subject_in_index": null,
@@ -742,8 +796,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "State cabinet's approval for safe transport policy for school students"
     },
@@ -755,7 +809,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "C00००0० राज्य मंत्रिमंडळाच्या बैठकीत नरेंद्र तिडके यांना श्रध्दांजली",
       "subject_in_index": null,
@@ -780,8 +840,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "read_by_ocr",
+        "department_inferred",
         "subject_en_numbers_differ"
       ],
       "subject_en": "Tributes paid to Narendra Tidke in state cabinet meeting"
@@ -794,7 +854,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "forest",
+          "mr": "वने",
+          "en": "Forests"
+        }
+      ],
       "department_printed": null,
       "subject": "वन्यप्राण्यांपासून होणाऱ्या नुकसानीच्या भरपाईंत वाढ करण्याचा प्रस्ताव मंजूर",
       "subject_in_index": null,
@@ -903,8 +969,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Proposal approved to increase compensation for damage caused by wild animals"
     }

@@ -293,7 +293,7 @@
         }
       ],
       "department_printed": "कृषि विभाग",
-      "subject": "अनधिकृत, अनियंत्रित रोपवाटीकांच्या गैरप्रकारांना आळा दंडाच्या रक्कमेत वाढ ६ महिन्यांचा कारावास महाराष्ट्र फळांचे रोपमळे (नियमन) अधिनियम, १९६९ मध्ये सुधारणा करण्यात मान्यता",
+      "subject": "महाराष्ट्र फळांचे रोपमळे (नियमन) अधिनियम, १९६९ मध्ये सुधारणा करण्यास मान्यता",
       "subject_in_index": "अनधिकृत, अनियंत्रित रोपवाटीकांच्या गैरप्रकारांना आळा दंडाच्या रक्कमेत वाढ ६ महिन्यांचा कारावास महाराष्ट्र फळांचे रोपमळे (नियमन) अधिनियम, १९६९ मध्ये सुधारणा करण्यात मान्यता",
       "kicker": null,
       "outcome": "approved",
@@ -352,8 +352,11 @@
         3
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Curb on malpractices by unauthorized, unregulated nurseries, increase in fine amount, 6 months imprisonment, approval to amend Maharashtra Fruit Nurseries (Regulation) Act, 1969"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "अनधिकृत, अनियंत्रित रोपवाटीकांच्या गैरप्रकारांना आळा दंडाच्या रक्कमेत वाढ ६ महिन्यांचा कारावास महाराष्ट्र फळांचे रोपमळे (नियमन) अधिनियम, १९६९ मध्ये सुधारणा करण्यात मान्यता",
+      "subject_en": "Approval to amend the Maharashtra Fruit Nurseries (Regulation) Act, 1969"
     },
     {
       "number": 4,

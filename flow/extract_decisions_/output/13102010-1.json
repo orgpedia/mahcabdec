@@ -35,7 +35,13 @@
         "date": "2010-10-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": ". अनुसुचित जातीच्या विद्यार्थ्यांना परदेशात उच्च शिक्षणासाठी देण्यात येणाऱया शिष्यवृत्ती विद्यार्थी संख्येत वाढ.",
       "subject_in_index": null,
@@ -81,8 +87,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increase in number of students for scholarships awarded to Scheduled Caste students for higher education abroad"
     },
@@ -94,7 +100,13 @@
         "date": "2010-10-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "social_justice",
+          "mr": "सामाजिक न्याय",
+          "en": "Social Justice"
+        }
+      ],
       "department_printed": null,
       "subject": "अनुसुचित जातीच्या विद्यार्थ्यांना परदेशात उच्च शिक्षणासाठी देण्यात येणाऱ्या शिष्यवृत्ती विद्यार्थी संख्येत वाढ",
       "subject_in_index": null,
@@ -128,8 +140,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increase in number of students given scholarships for higher education abroad for Scheduled Caste students"
     },
@@ -141,7 +153,13 @@
         "date": "2010-10-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "जलक्रीडा उपक्रमांवर आकारण्यात येणाऱया करमणूक शुल्कात व अधिभारात सुसूत्रता आणण्याचा निर्णय",
       "subject_in_index": null,
@@ -189,8 +207,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to streamline entertainment duty and surcharge levied on water sports activities"
     },
@@ -202,7 +220,13 @@
         "date": "2010-10-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "social_justice",
+          "mr": "सामाजिक न्याय",
+          "en": "Social Justice"
+        }
+      ],
       "department_printed": null,
       "subject": "विशेष सहाय्य योजनेच्या मानधनात वाढ",
       "subject_in_index": null,
@@ -291,8 +315,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increase in honorarium of Special Assistance Scheme"
     },
@@ -304,7 +328,13 @@
         "date": "2010-10-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "animal_husbandry",
+          "mr": "पशुसंवर्धन, दुग्धव्यवसाय विकास व मत्स्यव्यवसाय",
+          "en": "Animal Husbandry, Dairy Development and Fisheries"
+        }
+      ],
       "department_printed": null,
       "subject": "कामधेनु दत्तक ग्राम नवीन योजना राबविण्यास मान्यता",
       "subject_in_index": null,
@@ -343,8 +373,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to implement Kamdhenu Dattak Gram new scheme"
     },
@@ -356,7 +386,13 @@
         "date": "2010-10-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "महाराष्ट्र प्रादेशिक व नगर रचना अधिनियमातील विकास योजनेचा कालावधी कमी करण्याचा निर्णय",
       "subject_in_index": null,
@@ -424,8 +460,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to reduce period of development plan in Maharashtra Regional and Town Planning Act"
     },
@@ -437,7 +473,13 @@
         "date": "2010-10-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "स्वातंत्र्य सैनिकांच्या निवृत्तीवेतनात वाढ करण्याचा निर्णय",
       "subject_in_index": null,
@@ -493,8 +535,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to increase pension of freedom fighters"
     },
@@ -506,7 +548,13 @@
         "date": "2010-10-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "बुलढाणा जिल्ह्यातील पेनटाकळी प्रकल्पांतर्गत बाधितांचे खास बाब म्हणून पुनर्वसन",
       "subject_in_index": null,
@@ -545,8 +593,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Rehabilitation of project-affected persons under Pentakli project in Buldhana district as a special case"
     },
@@ -558,7 +606,13 @@
         "date": "2010-10-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "बुलढाणा जिल्ह्यातील खडकपूर्णा प्रकल्पांतर्गत बाधितांचे खास बाब म्हणून पुनर्वसन",
       "subject_in_index": null,
@@ -614,8 +668,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Rehabilitation of project-affected persons under Khadakpurna project in Buldhana district as a special case"
     },
@@ -627,7 +681,13 @@
         "date": "2010-10-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_resources",
+          "mr": "जलसंपदा",
+          "en": "Water Resources"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यातील जलाशय साठ्यात विक्रमी वाढ",
       "subject_in_index": null,
@@ -662,8 +722,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Record increase in reservoir storage in the state"
     }

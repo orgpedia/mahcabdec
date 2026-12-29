@@ -192,7 +192,7 @@
         }
       ],
       "department_printed": "विधि व न्याय विभाग",
-      "subject": "विविध ठिकाणी न्यायालयांची स्थापना",
+      "subject": "पुणे, सोलापूर, गडचिरोली आणि चंद्रपूर जिल्ह्यात विविध न्यायालये स्थापन करणार",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -228,8 +228,11 @@
         3
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Establishment of courts at various places"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "विविध ठिकाणी न्यायालयांची स्थापना",
+      "subject_en": "Various courts to be established in Pune, Solapur, Gadchiroli and Chandrapur districts"
     },
     {
       "number": 4,

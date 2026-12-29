@@ -38,7 +38,13 @@
         "date": "2014-05-02"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "parliamentary_affairs",
+          "mr": "संसदीय कार्य",
+          "en": "Parliamentary Affairs"
+        }
+      ],
       "department_printed": null,
       "subject": "विधान परिषदेचे एक दिवसाचे विशेष अधिवेशन गुरुवार, दि. ८ मे २०१४ रोजी बोलाविण्याची शिफारस मा.राज्यपाल यांना करण्याचा निर्णय.",
       "subject_in_index": null,
@@ -57,8 +63,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "no_text"
+        "no_text",
+        "department_inferred"
       ],
       "subject_en": "Decision to recommend to the Hon. Governor to convene a one-day special session of the Legislative Council on Thursday, May 8, 2014"
     }

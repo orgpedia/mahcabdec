@@ -38,7 +38,13 @@
         "date": "2014-11-05"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "parliamentary_affairs",
+          "mr": "संसदीय कार्य",
+          "en": "Parliamentary Affairs"
+        }
+      ],
       "department_printed": null,
       "subject": "मा.राज्यपालांच्या अभिभाषणाबाबत बैठक.",
       "subject_in_index": null,
@@ -57,8 +63,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "no_text"
+        "no_text",
+        "department_inferred"
       ],
       "subject_en": "Meeting regarding the Hon'ble Governor's address"
     }

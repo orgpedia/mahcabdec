@@ -35,9 +35,20 @@
         "date": "2011-02-23"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        },
+        {
+          "code": "cooperation",
+          "mr": "सहकार",
+          "en": "Cooperation"
+        }
+      ],
       "department_printed": null,
-      "subject": "विदर्भासाठी खत पुरवठा करण्याकरिता विदर्भ को-ऑप-मार्केटिंग फेडरेशनची निवड़ निवड. मुंबई दिवाणी न्यायालये अधिनियम १८६९ मध्ये सुधारणा रोजगार विषयक सेवांमध्ये पारदर्शकता येण्यासाठी रोजगार विषयक सेवांचे विकेंद्रीकरण करण्याचा निर्णय",
+      "subject": "विदर्भासाठी खत पुरवठा, मुंबई दिवाणी न्यायालये अधिनियम सुधारणा व इतर निर्णय",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -79,10 +90,13 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred",
+        "department_inferred",
+        "department_unsure"
       ],
-      "subject_en": "Selection of Vidarbha Co-op. Marketing Federation for fertilizer supply to Vidarbha. Amendment to Bombay Civil Courts Act 1869. Decision to decentralize employment services to bring transparency to employment-related services"
+      "subject_printed": "विदर्भासाठी खत पुरवठा करण्याकरिता विदर्भ को-ऑप-मार्केटिंग फेडरेशनची निवड़ निवड. मुंबई दिवाणी न्यायालये अधिनियम १८६९ मध्ये सुधारणा रोजगार विषयक सेवांमध्ये पारदर्शकता येण्यासाठी रोजगार विषयक सेवांचे विकेंद्रीकरण करण्याचा निर्णय",
+      "subject_en": "Fertilizer supply for Vidarbha, Mumbai Civil Courts Act amendment and other decisions"
     },
     {
       "number": 2,
@@ -92,7 +106,13 @@
         "date": "2011-02-23"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "विदर्भासाठी खत पुरवठा करण्याकरिता विदर्भ को-ऑप.मार्केटिंग फेडरेशनची निवड",
       "subject_in_index": null,
@@ -126,8 +146,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Selection of Vidarbha Co-op. Marketing Federation to supply fertilizers for Vidarbha"
     },
@@ -139,7 +160,13 @@
         "date": "2011-02-23"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "law_judiciary",
+          "mr": "विधि व न्याय",
+          "en": "Law and Judiciary"
+        }
+      ],
       "department_printed": null,
       "subject": "मुंबई दिवाणी न्यायालयाच्या आर्थिक अपील अधिकारितेत वाढ करण्याचा निर्णय",
       "subject_in_index": null,
@@ -234,8 +261,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to increase pecuniary appellate jurisdiction of Bombay Civil Court"
     },
@@ -247,7 +274,13 @@
         "date": "2011-02-23"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "skill_development",
+          "mr": "कौशल्य विकास",
+          "en": "Skill Development"
+        }
+      ],
       "department_printed": null,
       "subject": "रोजगार विषयक सेवांमध्ये पारदर्शकता येण्यासाठी रोजगार विषयक सेवांचे विकेंद्रीकरण करण्याचा निर्णय",
       "subject_in_index": null,
@@ -335,8 +368,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to decentralize employment services to bring transparency to employment-related services"
     },
@@ -348,7 +381,13 @@
         "date": "2011-02-23"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "medical_education",
+          "mr": "वैद्यकीय शिक्षण",
+          "en": "Medical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "मुंबई होमियोपेंथी प्रॅक्टीशनर्स अँक्ट १९५९ मध्ये सुधारणा करण्याचा निर्णय",
       "subject_in_index": null,
@@ -388,8 +427,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to amend Bombay Homeopathic Practitioners' Act 1959"
     },
@@ -401,7 +440,13 @@
         "date": "2011-02-23"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "law_judiciary",
+          "mr": "विधि व न्याय",
+          "en": "Law and Judiciary"
+        }
+      ],
       "department_printed": null,
       "subject": "प्रत्येक जिल्ह्यात विधी अधिकाऱ्याची कंत्राटी पध्दतीने नेमणूक",
       "subject_in_index": null,
@@ -433,8 +478,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Appointment of legal officer on contract basis in every district"
     },
@@ -446,7 +491,13 @@
         "date": "2011-02-23"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "industries",
+          "mr": "उद्योग",
+          "en": "Industries"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यातील विशाल प्रकल्प धोरणामध्ये सुधारणा करण्याचा निर्णय",
       "subject_in_index": null,
@@ -475,8 +526,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to amend mega project policy in the state"
     },
@@ -488,9 +539,15 @@
         "date": "2011-02-23"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "industries",
+          "mr": "उद्योग",
+          "en": "Industries"
+        }
+      ],
       "department_printed": null,
-      "subject": "विशाल प्रकल्पांच्या गुंतवणूक / रोजगाराच्या निकषात सुधारणा -",
+      "subject": "विशाल प्रकल्पांच्या गुंतवणूक व रोजगाराच्या निकषात सुधारणा",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -540,10 +597,12 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Revision in investment / employment criteria for mega projects -"
+      "subject_printed": "विशाल प्रकल्पांच्या गुंतवणूक / रोजगाराच्या निकषात सुधारणा -",
+      "subject_en": "Amendment in criteria of investment and employment for mega projects"
     },
     {
       "number": 9,
@@ -553,9 +612,15 @@
         "date": "2011-02-23"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "industries",
+          "mr": "उद्योग",
+          "en": "Industries"
+        }
+      ],
       "department_printed": null,
-      "subject": "औद्योगिक विकास अनुदानाच्या व्याख्येत सुधारणा-",
+      "subject": "विशाल प्रकल्पांसाठी औद्योगिक विकास अनुदानाच्या व्याख्येत सुधारणा",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -607,10 +672,12 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Revision in definition of Industrial Development Grant-"
+      "subject_printed": "औद्योगिक विकास अनुदानाच्या व्याख्येत सुधारणा-",
+      "subject_en": "Amendment in definition of Industrial Development Subsidy for mega projects"
     },
     {
       "number": 10,
@@ -620,7 +687,13 @@
         "date": "2011-02-23"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "higher_technical_education",
+          "mr": "उच्च व तंत्र शिक्षण",
+          "en": "Higher and Technical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "महाराष्ट्र अभियांत्रिकी प्रशासकीय सेवेतील पदांच्या सेवानिवृत्तीच्या वयोमर्यादेत वाढ",
       "subject_in_index": null,
@@ -671,8 +744,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increase in retirement age limit for posts in Maharashtra Engineering Administrative Service"
     }

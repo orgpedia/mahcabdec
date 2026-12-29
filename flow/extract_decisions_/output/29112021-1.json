@@ -291,7 +291,7 @@
         }
       ],
       "department_printed": "सार्वजनिक आरोग्य विभाग",
-      "subject": "कोविडच्या नव्या विषाणुसंदर्भात मंत्रिमंडळाने व्यक्त केली चिंता आंतरराष्ट्रीय व देशांतर्गत हवाई प्रवाशांची अद्ययावत माहिती मिळाल्यास संसर्गाला रोखणे सोपे जाईल -- मुख्यमंत्री उद्धव ठाकरे",
+      "subject": "कोविडच्या नव्या विषाणुसंदर्भात मंत्रिमंडळाने व्यक्त केली चिंता",
       "subject_in_index": "कोविडच्या नव्या विषाणुसंदर्भात मंत्रिमंडळाने व्यक्त केली चिंता आंतरराष्ट्रीय व देशांतर्गत हवाई प्रवाशांची अद्ययावत माहिती मिळाल्यास संसर्गाला रोखणे सोपे जाईल -- मुख्यमंत्री उद्धव ठाकरे",
       "kicker": null,
       "outcome": "unstated",
@@ -325,8 +325,11 @@
         5
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Cabinet expressed concern regarding new Covid virus infection will be easier to contain if updated information of international and domestic air passengers is received -- Chief Minister Uddhav Thackeray"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "कोविडच्या नव्या विषाणुसंदर्भात मंत्रिमंडळाने व्यक्त केली चिंता आंतरराष्ट्रीय व देशांतर्गत हवाई प्रवाशांची अद्ययावत माहिती मिळाल्यास संसर्गाला रोखणे सोपे जाईल -- मुख्यमंत्री उद्धव ठाकरे",
+      "subject_en": "Cabinet expresses concern regarding new strain of Covid"
     }
   ]
 }

@@ -67,9 +67,20 @@
         "date": "2013-02-20"
       },
       "index_serial": 1,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        },
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
-      "subject": "मंत्र्यांचे एक महिन्याचे वेतन दुष्काळग्रस्तांच्या मदतीसाठी दहावी-बारावी परीक्षा लक्षात घेता मार्च अखेरपर्यंत राज्यात रात्री भारनियमन नाही : मंत्रिमंडळाचा निर्णय",
+      "subject": "मंत्र्यांचे एक महिन्याचे वेतन दुष्काळग्रस्तांसाठी व मार्चअखेरपर्यंत रात्री भारनियमन नाही",
       "subject_in_index": "मंत्र्यांचे एक महिन्याचे वेतन दुष्काळग्रस्तांच्या मदतीसाठी दहावी-बारावी परीक्षा लक्षात घेता मार्च अखेरपर्यंत राज्यात रात्री भारनियमन नाही : मंत्रिमंडळाचा निर्णय",
       "kicker": null,
       "outcome": "approved",
@@ -169,10 +180,11 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "no_department",
-        "subject_en_numbers_differ"
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "One month's salary of ministers for aid of drought-affected, no night load shedding in the state till end of March considering class 10 and 12 examinations: Cabinet decision"
+      "subject_printed": "मंत्र्यांचे एक महिन्याचे वेतन दुष्काळग्रस्तांच्या मदतीसाठी दहावी-बारावी परीक्षा लक्षात घेता मार्च अखेरपर्यंत राज्यात रात्री भारनियमन नाही : मंत्रिमंडळाचा निर्णय",
+      "subject_en": "Ministers' one month's salary for drought-affected people and no load shedding at night until the end of March"
     },
     {
       "number": 2,

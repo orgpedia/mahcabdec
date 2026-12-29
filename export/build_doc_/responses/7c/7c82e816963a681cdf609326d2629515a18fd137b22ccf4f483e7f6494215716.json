@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"कोविडच्या नव्या विषाणुसंदर्भात मंत्रिमंडळाने व्यक्त केली चिंता\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2048,"out":50,"thinking":0}}}

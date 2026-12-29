@@ -822,7 +822,13 @@
         "date": "2014-08-28"
       },
       "index_serial": 10,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": "सामान्य प्रशासन / स्वातंत्र्य सैनिक",
       "subject": "स्वातंत्र्यसैनिकांच्या निवृत्तीवेतनात २ हजार रूपयांची वाढ",
       "subject_in_index": "स्वातंत्र्यसैनिकांच्या निवृत्तीवेतनात २ हजार रूपयांची वाढ",
@@ -881,7 +887,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "2 thousand rupees increase in pension of freedom fighters"
     },

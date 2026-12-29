@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"श्री गुरु तेग बहादूर यांच्या ३५० व्या शहीदी शताब्दी समागम कार्यक्रमासाठी ९५ कोटी ३५ लाखांची तरतूद\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2132,"out":63,"thinking":0}}}

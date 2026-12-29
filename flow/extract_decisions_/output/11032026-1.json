@@ -326,7 +326,7 @@
         }
       ],
       "department_printed": "वने विभाग",
-      "subject": "मानव-वन्यजीव संघर्ष रोखण्यासाठी बरिबट्यांच्या व्यवस्थापनाला राज्यस्तरीय परवानगीची तरतूद वन्यजीव संरक्षण अधिनियमात राज्याच्या गरजेनुसार सुधारणा करण्यास मंत्रिमंडळाची मान्यता",
+      "subject": "मानव-वन्यजीव संघर्ष रोखण्यासाठी वन्यजीव संरक्षण अधिनियमात सुधारणा",
       "subject_in_index": "मानव-वन्यजीव संघर्ष रोखण्यासाठी बिबट्यांच्या व्यवस्थापनाला राज्यस्तरीय परवानगीची तरतूद वन्यजीव संरक्षण अधिनियमात राज्याच्या गरजेनुसार सुधारणा करण्यास मंत्रिमंडळाची मान्यता",
       "kicker": null,
       "outcome": "approved",
@@ -378,8 +378,11 @@
         4
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Cabinet approval to amend Wildlife Protection Act as per state's need, providing state-level permission for leopard management to prevent human-wildlife conflict"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "मानव-वन्यजीव संघर्ष रोखण्यासाठी बरिबट्यांच्या व्यवस्थापनाला राज्यस्तरीय परवानगीची तरतूद वन्यजीव संरक्षण अधिनियमात राज्याच्या गरजेनुसार सुधारणा करण्यास मंत्रिमंडळाची मान्यता",
+      "subject_en": "Amendment to Wildlife Protection Act to prevent human-wildlife conflict"
     },
     {
       "number": 5,

@@ -318,7 +318,7 @@
         }
       ],
       "department_printed": "महसूल विभाग",
-      "subject": "विभागीय आयुक्त, जिल्हाधिकारी कार्यालयातील कंत्राटी विधि अधिकाऱ्यांच्या मानधनात वाढ राज्यातील सहा विभागीय आयुक्त कार्यालय आणि जिल्हाधिकारी कार्यालयांतील कंत्राटी विधि अधिकारी यांच्या मानधनात वाढ करण्यास मंत्रिमंडळाच्या बैठकोत मान्यता देण्यात आली. अध्यक्षस्थानी मुख्यमंत्री देवेद्र फड़णवीस होते.",
+      "subject": "विभागीय आयुक्त, जिल्हाधिकारी कार्यालयातील कंत्राटी विधि अधिकाऱ्यांच्या मानधनात वाढ",
       "subject_in_index": "विभागीय आयुक्त, जिल्हाधिकारी कार्यालयातील कंत्राटी बिधि अधिकाऱ्यांच्या मानधनात वाढ",
       "kicker": null,
       "outcome": "approved",
@@ -354,9 +354,11 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred"
       ],
-      "subject_en": "Increase in honorarium of contractual law officers in Divisional Commissioner and District Collector offices; approval granted in Cabinet meeting to increase honorarium of contractual law officers in six Divisional Commissioner offices and District Collector offices in state; Chief Minister Devendra Fadnavis presided"
+      "subject_printed": "विभागीय आयुक्त, जिल्हाधिकारी कार्यालयातील कंत्राटी विधि अधिकाऱ्यांच्या मानधनात वाढ राज्यातील सहा विभागीय आयुक्त कार्यालय आणि जिल्हाधिकारी कार्यालयांतील कंत्राटी विधि अधिकारी यांच्या मानधनात वाढ करण्यास मंत्रिमंडळाच्या बैठकोत मान्यता देण्यात आली. अध्यक्षस्थानी मुख्यमंत्री देवेद्र फड़णवीस होते.",
+      "subject_en": "Increase in honorarium of contractual legal officers in Divisional Commissioner, Collector offices"
     },
     {
       "number": 5,

@@ -66,7 +66,13 @@
         "date": "2011-05-04"
       },
       "index_serial": 9,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "शेती महामंडळाच्या कामगारांना थकोत रक्कम देण्याचा निर्णय",
       "subject_in_index": "शेती महामंडळाच्या कामगारांना थकीत रक्कम देण्याचा निर्णय.",
@@ -105,8 +111,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Decision to pay pending dues to workers of Farming Corporation"
     },
@@ -118,7 +125,13 @@
         "date": "2011-05-04"
       },
       "index_serial": 2,
-      "departments": [],
+      "departments": [
+        {
+          "code": "cooperation",
+          "mr": "सहकार",
+          "en": "Cooperation"
+        }
+      ],
       "department_printed": null,
       "subject": "अतिरिक्त ऊस गाळप करण्यासाठी वाहतूक अनुदान देण्याचा निर्णय",
       "subject_in_index": "गळीत हंगामाम उत्पादन होणा-या अतिरिक्त ऊस गाळप करण्यासाठी देण्यात येणारे वाहतूक अनुदान.",
@@ -180,8 +193,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to provide transport subsidy for crushing surplus sugarcane"
     },
@@ -193,7 +206,13 @@
         "date": "2011-05-04"
       },
       "index_serial": 3,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "रब्बी हंगाम २०२० चा शिल्लक संरक्षित साठा खरीप २०१९ साठी वापरण्यास मंजूरी",
       "subject_in_index": "रब्बी हंगाम २०१० चा शिल्लक संरक्षित साठा खरीप २०११ साठी वापरण्यास मंजूरी.",
@@ -286,8 +305,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to use remaining buffer stock of Rabi season 2020 for Kharif 2019"
     },
@@ -299,7 +318,13 @@
         "date": "2011-05-04"
       },
       "index_serial": 4,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "सर्व महानगरपालिकांत अतिरिक्त आयुक्त पद निर्माण करण्यासंबंधी कायद्यात सुधारणा करण्याचा निर्णय",
       "subject_in_index": "सर्वं महानगरपालिकांत अतिरिक्त आयुक्त पद निर्माण करण्यासंबंधी कायद्यात सुधारणा करण्याचा निर्णय.",
@@ -373,8 +398,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to amend law regarding creation of post of Additional Commissioner in all municipal corporations"
     }

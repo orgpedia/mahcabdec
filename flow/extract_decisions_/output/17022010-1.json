@@ -35,7 +35,13 @@
         "date": "2010-02-17"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "क्रीडांगण आणि पाणी पुरवठा प्रकल्पाच्या उदंचन केंद्रासाठी",
       "subject_in_index": null,
@@ -99,8 +105,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "For playground and pumping station of water supply project"
     },
@@ -112,7 +118,13 @@
         "date": "2010-02-17"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "क्रीडांगण आणि पाणी पुरवठा प्रकल्पाच्या उदंचन केंद्रासाठी आरक्षण फेरबदलास मान्यता",
       "subject_in_index": null,
@@ -173,8 +185,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval for modification of reservation for playground and pumping station of water supply project"
     },
@@ -186,7 +198,13 @@
         "date": "2010-02-17"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": null,
       "subject": "मुंबई मोटार वाहन कर अधिनियमात सुधारणा करण्यास मान्यता",
       "subject_in_index": null,
@@ -259,8 +277,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to amend the Mumbai Motor Vehicles Tax Act"
     },
@@ -272,7 +290,13 @@
         "date": "2010-02-17"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "home",
+          "mr": "गृह",
+          "en": "Home"
+        }
+      ],
       "department_printed": null,
       "subject": "नवीन पोलीस प्रशिक्षण केद्र सुरु करण्यास मान्यता",
       "subject_in_index": null,
@@ -352,8 +376,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to start new Police Training Centre"
     },
@@ -365,7 +389,13 @@
         "date": "2010-02-17"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "forest",
+          "mr": "वने",
+          "en": "Forests"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्य जैवविविधता नियमात सुधारणा",
       "subject_in_index": null,
@@ -409,8 +439,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Amendment to State Biodiversity Rules"
     },
@@ -422,7 +452,13 @@
         "date": "2010-02-17"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "कृषी विद्यापीठांना ६ वा वेतन आयोग लागू",
       "subject_in_index": null,
@@ -479,8 +515,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "6th Pay Commission implemented for agricultural universities"
     },
@@ -492,7 +528,13 @@
         "date": "2010-02-17"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "animal_husbandry",
+          "mr": "पशुसंवर्धन, दुग्धव्यवसाय विकास व मत्स्यव्यवसाय",
+          "en": "Animal Husbandry, Dairy Development and Fisheries"
+        }
+      ],
       "department_printed": null,
       "subject": "पुण्यश्लोक अहिल्यादेवी महाराष्ट्र मेढी व शेळी विकास महामंडळाला ५ वा वेतन आयोग लागू",
       "subject_in_index": null,
@@ -550,8 +592,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "5th Pay Commission implemented for Punyashlok Ahilyadevi Maharashtra Sheep and Goat Development Corporation"
     }

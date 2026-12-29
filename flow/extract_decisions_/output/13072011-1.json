@@ -40,7 +40,13 @@
         "date": "2011-07-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "cooperation",
+          "mr": "सहकार",
+          "en": "Cooperation"
+        }
+      ],
       "department_printed": null,
       "subject": "दोन साखर कारखान्यांमधील हवाई अंतर १५ कि.मी. ऐवजी २५ कि. मी. करण्याचा निर्णय",
       "subject_in_index": null,
@@ -87,8 +93,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to make aerial distance between two sugar factories 25 km instead of 15 km"
     },
@@ -100,7 +106,13 @@
         "date": "2011-07-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "food_civil_supplies",
+          "mr": "अन्न व नागरी पुरवठा",
+          "en": "Food and Civil Supplies"
+        }
+      ],
       "department_printed": null,
       "subject": "सवलतीच्या दराने पामतेल वितरित करण्याचा निर्णय",
       "subject_in_index": null,
@@ -184,8 +196,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to distribute palm oil at concessional rate"
     },
@@ -197,7 +209,13 @@
         "date": "2011-07-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "employment_guarantee",
+          "mr": "रोजगार हमी योजना",
+          "en": "Employment Guarantee Scheme"
+        }
+      ],
       "department_printed": null,
       "subject": "महाराष्ट्र ग्रामीण रोजगार हमी योजनेच्या नावात बदल",
       "subject_in_index": null,
@@ -252,8 +270,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Change in name of Maharashtra Rural Employment Guarantee Scheme"
     },
@@ -265,7 +283,13 @@
         "date": "2011-07-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यात सरासरी ३६०.७ मि.मीटर पाऊस आतापर्यंत ४७.७५ लाख हेक्टर क्षेत्रात पेरणी",
       "subject_in_index": null,
@@ -398,8 +422,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Average 360.7 mm rainfall in the state Sowing in 47.75 lakh hectare area so far"
     },
@@ -411,7 +435,13 @@
         "date": "2011-07-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_resources",
+          "mr": "जलसंपदा",
+          "en": "Water Resources"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यात चालूवर्षी विक्रमी म्हणजेच आतापर्यंत १९,२०९ द. ल. घ. मी. पाणी साठा",
       "subject_in_index": null,
@@ -451,8 +481,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Record water storage of 19,209 million cubic metres so far in the state this year"
     }

@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "मंत्रालयीन नियंत्रण कक्षासाठी ७ कायम स्वरुपी पदे",
       "subject_in_index": null,
@@ -94,8 +100,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "7 permanent posts for Mantralaya Control Room"
     },
@@ -107,7 +113,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
       "subject": "कृषी पंपांच्या देयकातील इंधन आकारापोटी ९५१८ कोटी रुपये महावितरणाला देणार",
       "subject_in_index": null,
@@ -165,8 +177,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Rs 9518 crore to be given to MSEDCL towards fuel surcharge in agricultural pump bills"
     },
@@ -178,7 +190,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_resources",
+          "mr": "जलसंपदा",
+          "en": "Water Resources"
+        }
+      ],
       "department_printed": null,
       "subject": "तिलारी जलविद्युत प्रकल्पाच्या दुसऱ्या टप्प्यातील कामांना मंजुरी",
       "subject_in_index": null,
@@ -214,8 +232,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to works of the second phase of Tillari Hydroelectric Project"
     },
@@ -227,7 +245,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यात सरासरीच्या १२९ टक्के पाऊस; खरीप पिकांची वाढ समाधानकारक",
       "subject_in_index": null,
@@ -295,8 +319,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "129 percent of average rainfall in the state; growth of kharif crops satisfactory"
     },
@@ -308,7 +332,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यात १३५ लाख हेक्टर क्षेत्रात पेरणी",
       "subject_in_index": null,
@@ -535,8 +565,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Sowing on 135 lakh hectare area in the state"
     },
@@ -548,7 +578,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "नगरपालिका अधिनियमातील दंडाच्या रकमेमध्ये सुधारणा",
       "subject_in_index": null,
@@ -595,8 +631,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Revision in penalty amount in the Municipalities Act"
     },
@@ -608,7 +644,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "तेजस्विनी सावंत हिचे मंत्रिमंडळ बैठकोत अभिनंदन",
       "subject_in_index": null,
@@ -658,8 +700,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Tejaswini Sawant congratulated in cabinet meeting"
     }

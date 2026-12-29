@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"महाराष्ट्र ग्रामीण पेय जल धोरण २०२६ जाहीर\"\n    },\n    {\n      \"id\": 2,\n      \"subject\": \"महाराष्ट्र स्वयंचलित (मानवरहित) प्रणाली धोरण-२०२६ जाहीर\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2611,"out":84,"thinking":0}}}

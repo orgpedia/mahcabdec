@@ -40,7 +40,13 @@
         "date": "2012-06-18"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "९ ]राज्य मंत्रिमंडळाचे निर्णय, दि. ६ ६जून २०१२ | राज्य मंत्रिमंडळाचे निर्णय, दि. जून २०३२ ``",
       "subject_in_index": null,
@@ -59,9 +65,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "no_text",
         "read_by_ocr",
+        "department_inferred",
         "subject_en_numbers_differ"
       ],
       "subject_en": "State Cabinet Decisions, 6 June 2012"
@@ -242,7 +248,7 @@
         }
       ],
       "department_printed": "आदिवासी विकास",
-      "subject": "सोलापूर, कळमनुरी, पुसद, भंडारा, धुळे या ठिकाणी आदिवासी विकास प्रकल्प निर्माण करण्याचा निर्णय निर्णय :-",
+      "subject": "सोलापूर, कळमनुरी, पुसद, भंडारा, धुळे येथे आदिवासी विकास प्रकल्प निर्माण करणार",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -376,9 +382,11 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred"
       ],
-      "subject_en": "Decision to establish Tribal Development Projects at Solapur, Kalamnuri, Pusad, Bhandara, Dhule"
+      "subject_printed": "सोलापूर, कळमनुरी, पुसद, भंडारा, धुळे या ठिकाणी आदिवासी विकास प्रकल्प निर्माण करण्याचा निर्णय निर्णय :-",
+      "subject_en": "Tribal development projects to be created at Solapur, Kalamnuri, Pusad, Bhandara, Dhule"
     },
     {
       "number": 4,
@@ -396,7 +404,7 @@
         }
       ],
       "department_printed": "सामान्य प्रशासन विभाग",
-      "subject": "उप सचिवांची श्रेणीवाढ सह सचिव करण्यास मान्यता निर्णय :-",
+      "subject": "उप सचिवांची श्रेणीवाढ करून सह सचिव करण्यास मान्यता",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -434,9 +442,11 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred"
       ],
-      "subject_en": "Approval to upgrade Deputy Secretaries to Joint Secretary"
+      "subject_printed": "उप सचिवांची श्रेणीवाढ सह सचिव करण्यास मान्यता निर्णय :-",
+      "subject_en": "Approval to upgrade Deputy Secretaries to Joint Secretaries"
     }
   ]
 }

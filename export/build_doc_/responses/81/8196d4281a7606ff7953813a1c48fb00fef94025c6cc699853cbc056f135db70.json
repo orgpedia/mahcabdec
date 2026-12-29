@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"विलासराव देशमुख व प्रभाकर कुंटे यांना मंत्रिमंडळाची श्रद्धांजली\",\n      \"sure\": true\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2099,"out":57,"thinking":0}}}

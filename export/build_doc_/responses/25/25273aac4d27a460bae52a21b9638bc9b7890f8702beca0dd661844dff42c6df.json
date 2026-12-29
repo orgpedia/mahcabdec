@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\"decisions\": [{\"id\": 1, \"subject\": \"\", \"sure\": true}]}","model_version":"gemini-3.8-flash","tokens":{"in":2057,"out":19,"thinking":0}}}

@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "नगर रचना योजना तयार करण्याबाबत प्रादेशिक व नगर रचना अधिनियमात बदल",
       "subject_in_index": null,
@@ -135,8 +141,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Amendment to Regional and Town Planning Act regarding preparation of town planning schemes"
     },
@@ -148,7 +154,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "women_child",
+          "mr": "महिला व बालविकास",
+          "en": "Women and Child Development"
+        }
+      ],
       "department_printed": null,
       "subject": "इंदिरा गांधी मातृत्व सहयोग योजना दोन जिल्ह्यात प्रायोगिक तत्वावर राबविणार",
       "subject_in_index": null,
@@ -241,8 +253,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Indira Gandhi Matritva Sahyog Yojana to be implemented on pilot basis in two districts"
     },
@@ -254,7 +266,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "women_child",
+          "mr": "महिला व बालविकास",
+          "en": "Women and Child Development"
+        }
+      ],
       "department_printed": null,
       "subject": "एकात्मिक बालविकास सेवा योजनेअंतर्गत पूरक पोषण आहाराच्या दरात वाढ",
       "subject_in_index": null,
@@ -372,8 +390,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increase in rates of supplementary nutrition under Integrated Child Development Services scheme"
     },
@@ -385,7 +403,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यात आतापर्यंत १२.३३ लाख हेक्टर क्षेत्रात पेरणी",
       "subject_in_index": null,
@@ -470,8 +494,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Sowing in 12.33 lakh hectares area in the state so far"
     },
@@ -483,7 +507,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "finance",
+          "mr": "वित्त",
+          "en": "Finance"
+        }
+      ],
       "department_printed": null,
       "subject": "डिझेल आणि केरोसिनवरील कर २ टक्क्यांनी कमी करण्याचा निर्णय",
       "subject_in_index": null,
@@ -576,8 +606,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to reduce tax on diesel and kerosene by 2 percent"
     },
@@ -589,7 +619,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "home",
+          "mr": "गृह",
+          "en": "Home"
+        }
+      ],
       "department_printed": null,
       "subject": "पत्रकारांवरील हल्ल्यांसंदर्भात मंत्रिमंडळ समिती स्थापन",
       "subject_in_index": null,
@@ -636,8 +672,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Cabinet committee constituted regarding attacks on journalists"
     }

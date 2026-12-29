@@ -209,7 +209,7 @@
         }
       ],
       "department_printed": "महसूल विभाग",
-      "subject": "राज्याच्या नागरी भागातील, प्रादेशिक योजनांमधील बिगर शेती वापर क्षेत्रांतील जमिनींसाठी आता तुकडे बंदी कायदा रदद हजारो नागरिकांना दिलासा, ४९ लाख जमिनींच्या तुकड्यांचे व्यवहार नियमित होणार",
+      "subject": "नागरी भागातील, प्रादेशिक योजनांमधील बिगर शेती वापर क्षेत्रांतील जमिनींसाठी तुकडे बंदी कायदा रद्द",
       "subject_in_index": "राज्याच्या नागरी भागातील, प्रादेशिक योजनांमधील बिगर शेती वापर क्षेत्रांतील जमिनींसाठी आता तुकडे बंदी कायदा रद्द; हजारो नागरिकांना दिलासा, तुकडेबंदी कायद्याच्या विरुध्द झालेल्या ४९ लाख जमिनींच्या तुकड्यांचे व्यवहार नियमित म्हणून मान्यता",
       "kicker": null,
       "outcome": "approved",
@@ -275,8 +275,11 @@
         2
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Fragmentation Act now repealed for lands in non-agricultural use zones in urban areas and regional plans of the State, relief to thousands of citizens, transactions of 49 lakh land fragments to be regularised"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "राज्याच्या नागरी भागातील, प्रादेशिक योजनांमधील बिगर शेती वापर क्षेत्रांतील जमिनींसाठी आता तुकडे बंदी कायदा रदद हजारो नागरिकांना दिलासा, ४९ लाख जमिनींच्या तुकड्यांचे व्यवहार नियमित होणार",
+      "subject_en": "Fragmentation Act repealed for lands in non-agricultural use zones in urban areas and regional plans"
     },
     {
       "number": 2,
@@ -294,7 +297,7 @@
         }
       ],
       "department_printed": "उद्योग विभाग",
-      "subject": "महाराष्ट्र राज्याचे रत्ने व आभूषणे धोरण - २०२५ जाहीर राज्याच्या गुंतवणूक, ओद्योगिक क्षेत्रासाठी झळाळी एक लाख कोटी रुपयांची गुंतवणूक, पाच लाख नवीन रोजगार निर्मितीचे उद्दिष्ट्ये",
+      "subject": "महाराष्ट्र राज्याचे रत्ने व आभूषणे धोरण - २०२५ जाहीर",
       "subject_in_index": "महाराष्ट्र राज्याचे रत्ने व आभूषणे धोरण – २०२५ जाहीर; राज्याच्या गुंतवणूक, औद्योगिक क्षेत्रासाठी झळाळी एक लाख कोटीं रुपयांची गुंतवणूक, पाच लाख नवीन रोजगार निर्मितीचे उद्दीष्ट",
       "kicker": null,
       "outcome": "approved",
@@ -361,8 +364,11 @@
         3
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Maharashtra State Gems and Jewellery Policy - 2025 announced, glitter for State's investment and industrial sector, target of one lakh crore rupees investment and creation of five lakh new jobs"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "महाराष्ट्र राज्याचे रत्ने व आभूषणे धोरण - २०२५ जाहीर राज्याच्या गुंतवणूक, ओद्योगिक क्षेत्रासाठी झळाळी एक लाख कोटी रुपयांची गुंतवणूक, पाच लाख नवीन रोजगार निर्मितीचे उद्दिष्ट्ये",
+      "subject_en": "Maharashtra State Gems and Jewellery Policy - 2025 announced"
     },
     {
       "number": 3,

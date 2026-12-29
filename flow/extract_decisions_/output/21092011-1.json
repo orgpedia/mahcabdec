@@ -419,7 +419,7 @@
         }
       ],
       "department_printed": "नगर विकास विभाग",
-      "subject": "मुंबई प्रांतिक महानगरपालिका अधिनियम १९४९ चे नाव ` महाराष्ट्र महानगरपालिका अधिनियम ९९४९ असे सुधारीत करून हा अधिनियम मुंबई वगळता राज्यातील सर्व महानगरपालिकांना लागू करण्याचा निर्णय",
+      "subject": "मुंबई वगळता राज्यातील सर्व महानगरपालिकांना महाराष्ट्र महानगरपालिका अधिनियम लागू करण्याचा निर्णय",
       "subject_in_index": "मुंबई प्रांतिक महानगरपालिका अधिनियम १९४९ चे नाव महाराष्ट्र महानगरपालिका अधिनियम १९४९ असे सुधारीत करून हा अधिनियम मुंबई वगळता राज्यातील सर्व महानगरपालिकांना लागू करण्याचा निर्णय.",
       "kicker": null,
       "outcome": "approved",
@@ -559,9 +559,10 @@
       "text_from": "ocr",
       "flags": [
         "read_by_ocr",
-        "subject_en_numbers_differ"
+        "subject_inferred"
       ],
-      "subject_en": "Decision to amend the name of the Bombay Provincial Municipal Corporations Act, 1949 to `Maharashtra Municipal Corporations Act, 1949' and apply this Act to all Municipal Corporations in the State except Mumbai"
+      "subject_printed": "मुंबई प्रांतिक महानगरपालिका अधिनियम १९४९ चे नाव ` महाराष्ट्र महानगरपालिका अधिनियम ९९४९ असे सुधारीत करून हा अधिनियम मुंबई वगळता राज्यातील सर्व महानगरपालिकांना लागू करण्याचा निर्णय",
+      "subject_en": "Decision to apply the Maharashtra Municipal Corporations Act to all municipal corporations in the state except Mumbai"
     },
     {
       "number": 6,

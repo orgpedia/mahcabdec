@@ -319,7 +319,13 @@
         "date": "2022-10-20"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "planning",
+          "mr": "नियोजन",
+          "en": "Planning"
+        }
+      ],
       "department_printed": null,
       "subject": "देशात प्रादेशिक मित्र संकल्पना प्रत्यक्षात आणणारे महाराष्ट्र पहिले",
       "subject_in_index": null,
@@ -391,8 +397,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Maharashtra first in the country to bring regional MITRA concept into reality"
     },
@@ -810,9 +816,15 @@
         "date": "2022-10-20"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "public_health",
+          "mr": "सार्वजनिक आरोग्य",
+          "en": "Public Health"
+        }
+      ],
       "department_printed": null,
-      "subject": "आरोग्य तपासणीला वेग येणार",
+      "subject": "‘माता सुरक्षित तर घर सुरक्षित’ मोहिमेत औषधे व वाहतुकीसाठी प्रति जिल्हा २ कोटी",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -861,10 +873,12 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Health check-ups will gain momentum"
+      "subject_printed": "आरोग्य तपासणीला वेग येणार",
+      "subject_en": "2 crore per district for medicines and transportation under 'Mata Surakshit Tar Ghar Surakshit' campaign"
     },
     {
       "number": 13,
@@ -1162,7 +1176,13 @@
         "date": "2022-10-20"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "सध्याच्या पावसाचे पंचनामे युद्धपातळीवर पूर्ण करा राज्य मंत्रिमंडळ बैठकीत मुख्यमंत्री, उपमुख्यमंत्रयांनी दिले निर्देश",
       "subject_in_index": null,
@@ -1196,8 +1216,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Complete panchnamas of current rains on a war footing; Chief Minister and Deputy Chief Minister give instructions in State Cabinet meeting"
     },
@@ -1209,7 +1229,13 @@
         "date": "2022-10-20"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "sports",
+          "mr": "क्रीडा",
+          "en": "Sports"
+        }
+      ],
       "department_printed": null,
       "subject": "जागतिक नेमबाज स्पर्धेत सुवर्णपदक मिळविणाऱ्या रुद्रांक्ष पाटील यांना २ कोटी रुपये राज्य मंत्रिमंडळाने केले अभिनंदन",
       "subject_in_index": null,
@@ -1253,8 +1279,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "2 crore rupees to Rudrankksh Patil for winning gold medal in World Shooting Championship; State Cabinet congratulates him"
     }

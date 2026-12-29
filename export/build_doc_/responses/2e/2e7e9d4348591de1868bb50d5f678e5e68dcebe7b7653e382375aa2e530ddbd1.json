@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"पाच लाख रुपयांहून अधिक खर्चाच्या दुर्धर ९ आजारांवरील उपचारांसाठी रुग्णांना निधी मिळणार\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2053,"out":58,"thinking":0}}}

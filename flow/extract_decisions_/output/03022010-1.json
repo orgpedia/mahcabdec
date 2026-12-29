@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "labour",
+          "mr": "कामगार",
+          "en": "Labour"
+        }
+      ],
       "department_printed": null,
       "subject": "संघटित व असंघटित कामगारांना धनादेश किवा बँकेद्वारे रक्कम देण्यात येणार",
       "subject_in_index": null,
@@ -92,8 +98,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Organized and unorganized workers to be paid amount by cheque or through bank"
     },
@@ -105,7 +111,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "भाईंदर येथील शासकीय जमीन दाऊदी बोहरा समाजाच्या दफनभूमीस देण्यास मान्यता",
       "subject_in_index": null,
@@ -141,8 +153,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to grant government land at Bhayandar for burial ground of Dawoodi Bohra community"
     },
@@ -154,7 +166,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "मागास विभागातील रिक्त पदे भरण्यासाठी नियमावली",
       "subject_in_index": null,
@@ -187,8 +205,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Rules for filling vacant posts in backward regions"
     },
@@ -200,7 +218,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "नियुक्तीसाठी राज्यामध्ये ६ महसुली विभागांनुसार १) नागपूर २)अमरावती ३)औरंगाबाद ४)कोकण ५) नाशिक व ६) पुणे असे ६ विभागीय संवर्ग निर्माण करण्यात यावेत. या",
       "subject_in_index": null,
@@ -266,8 +290,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "6 divisional cadres to be created in the state according to 6 revenue divisions: 1) Nagpur 2) Amravati 3) Aurangabad 4) Konkan 5) Nashik and 6) Pune for appointment"
     },
@@ -279,7 +303,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "मौजे पाचगणी (खालची) गावातील ७ घरांचे खास बाब म्हणून पुनर्वसन",
       "subject_in_index": null,
@@ -358,8 +388,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Rehabilitation of 7 houses in Mauje Panchgani (Khalchi) village as a special case"
     }

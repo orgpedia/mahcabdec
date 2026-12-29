@@ -225,7 +225,13 @@
         "date": "2022-11-02"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "women_child",
+          "mr": "महिला व बालविकास",
+          "en": "Women and Child Development"
+        }
+      ],
       "department_printed": null,
       "subject": "कुपोषणाचे प्रमाण कमी करण्यासाठी ठोस उपाययोजना",
       "subject_in_index": null,
@@ -269,8 +275,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Concrete measures to reduce prevalence of malnutrition"
     },
@@ -282,7 +288,13 @@
         "date": "2022-11-02"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "ऑक्टोबरमध्ये झालेल्या पावसामुळे नुकसान झालेल्या शेतकऱ्यांना मदत करणार",
       "subject_in_index": null,
@@ -303,9 +315,9 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
         "no_text",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Assistance will be provided to farmers affected by rains in October"
     },
@@ -317,7 +329,13 @@
         "date": "2022-11-02"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "पंचनामे वेगाने पूर्ण करण्याचे मुख्यमंत्रयांचे निर्देश",
       "subject_in_index": null,
@@ -379,8 +397,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Chief Minister's directive to complete panchnamas expeditiously"
     }

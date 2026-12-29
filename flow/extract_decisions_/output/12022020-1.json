@@ -298,7 +298,7 @@
         }
       ],
       "department_printed": "इतर मागासवर्ग विभागाचे नाव आता बहुजन कल्याण विभाग",
-      "subject": "इतर मागासवर्ग, सामाजिक व शैक्षणिक मागासप्रवर्ग, विमुक्त जाती, भटक्या जमाती आणि विशेष मागास प्रवर्ग कल्याण विभाग या विभागाचे नाव आता बहुजन कल्याण विभाग असे करण्यास आज झालेल्या मंत्रिमंडळ बैठकीत मान्यता देण्यात आली.",
+      "subject": "इतर मागासवर्ग विभागाचे नाव आता बहुजन कल्याण विभाग करण्यास मान्यता",
       "subject_in_index": "इतर मागासवर्ग विभागाचे नाव आता बहुजन कल्याण विभाग",
       "kicker": null,
       "outcome": "approved",
@@ -320,8 +320,11 @@
         4
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Approval in cabinet meeting today to rename Other Backward Classes, Socially and Educationally Backward Classes, Vimukta Jatis, Nomadic Tribes and Special Backward Category Welfare Department as Bahujan Welfare Department"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "इतर मागासवर्ग, सामाजिक व शैक्षणिक मागासप्रवर्ग, विमुक्त जाती, भटक्या जमाती आणि विशेष मागास प्रवर्ग कल्याण विभाग या विभागाचे नाव आता बहुजन कल्याण विभाग असे करण्यास आज झालेल्या मंत्रिमंडळ बैठकीत मान्यता देण्यात आली.",
+      "subject_en": "Approval to rename the Other Backward Classes Department as Bahujan Kalyan Department now"
     }
   ]
 }

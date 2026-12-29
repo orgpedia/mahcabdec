@@ -40,7 +40,13 @@
         "date": "2011-09-28"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "कोतवालांचे मानधन २ हजारावरुन ५ हजार रुपये",
       "subject_in_index": null,
@@ -110,8 +116,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Honorarium of Kotwals increased from 2 thousand to 5 thousand rupees"
     },
@@ -123,7 +129,13 @@
         "date": "2011-09-28"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "labour",
+          "mr": "कामगार",
+          "en": "Labour"
+        }
+      ],
       "department_printed": null,
       "subject": "पुणे आणि औरंगाबाद येथील कामगार न्यायालयासाठी नवीन पदे निर्माण करण्यास मान्यता",
       "subject_in_index": null,
@@ -175,8 +187,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to create new posts for Labour Courts at Pune and Aurangabad"
     },
@@ -188,7 +200,13 @@
         "date": "2011-09-28"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "law_judiciary",
+          "mr": "विधि व न्याय",
+          "en": "Law and Judiciary"
+        }
+      ],
       "department_printed": null,
       "subject": "सोलापूर जिल्हयाच्या महापालिका क्षेत्रासाठी कौटुंबिक न्यायालय स्थापन करण्याचा निर्णय",
       "subject_in_index": null,
@@ -268,8 +286,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to establish a Family Court for the Municipal Corporation area of Solapur district"
     },
@@ -281,7 +299,13 @@
         "date": "2011-09-28"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "home",
+          "mr": "गृह",
+          "en": "Home"
+        }
+      ],
       "department_printed": null,
       "subject": "पोलीस पाटलांच्या मानधनात आणि प्रवास भत्त्यात वाढ करण्याचा निर्णय",
       "subject_in_index": null,
@@ -373,8 +397,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to increase honorarium and travel allowance of Police Patils"
     },
@@ -386,7 +410,13 @@
         "date": "2011-09-28"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "पुणे आणि नाशिक विभागातील १६ तालुक्यांतील ९९९ गावे `टंचाईसदृशः जाहीर",
       "subject_in_index": null,
@@ -470,8 +500,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "999 villages in 16 talukas of Pune and Nashik divisions declared 'scarcity-like'"
     }

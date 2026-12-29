@@ -916,7 +916,7 @@
         }
       ],
       "department_printed": "नगरविकास विभाग",
-      "subject": "\"नवीन नागपूर' अंतर्गत आंतरराष्ट्रीय व्यापार व वित्तीय केंद्र (आयबीएफसी) उभारणार गोधणी, लाडगांव येथील ६९२ हेक्टरवर उभारणी, साडे सहा हजार कोटीच्या कर्जास मान्यता",
+      "subject": "‘नवीन नागपूर’ अंतर्गत आंतरराष्ट्रीय व्यापार व वित्तीय केंद्र (आयबीएफसी) उभारणार",
       "subject_in_index": "‘नवीन नागपूर’ अंतर्गत आंतरराष्ट्रीय व्यापार व वित्तीय केंद्र (आयबीएफसी) उभारणार गोधणी, लाडगांव येथील ६९२ हेक्टरवर उभारणी, साडे सहा हजार कोटींच्या कर्जास मान्यता",
       "kicker": null,
       "outcome": "approved",
@@ -977,8 +977,11 @@
         8
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "International Business and Finance Centre (IBFC) to be set up under 'New Nagpur', development on 692 hectares at Godhani and Ladgaon, approval for loan of six and a half thousand crore"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "\"नवीन नागपूर' अंतर्गत आंतरराष्ट्रीय व्यापार व वित्तीय केंद्र (आयबीएफसी) उभारणार गोधणी, लाडगांव येथील ६९२ हेक्टरवर उभारणी, साडे सहा हजार कोटीच्या कर्जास मान्यता",
+      "subject_en": "International Business and Finance Centre (IBFC) to be set up under 'New Nagpur'"
     },
     {
       "number": 13,

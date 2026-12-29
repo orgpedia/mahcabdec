@@ -569,9 +569,15 @@
         "date": "2012-10-09"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "information_technology",
+          "mr": "माहिती तंत्रज्ञान",
+          "en": "Information Technology"
+        }
+      ],
       "department_printed": null,
-      "subject": "आधार नोंदणी कार्यक्रमात महाराष्ट्र राज्य देशात प्रथम आतापर्यंत ४ कोटी आधार क्रमांकासाठी नोंदणी : मुख्यमंत्री ४ कोटी आधार क्रमांकासाठी नोंदणी :",
+      "subject": "आधार नोंदणी कार्यक्रमात महाराष्ट्र राज्य देशात प्रथम",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "unstated",
@@ -626,11 +632,12 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "no_department",
         "not_in_index",
-        "subject_en_numbers_differ"
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Maharashtra state first in country in Aadhaar registration programme; 4 crore Aadhaar numbers registered so far: Chief Minister"
+      "subject_printed": "आधार नोंदणी कार्यक्रमात महाराष्ट्र राज्य देशात प्रथम आतापर्यंत ४ कोटी आधार क्रमांकासाठी नोंदणी : मुख्यमंत्री ४ कोटी आधार क्रमांकासाठी नोंदणी :",
+      "subject_en": "Maharashtra state first in the country in Aadhaar registration programme"
     }
   ]
 }

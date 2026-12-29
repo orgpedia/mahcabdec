@@ -150,7 +150,13 @@
         "date": "2020-08-12"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "housing",
+          "mr": "गृहनिर्माण",
+          "en": "Housing"
+        }
+      ],
       "department_printed": null,
       "subject": "मुख्यमंत्रयांच्या मान्यतेने महत्त्वाच्या निर्णयावर शिक्कामोर्तब",
       "subject_in_index": null,
@@ -197,8 +203,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Important decisions approved with Chief Minister's concurrence"
     },

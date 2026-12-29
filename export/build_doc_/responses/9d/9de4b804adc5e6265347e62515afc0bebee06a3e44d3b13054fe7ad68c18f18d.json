@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"कोरोना उपाययोजनांवर मंत्रिमंडळ बैठकीत चर्चा\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2079,"out":46,"thinking":0}}}

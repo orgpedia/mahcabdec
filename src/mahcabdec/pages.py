@@ -175,6 +175,8 @@ def page(name: str, d: dict[str, Any], record: dict[str, Any], main: str, first:
   me = f"{SITE}/{name}.html"
   title, en = d["subject"] or d["subject_in_index"] or KIND, d.get("subject_en") or ""
   depts = [x["mr"] + (" विभाग" if "विभाग" not in x["mr"] else "") for x in d["departments"]]
+  by_us = {"subject": "subject_inferred" in d["flags"], "departments": "department_inferred" in d["flags"]}
+  note = " <small>(संगणकाने सुचवलेला)</small>"  # not in the print: a model's (steps.py, cabinet_fill)
   date = d["meeting"]["date"] or record["date"] or ""
   dated = f"{date[8:10]}-{date[5:7]}-{date[:4]}" if date else ""
   number = d["meeting"]["number"]
@@ -209,13 +211,14 @@ def page(name: str, d: dict[str, Any], record: dict[str, Any], main: str, first:
               "<meta itemprop=encodingFormat content=application/pdf>"
               f"<link itemprop=legislationLegalValue href={s}OfficialLegalValue></span>" if pdf else "")
            + "".join(f"<span itemprop=legislationResponsible itemscope itemtype={s}GovernmentOrganization>"
-                     f"<meta itemprop=name content={attr(x)}></span>" for x in depts))
+                     f"<meta itemprop=name content={attr(x)}></span>" for x in depts if not by_us["departments"]))
   top = (f'<header id=o><nav id=bc aria-label="{KIND}"><a href="{SEARCH}" translate=no>महाशोध</a>'
          f'<a href="{LISTING}" rel=noopener>{KIND}</a></nav><h1 itemprop=name>{text(title)}</h1>{facts}'
          f"<button id=fb type=button aria-controls=f aria-expanded=false>माहिती ▾</button>{link('', 'PDF ↗')}</header>")
   rows = [("दिनांक", f"<time datetime={date}>{dated}</time>" if date else ""),
+          ("विषय", text(title) + note if by_us["subject"] else ""),
           ("विषय (इंग्रजी)", f"<span lang=en itemprop=alternateName>{text(en)}</span>" if en else ""),
-          ("विभाग", "<br>".join(map(text, depts))),
+          ("विभाग", "<br>".join(map(text, depts)) + (note if by_us["departments"] else "")),
           ("मंत्रिमंडळ बैठक क्र.", str(number) if number else ""),
           ("प्रकार", f"<span class=k>{KIND}</span>"),
           ("मूळ PDF मधील पाने", str(d["pages"][0]) if d["pages"][0] == d["pages"][1] else f"{d['pages'][0]}–{d['pages'][1]}"),

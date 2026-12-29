@@ -40,9 +40,15 @@
         "date": "2011-09-14"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "information_technology",
+          "mr": "माहिती तंत्रज्ञान",
+          "en": "Information Technology"
+        }
+      ],
       "department_printed": null,
-      "subject": "ई-प्रशासन धोरणास मान्यता",
+      "subject": "राज्याच्या ई-प्रशासन धोरण-२०११ ला मान्यता",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -113,10 +119,12 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Approval to e-governance policy"
+      "subject_printed": "ई-प्रशासन धोरणास मान्यता",
+      "subject_en": "Approval to the State's e-Governance Policy-2011"
     },
     {
       "number": 2,
@@ -126,7 +134,13 @@
         "date": "2011-09-14"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "industries",
+          "mr": "उद्योग",
+          "en": "Industries"
+        }
+      ],
       "department_printed": null,
       "subject": "मिहान व अन्य विशेष आर्थिक क्षेत्रांच्या विकासकांना तसेच घटकांना आर्थिक सवलती",
       "subject_in_index": null,
@@ -219,8 +233,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Financial concessions to developers as well as units of MIHAN and other Special Economic Zones"
     },
@@ -232,7 +246,13 @@
         "date": "2011-09-14"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "higher_technical_education",
+          "mr": "उच्च व तंत्र शिक्षण",
+          "en": "Higher and Technical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "टिळक महाराष्ट्र विद्यापीठातील शिक्षकीय पदांना सहावा वेतन आयोग लागू",
       "subject_in_index": null,
@@ -308,8 +328,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Sixth Pay Commission applicable to teaching posts in Tilak Maharashtra Vidyapeeth"
     },
@@ -321,7 +341,13 @@
         "date": "2011-09-14"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "school_education",
+          "mr": "शालेय शिक्षण",
+          "en": "School Education"
+        }
+      ],
       "department_printed": null,
       "subject": "मोफत आणि सक्तीच्या शिक्षणाचा अधिकार नियमावली करण्याचा निर्णय",
       "subject_in_index": null,
@@ -376,8 +402,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to frame rules for Right to Free and Compulsory Education"
     },
@@ -389,7 +415,13 @@
         "date": "2011-09-14"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "sports",
+          "mr": "क्रीडा",
+          "en": "Sports"
+        }
+      ],
       "department_printed": null,
       "subject": "युवराज वाल्मिकीला दहा लाख रूपयांचे पारितोषिक",
       "subject_in_index": null,
@@ -439,8 +471,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Cash award of Rs ten lakh to Yuvraj Walmiki"
     }

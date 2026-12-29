@@ -40,7 +40,13 @@
         "date": "2019-05-02"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "उपाययोजनांना गती देण्याचा मंत्रिमंडळाचा निर्णय",
       "subject_in_index": null,
@@ -61,8 +67,9 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "no_text"
+        "no_text",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Cabinet decision to expedite measures"
     },
@@ -74,7 +81,13 @@
         "date": "2019-05-02"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "दुष्काळाचा जिल्हास्तरावर आढावा घेतला जाणार",
       "subject_in_index": null,
@@ -160,7 +173,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Drought to be reviewed at district level"
     }

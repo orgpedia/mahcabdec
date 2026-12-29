@@ -514,7 +514,13 @@
         "date": "2016-06-28"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यातील पाऊस-पाणी परिस्थिती",
       "subject_in_index": null,
@@ -700,8 +706,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Rainfall and water situation in the state"
     }

@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "महानगरपालिकांच्या कामकाजात गतिमानता आणण्यासाठी विविध सुधारणा करण्याचा निर्णय",
       "subject_in_index": null,
@@ -245,8 +251,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to make various reforms to bring dynamism to functioning of municipal corporations"
     },
@@ -258,7 +264,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "महानगरपालिकांच्या कामकाजात शिस्त आणण्यासाठी अधिनियमात सुधारणा",
       "subject_in_index": null,
@@ -345,8 +357,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Amendment in Act to bring discipline to functioning of municipal corporations"
     }

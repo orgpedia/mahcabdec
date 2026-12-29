@@ -501,7 +501,13 @@
         "date": "2012-11-07"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यातील पिक परिस्थिती समाधानकारक",
       "subject_in_index": null,
@@ -551,8 +557,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Crop situation in the state satisfactory"
     },
@@ -564,7 +570,13 @@
         "date": "2012-11-07"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "food_civil_supplies",
+          "mr": "अन्न व नागरी पुरवठा",
+          "en": "Food and Civil Supplies"
+        }
+      ],
       "department_printed": null,
       "subject": "एक लाखापर्यंत उत्पन्न असलेल्यांना चालु वर्षात जास्तीत जास्त जादा तीन सिलिंडर अनुदानित दरात",
       "subject_in_index": null,
@@ -616,8 +628,8 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Maximum of three additional cylinders at subsidized rates during current year for those with income up to one lakh"
     }

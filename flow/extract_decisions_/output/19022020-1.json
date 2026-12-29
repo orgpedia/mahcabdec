@@ -186,9 +186,15 @@
         "date": "2020-02-19"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "finance",
+          "mr": "वित्त",
+          "en": "Finance"
+        }
+      ],
       "department_printed": null,
-      "subject": "अध्यादेश काढणार",
+      "subject": "शेतकरी कर्जमुक्ती योजनेसाठी १० हजार कोटींचा निधी आकस्मिकता निधी अग्रीमाद्वारे देणार",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -235,10 +241,12 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Ordinance to be issued"
+      "subject_printed": "अध्यादेश काढणार",
+      "subject_en": "Fund of 10 thousand crore to be provided through contingency fund advance for farmers debt relief scheme"
     },
     {
       "number": 4,
@@ -285,7 +293,13 @@
         "date": "2020-02-19"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_resources",
+          "mr": "जलसंपदा",
+          "en": "Water Resources"
+        }
+      ],
       "department_printed": null,
       "subject": "लाभक्षेत्रात सिंचन आणि पिण्यासाठी पाणी उपलब्ध",
       "subject_in_index": null,
@@ -329,8 +343,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Water available for irrigation and drinking in command area"
     }

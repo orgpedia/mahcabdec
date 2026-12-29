@@ -181,7 +181,7 @@
         }
       ],
       "department_printed": "महिला व बालकल्याण",
-      "subject": "एकात्मिक बालविकास सेवा योजनेचे बळकटीकरण करण्याचा निर्णय निर्णय :",
+      "subject": "एकात्मिक बालविकास सेवा योजनेचे बळकटीकरण करण्याचा निर्णय",
       "subject_in_index": "एकात्मिक बालविकास सेवा योजनेचे बळकटीकरण करण्याचा निर्णय",
       "kicker": null,
       "outcome": "approved",
@@ -238,8 +238,11 @@
         2
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Decision to strengthen Integrated Child Development Services Scheme"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "एकात्मिक बालविकास सेवा योजनेचे बळकटीकरण करण्याचा निर्णय निर्णय :",
+      "subject_en": "Decision to strengthen Integrated Child Development Services scheme"
     },
     {
       "number": 3,
@@ -257,7 +260,7 @@
         }
       ],
       "department_printed": "सामान्य प्रशासन",
-      "subject": "प्रजासत्ताक दिनाचा सोहळा शिवाजी पार्क ऐवजी मरीन ड्राईव्हवर निर्णय :",
+      "subject": "प्रजासत्ताक दिनाचा सोहळा शिवाजी पार्क ऐवजी मरीन ड्राईव्हवर",
       "subject_in_index": "प्रजासत्ताक दिनाचा सोहळा शिवाजी पार्क ऐवजी मरीन ड्राईव्हवर",
       "kicker": null,
       "outcome": "approved",
@@ -301,8 +304,11 @@
         3
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Republic Day celebrations at Marine Drive instead of Shivaji Park"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "प्रजासत्ताक दिनाचा सोहळा शिवाजी पार्क ऐवजी मरीन ड्राईव्हवर निर्णय :",
+      "subject_en": "Republic Day ceremony at Marine Drive instead of Shivaji Park"
     },
     {
       "number": 4,
@@ -320,7 +326,7 @@
         }
       ],
       "department_printed": "सामान्य प्रशासन",
-      "subject": "सेवानिवृत्त सैनिकांना व्यवसायासाठी मदत महाराष्ट्र माजी सैनिक महामंडळास १० कोटी रुपये देणार निर्णय :",
+      "subject": "महाराष्ट्र माजी सैनिक महामंडळास १० कोटी रुपये देणार",
       "subject_in_index": "सेवानिवृत्त सैनिकांना व्यवसायासाठी मदत - महाराष्ट्र माजी सैनिक महामंडळास १० कोटी रुपये देणार",
       "kicker": null,
       "outcome": "approved",
@@ -368,8 +374,11 @@
         3
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Assistance to retired soldiers for business, 10 crore rupees will be given to Maharashtra Ex-Servicemen Corporation"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "सेवानिवृत्त सैनिकांना व्यवसायासाठी मदत महाराष्ट्र माजी सैनिक महामंडळास १० कोटी रुपये देणार निर्णय :",
+      "subject_en": "Rs 10 crore to be given to Maharashtra Ex-Servicemen Corporation"
     },
     {
       "number": 5,

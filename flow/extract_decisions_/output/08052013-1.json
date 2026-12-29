@@ -40,7 +40,13 @@
         "date": "2013-05-08"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यातील टंचाईग्रस्त गावांना ४५०० टँकर्संने पाणीपुरवठा; आठ लाख जनावरे छावणीत",
       "subject_in_index": null,
@@ -104,7 +110,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Water supply by 4500 tankers to scarcity-hit villages in the state; eight lakh cattle in cattle camps"
     },
@@ -116,7 +122,13 @@
         "date": "2013-05-08"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "हिंगोली जिल्ह्यातील गोळेगाव येथे कृषी महाविद्यालय सुरु करण्याचा निर्णय",
       "subject_in_index": null,
@@ -162,7 +174,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Decision to start Agriculture College at Golegaon in Hingoli district"
     },
@@ -174,7 +186,13 @@
         "date": "2013-05-08"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "medical_education",
+          "mr": "वैद्यकीय शिक्षण",
+          "en": "Medical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "नसींग अभ्यासक्रमाबाबत नियंत्रण करण्यासाठी नव्या शिक्षण मंडळाची स्थापना करण्याचा निर्णय",
       "subject_in_index": null,
@@ -217,7 +235,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Decision to establish new education board to regulate nursing curriculum"
     }

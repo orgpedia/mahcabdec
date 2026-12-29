@@ -11,9 +11,14 @@ import := ../../import
 # where make review serves Studio
 PORT ?= 8800
 
-# a subject not translated yet waits here for make batch: make flow itself never pays
+# what is not asked yet waits here for make batch: make flow itself never pays, unless LIVE=1
 defer := $(CURDIR)/review/tmp/defer.jsonl
+ifdef LIVE
+# asked one by one, now, within a budget of its own for this run (src/mahcabdec/fill.py; MAHCABDEC_BUDGET, else $$1)
+export MAHCABDEC_SPENT ?= $(CURDIR)/review/tmp/spent-$(shell date -u +%Y%m%dT%H%M%S).jsonl
+else
 export DOCFLOW_DEFER ?= $(defer)
+endif
 GOOGLE_CLOUD_PROJECT ?= $(shell gcloud config get-value project 2>/dev/null)
 export GOOGLE_CLOUD_PROJECT
 BUCKET ?= gs://indic-gov-bench-mukund/batches/mahcabdec

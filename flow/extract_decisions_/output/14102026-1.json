@@ -208,7 +208,13 @@
         "date": "2026-10-14"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "(महसूल, नोंदणी व मुद्रांक शुल्क) छोट्या, चिचोळ्या, पोहोच मार्ग नसलेल्या शासकोय भूखंड वितरणाच्या धोरणात सुधारणा",
       "subject_in_index": null,
@@ -254,8 +260,8 @@
       ],
       "text_from": "text_layer_and_ocr",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "(Revenue, Registration and Stamp Duty) Amendment to policy for allotment of small, narrow, inaccessible government plots"
     },

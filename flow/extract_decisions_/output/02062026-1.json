@@ -103,7 +103,7 @@
         }
       ],
       "department_printed": "सहकार व पणन विभाग",
-      "subject": "पुण्यश्लोक अहिल्यादेवी होळकर शेतकरी कर्जमुक्ती योजनेस मंत्रिमंडळाची मंजुरी दोन लाखांपर्यंतचे कर्जमाफ; कर्जमुक्ती, वन टाईम सेटलमेंट' आणि प्रोत्साहनपर अनुदान असे घटक",
+      "subject": "पुण्यश्लोक अहिल्यादेवी होळकर शेतकरी कर्जमुक्ती योजनेस मंजुरी",
       "subject_in_index": "पुण्यश्लोक अहिल्यादेवी होळकर शेतकरी कर्जमुक्ती योजनेस मंत्रिमंडळाची मंजुरी. दोन लाखांपर्यंतचे कर्जमाफ; कर्जमुक्ती, ‘वन टाईम सेटलमेंट’ आणि प्रोत्साहनपर अनुदान असे घटक योजना अंमलबजावणीसाठी व बँकासोबत वाटाघाटीसाठी सचिवस्तरीय समिती",
       "kicker": null,
       "outcome": "approved",
@@ -243,8 +243,11 @@
         3
       ],
       "text_from": "text_layer_and_ocr",
-      "flags": [],
-      "subject_en": "Cabinet approval to Punyashlok Ahilyadevi Holkar Shetkari Karjmukti Yojana; loan waiver up to two lakh; components include loan waiver, 'One Time Settlement' and incentive subsidy"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "पुण्यश्लोक अहिल्यादेवी होळकर शेतकरी कर्जमुक्ती योजनेस मंत्रिमंडळाची मंजुरी दोन लाखांपर्यंतचे कर्जमाफ; कर्जमुक्ती, वन टाईम सेटलमेंट' आणि प्रोत्साहनपर अनुदान असे घटक",
+      "subject_en": "Approval to Punyashlok Ahilyadevi Holkar Farmers Loan Waiver Scheme"
     },
     {
       "number": 2,

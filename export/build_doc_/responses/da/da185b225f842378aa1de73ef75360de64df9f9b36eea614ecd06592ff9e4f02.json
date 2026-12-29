@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Patients to receive funds for treatment of 9 serious illnesses costing more than five lakh rupees\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":495,"out":50,"thinking":0}}}

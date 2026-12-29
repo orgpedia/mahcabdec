@@ -35,9 +35,15 @@
         "date": "2010-08-04"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": null,
-      "subject": "0 बेशिस्त वाहनचालकांना वचक बसविण्यासाठी शिक्षेच्या तरतूदीत वाढ 2 जुन्या मोटार वाहनांना पर्यावरण कर लागू करण्याचा निर्णय A पनवेल, वसई, बोरीवली येथे नवीन प्रादेशिक परिवहन कार्यालये OC पर्यावरण संतुलित समृध्द ग्राम योजना राज्य कामगार विमा योजनेचे कामकाज कामगार विमा महामंडळाकडे हस्तांतरीत करण्यास मान्यता.",
+      "subject": "बेशिस्त वाहनचालकांना शिक्षेच्या तरतूदीत वाढ, जुन्या वाहनांना पर्यावरण कर व इतर निर्णय",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -67,11 +73,12 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "read_by_ocr",
-        "subject_en_numbers_differ"
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Increase in penal provisions to deter undisciplined drivers Decision to levy environment tax on old motor vehicles New Regional Transport Offices at Panvel, Vasai, Borivali Environment-Balanced Prosperous Village Scheme Approval to transfer work of State Employees' Insurance Scheme to Employees' State Insurance Corporation"
+      "subject_printed": "0 बेशिस्त वाहनचालकांना वचक बसविण्यासाठी शिक्षेच्या तरतूदीत वाढ 2 जुन्या मोटार वाहनांना पर्यावरण कर लागू करण्याचा निर्णय A पनवेल, वसई, बोरीवली येथे नवीन प्रादेशिक परिवहन कार्यालये OC पर्यावरण संतुलित समृध्द ग्राम योजना राज्य कामगार विमा योजनेचे कामकाज कामगार विमा महामंडळाकडे हस्तांतरीत करण्यास मान्यता.",
+      "subject_en": "Increase in provision of punishment for undisciplined drivers, green tax on old vehicles and other decisions"
     },
     {
       "number": 2,
@@ -81,7 +88,13 @@
         "date": "2010-08-04"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": null,
       "subject": "बेशिस्त वाहनचालकांना वचक बसविण्यासाठी शिक्षेच्या तरतूदीत वाढ",
       "subject_in_index": null,
@@ -118,8 +131,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increase in penal provisions to deter undisciplined drivers"
     },
@@ -131,7 +144,13 @@
         "date": "2010-08-04"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": null,
       "subject": "जुन्या मोटार वाहनांना पर्यावरण कर लागू करण्याचा निर्णय",
       "subject_in_index": null,
@@ -221,8 +240,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to levy environment tax on old motor vehicles"
     },
@@ -234,7 +253,13 @@
         "date": "2010-08-04"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": null,
       "subject": "पनवेल, वसई, बोरीवली येथे नवीन प्रादेशिक परिवहन कार्यालये",
       "subject_in_index": null,
@@ -288,8 +313,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "New Regional Transport Offices at Panvel, Vasai, Borivali"
     },
@@ -301,7 +326,13 @@
         "date": "2010-08-04"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "rural_development",
+          "mr": "ग्राम विकास",
+          "en": "Rural Development"
+        }
+      ],
       "department_printed": null,
       "subject": "पर्यावरण संतुलित समृध्द ग्राम योजना",
       "subject_in_index": null,
@@ -463,8 +494,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Environment-Balanced Prosperous Village Scheme"
     },
@@ -476,7 +507,13 @@
         "date": "2010-08-04"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "labour",
+          "mr": "कामगार",
+          "en": "Labour"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्य कामगार विमा योजनेचे कामकाज कामगार विमा महामंडळाकडे हस्तांतरीत करण्यास मान्यता",
       "subject_in_index": null,
@@ -515,8 +552,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to transfer work of State Employees' Insurance Scheme to Employees' State Insurance Corporation"
     },
@@ -528,7 +565,13 @@
         "date": "2010-08-04"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "भांडवली मूल्यावर आधारीत मालमत्ता कर आकारणीसाठी अधिनियमात सुधारणा",
       "subject_in_index": null,
@@ -565,8 +608,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Amendment to Act for property tax assessment based on capital value"
     },
@@ -578,7 +621,13 @@
         "date": "2010-08-04"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "higher_technical_education",
+          "mr": "उच्च व तंत्र शिक्षण",
+          "en": "Higher and Technical Education"
+        }
+      ],
       "department_printed": null,
       "subject": "तंत्रशिक्षण संचालनालयाच्या महाविद्यालये व तंत्रनिकेतनातील पदांना सहावा वेतन आयोग",
       "subject_in_index": null,
@@ -654,8 +703,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Sixth Pay Commission for posts in colleges and polytechnics of Directorate of Technical Education"
     }

@@ -676,7 +676,13 @@
         "date": "2017-03-16"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "नगर विभाग-२ पनवेल महापालिका क्षेत्रासाठी निर्णय",
       "subject_in_index": null,
@@ -718,7 +724,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Decision for Town Planning Department-2 Panvel Municipal Corporation area"
     },
@@ -856,7 +862,7 @@
         }
       ],
       "department_printed": "वित्त विभाग",
-      "subject": "अर्थसंकल्पीय भाषणास मान्यता",
+      "subject": "२०१७-१८ च्या अर्थसंकल्पीय भाषणास मान्यता",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -880,8 +886,11 @@
         10
       ],
       "text_from": "text_layer",
-      "flags": [],
-      "subject_en": "Approval to the budget speech"
+      "flags": [
+        "subject_inferred"
+      ],
+      "subject_printed": "अर्थसंकल्पीय भाषणास मान्यता",
+      "subject_en": "Approval to the Budget Speech for 2017-18"
     },
     {
       "number": 14,

@@ -180,7 +180,18 @@
         "date": "2020-05-06"
       },
       "index_serial": 3,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        },
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": "‘",
       "subject": "कोरोना: परराज्यात परतणाऱ्या मजुरांच्या वाहतूक व्यवस्थेचे नियोजन मंत्रिमंडळाने व्यक्त केले समाधान",
       "subject_in_index": "कोरोना: परराज्यात परतणाऱ्या मजुरांच्या वाहतूक व्यवस्थेचे नियोजन मंत्रिमंडळाने व्यक्त केले समाधान ---- २५ रेल्वे महाराष्ट्रातून रवाना",
@@ -199,8 +210,9 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "no_text"
+        "no_text",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Corona: planning of transport arrangements for labourers returning to other states; Cabinet expresses satisfaction"
     },
@@ -212,9 +224,15 @@
         "date": "2020-05-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
-      "subject": "२५ रेल्वे महाराष्ट्रातून रवाना",
+      "subject": "परराज्यात परतणाऱ्या मजुरांच्या वाहतूक व्यवस्थेचा मंत्रिमंडळाकडून आढावा",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "unstated",
@@ -283,10 +301,13 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "subject_inferred",
+        "department_inferred",
+        "department_unsure"
       ],
-      "subject_en": "25 trains dispatched from Maharashtra"
+      "subject_printed": "२५ रेल्वे महाराष्ट्रातून रवाना",
+      "subject_en": "Cabinet reviews transportation arrangements for labourers returning to other states"
     }
   ]
 }

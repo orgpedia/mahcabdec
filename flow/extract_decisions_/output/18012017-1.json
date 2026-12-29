@@ -38,7 +38,13 @@
         "date": "2017-01-18"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "( बैठक क्र. ११४ ) महानगरपालिका व जिल्हा परिषद निवडणुका आदर्श आचारसंहिता लागू",
       "subject_in_index": null,
@@ -57,8 +63,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "no_text"
+        "no_text",
+        "department_inferred"
       ],
       "subject_en": "(Meeting no. 114) Model code of conduct enforced for municipal corporation and zilla parishad elections"
     }

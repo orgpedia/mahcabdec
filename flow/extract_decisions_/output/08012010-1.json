@@ -35,7 +35,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "finance",
+          "mr": "वित्त",
+          "en": "Finance"
+        }
+      ],
       "department_printed": null,
       "subject": "चौथ्या महाराष्ट्र वित्त आयोगाची स्थापना करण्यास मान्यता",
       "subject_in_index": null,
@@ -157,8 +163,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to establish the Fourth Maharashtra Finance Commission"
     },
@@ -170,7 +176,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "finance",
+          "mr": "वित्त",
+          "en": "Finance"
+        }
+      ],
       "department_printed": null,
       "subject": "विक्रीकर विभागाच्या पुनर्रचनेच्या संक्रमण काळास एक वर्षाची मुदतवाढ",
       "subject_in_index": null,
@@ -298,8 +310,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "One-year extension to the transition period of restructuring of Sales Tax Department"
     },
@@ -311,7 +323,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": null,
       "subject": "परिवहन विभागाच्या पक्क्या अनुज्ञप्ती पोस्टामार्फत घरपोच पाठविण्याची योजना मान्य",
       "subject_in_index": null,
@@ -380,8 +398,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to scheme for home delivery of permanent licences of the Transport Department by post"
     },
@@ -393,7 +411,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "transport",
+          "mr": "परिवहन",
+          "en": "Transport"
+        }
+      ],
       "department_printed": null,
       "subject": "शिकाऊ अनुज्ञप्ती चाचणी संगणकामार्फत घेण्यासाठी यंत्रणा उभारण्यास मान्यता अनुज्ञप्ती २ तासात शिकाऊ उपलब्ध",
       "subject_in_index": null,
@@ -475,8 +499,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to set up a system to conduct learner's licence test through computer, learner's licence available in 2 hours"
     },
@@ -488,7 +512,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "सार्वजनिक हिताच्या निर्णयांच्या अंमलबजावणीसाठी महानगरपालिका/नगरपालिकांना राज्य शासनाला निर्देश देण्याची तरतूद मान्य",
       "subject_in_index": null,
@@ -528,8 +558,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Provision approved allowing the State Government to issue directions to municipal corporations/municipal councils for implementation of decisions in public interest"
     },
@@ -541,7 +571,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "textiles",
+          "mr": "वस्त्रोद्योग",
+          "en": "Textiles"
+        }
+      ],
       "department_printed": null,
       "subject": "एकात्मिक हातमाग विकास योजना राबविण्यास मान्यता",
       "subject_in_index": null,
@@ -610,8 +646,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to implement Integrated Handloom Development Scheme"
     },
@@ -623,7 +659,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "महाराष्ट्र कृषी विद्यापीठ अधिनियमात सुधारणा करण्यास मान्यता",
       "subject_in_index": null,
@@ -735,8 +777,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to amend the Maharashtra Agricultural Universities Act"
     },
@@ -748,7 +790,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "urban_development",
+          "mr": "नगर विकास",
+          "en": "Urban Development"
+        }
+      ],
       "department_printed": null,
       "subject": "इमारतींचा दर्शनी भाग आकर्षक दिसण्यासाठी अधिनियमात सुधारणा करण्यास मान्यता",
       "subject_in_index": null,
@@ -793,8 +841,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to amend the Act to make facades of buildings attractive"
     },
@@ -806,7 +854,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "law_judiciary",
+          "mr": "विधि व न्याय",
+          "en": "Law and Judiciary"
+        }
+      ],
       "department_printed": null,
       "subject": "उच्च न्यायालयातील कक्ष अधिकाऱ्यांना सुधारित वेतनश्रेणी",
       "subject_in_index": null,
@@ -858,8 +912,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Revised pay scale for Section Officers in the High Court"
     },
@@ -871,7 +925,13 @@
         "date": null
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "mining",
+          "mr": "खनिकर्म",
+          "en": "Mining"
+        }
+      ],
       "department_printed": null,
       "subject": "प्रमुख खनिजासाठी राॉयल्टीच्या दरात केंद्र शासनाने केलेल्या वाढीमुळे अतिरिक्त महसूल",
       "subject_in_index": null,
@@ -932,8 +992,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Additional revenue due to increase in royalty rates for major minerals by the Central Government"
     }

@@ -539,7 +539,7 @@
         }
       ],
       "department_printed": "रोजगार, स्वयंरोजगार योजना",
-      "subject": "राज्यातील आदिवासींचे जीवनमान उंचावण्यासाठी रोजगार, स्वयंरोजगार तसेच शेतकरी उत्पादक कंपन्या स्थापन करण्यासाठी २ योजना सुरु करण्याचा निर्णय आज झालेल्या मंत्रिमंडळ बैठकीत घेण्यात आला. बैठकीच्या अध्यक्षस्थानी मुख्यमंत्री एकनाथ शिंदे होते.",
+      "subject": "आदिवासींचे जीवनमान उंचावण्यासाठी रोजगार, स्वयंरोजगाराच्या २ योजना",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -564,9 +564,11 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "not_in_index"
+        "not_in_index",
+        "subject_inferred"
       ],
-      "subject_en": "In the cabinet meeting held today, decision was taken to launch 2 schemes for employment, self-employment as well as establishing farmer producer companies to raise the standard of living of tribals in the state. Chief Minister Eknath Shinde presided over the meeting"
+      "subject_printed": "राज्यातील आदिवासींचे जीवनमान उंचावण्यासाठी रोजगार, स्वयंरोजगार तसेच शेतकरी उत्पादक कंपन्या स्थापन करण्यासाठी २ योजना सुरु करण्याचा निर्णय आज झालेल्या मंत्रिमंडळ बैठकीत घेण्यात आला. बैठकीच्या अध्यक्षस्थानी मुख्यमंत्री एकनाथ शिंदे होते.",
+      "subject_en": "2 employment and self-employment schemes to raise the standard of living of tribals"
     },
     {
       "number": 5,

@@ -1410,7 +1410,13 @@
         "date": "2016-04-11"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "parliamentary_affairs",
+          "mr": "संसदीय कार्य",
+          "en": "Parliamentary Affairs"
+        }
+      ],
       "department_printed": null,
       "subject": "सामान्य प्रशासन विभाग (संसदीय कार्य)",
       "subject_in_index": null,
@@ -1454,7 +1460,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "General Administration Department (Parliamentary Affairs)"
     }

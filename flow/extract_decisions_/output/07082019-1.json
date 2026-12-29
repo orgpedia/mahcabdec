@@ -967,7 +967,13 @@
         "date": "2019-08-07"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "बातम्या- २ कलम ३७० रद्द केल्याबद्दल केंद्र सरकारचे अभिनंदन",
       "subject_in_index": null,
@@ -999,8 +1005,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "News- 2 Central Government congratulated for repealing Article 370"
     },
@@ -1012,7 +1018,13 @@
         "date": "2019-08-07"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "सुषमा स्वराज यांना मंत्रिमंडळाची श्रद्धांजली",
       "subject_in_index": null,
@@ -1042,8 +1054,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Cabinet pays tribute to Sushma Swaraj"
     }

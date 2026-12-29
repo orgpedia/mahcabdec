@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Urgent special cabinet meeting regarding the fire at Mantralaya\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":492,"out":45,"thinking":0}}}

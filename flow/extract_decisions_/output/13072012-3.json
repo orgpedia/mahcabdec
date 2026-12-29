@@ -38,7 +38,13 @@
         "date": "2012-07-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "water_resources",
+          "mr": "जलसंपदा",
+          "en": "Water Resources"
+        }
+      ],
       "department_printed": null,
       "subject": "जलसंपदा विभागाच्या सादरीकरणासाठी मंत्रिमंडळाची विशेष बैठक. (सह्याद्री अतिथीगृह – सायं. ७.०० वा.)",
       "subject_in_index": null,
@@ -57,8 +63,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "no_text"
+        "no_text",
+        "department_inferred"
       ],
       "subject_en": "Special cabinet meeting for the presentation of the Water Resources Department (Sahyadri Guest House – 7.00 pm)"
     }

@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"इतर मागासवर्ग विभागाचे नाव आता बहुजन कल्याण विभाग करण्यास मान्यता\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1788,"out":50,"thinking":0}}}

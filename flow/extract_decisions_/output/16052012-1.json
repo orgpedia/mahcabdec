@@ -680,7 +680,7 @@
         }
       ],
       "department_printed": "पाणी पुरवठाची",
-      "subject": "सुविधा सुलभ करणे",
+      "subject": "टँकरद्वारे पिण्याच्या पाणी पुरवठा व चारा छावण्यांबाबतच्या सुविधा सुलभ करणे",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "unstated",
@@ -709,9 +709,11 @@
       "text_from": "ocr",
       "flags": [
         "not_in_index",
-        "read_by_ocr"
+        "read_by_ocr",
+        "subject_inferred"
       ],
-      "subject_en": "Facilitating amenities"
+      "subject_printed": "सुविधा सुलभ करणे",
+      "subject_en": "Facilitating amenities regarding drinking water supply through tankers and fodder camps"
     },
     {
       "number": 8,

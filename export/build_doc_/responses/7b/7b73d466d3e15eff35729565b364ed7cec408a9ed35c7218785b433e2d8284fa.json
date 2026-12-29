@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"ऊर्ध्व प्रवरा प्रकल्पाच्या कामास गती देण्यासाठी ५१७७.३८ कोटींच्या खर्चास सुधारित मान्यता\",\n      \"sure\": true\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1872,"out":67,"thinking":0}}}

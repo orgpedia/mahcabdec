@@ -77,7 +77,13 @@
         "date": "2013-06-19"
       },
       "index_serial": 1,
-      "departments": [],
+      "departments": [
+        {
+          "code": "relief",
+          "mr": "मदत व पुनर्वसन",
+          "en": "Relief and Rehabilitation"
+        }
+      ],
       "department_printed": null,
       "subject": "उत्तराखंडमध्ये अडकलेल्या यात्रेकरुंसाठी महाराष्ट्र शासनातर्फे १० कोटी रुपयांची मदत",
       "subject_in_index": "उत्तराखंडमध्ये अडकलेल्या यात्रेकरुंसाठी महाराष्ट्र शासनातर्फे १० कोटी रुपयांची मदत",
@@ -145,7 +151,7 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department"
+        "department_inferred"
       ],
       "subject_en": "Assistance of Rs 10 crore by Maharashtra Government for pilgrims stranded in Uttarakhand"
     },

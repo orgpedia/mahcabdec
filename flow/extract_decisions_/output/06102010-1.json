@@ -35,7 +35,13 @@
         "date": "2010-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "food_civil_supplies",
+          "mr": "अन्न व नागरी पुरवठा",
+          "en": "Food and Civil Supplies"
+        }
+      ],
       "department_printed": null,
       "subject": "सवलतीच्या दरात ५ जीवनावश्यक वस्तूंच्या वितरणाची योजना डिसेंबर, २०१० पर्यन्त चालू राहणार.",
       "subject_in_index": null,
@@ -101,8 +107,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Scheme for distribution of 5 essential commodities at concessional rates to continue till December, 2010"
     },
@@ -114,7 +120,13 @@
         "date": "2010-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "food_civil_supplies",
+          "mr": "अन्न व नागरी पुरवठा",
+          "en": "Food and Civil Supplies"
+        }
+      ],
       "department_printed": null,
       "subject": "सवलतीच्या दरात ५ जीवनावश्यक वस्तूंच्या वितरणाची योजना डिसेबर, २०१० पर्यन्त चालू राहणार",
       "subject_in_index": null,
@@ -186,8 +198,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Scheme for distribution of 5 essential commodities at concessional rates to continue till December, 2010"
     },
@@ -199,7 +211,13 @@
         "date": "2010-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "rural_development",
+          "mr": "ग्राम विकास",
+          "en": "Rural Development"
+        }
+      ],
       "department_printed": null,
       "subject": "ट्रायसेम व लघु औद्योगिक प्रशिक्षण संस्थेतील कंत्राटी कर्मचाऱ्यांच्या मानधनात वाढ",
       "subject_in_index": null,
@@ -275,8 +293,9 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred",
+        "department_unsure"
       ],
       "subject_en": "Increase in honorarium of contractual employees in TRYSEM and Small Industrial Training Institutes"
     },
@@ -288,7 +307,13 @@
         "date": "2010-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
       "subject": "औष्णिक विद्युत व नैसर्गिक वायुवर आधारित प्रकल्प उभारणीसाठी संयुक्त उपक्रम कंपनी स्थापण्यास मान्यता",
       "subject_in_index": null,
@@ -336,8 +361,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to establish a joint venture company for setting up thermal power and natural gas-based projects"
     },
@@ -349,7 +374,13 @@
         "date": "2010-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
       "subject": "केद्र पुरस्कृत आणि राज्याच्या योजनांच्या प्रभावी अंमलबजावणीच्या संनियंत्रणाकरिता कार्यक्रम सनियंत्रण व मूल्यमापन प्रणाली",
       "subject_in_index": null,
@@ -389,8 +420,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Programme Monitoring and Evaluation System for monitoring effective implementation of Centrally sponsored and state schemes"
     },
@@ -402,7 +433,18 @@
         "date": "2010-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "rural_development",
+          "mr": "ग्राम विकास",
+          "en": "Rural Development"
+        },
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        }
+      ],
       "department_printed": null,
       "subject": "ग्रामीण भागातील रस्त्यांवर सौर दिव्याचे खांब बसविण्याच्या योजनेला मान्यता",
       "subject_in_index": null,
@@ -460,8 +502,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Approval to scheme for installing solar street light poles on roads in rural areas"
     },
@@ -473,7 +515,18 @@
         "date": "2010-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "marketing",
+          "mr": "पणन",
+          "en": "Marketing"
+        },
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "आशियायी विकास बॅक (D8) सहाय्यीत 'कृषि व्यापारविषयक पायाभूत सुविधा विकास गुंतवणूक कार्यक्रम (AB1D1P)' या प्रकल्पास मान्यता",
       "subject_in_index": null,
@@ -505,8 +558,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
         "read_by_ocr",
+        "department_inferred",
         "subject_en_numbers_differ"
       ],
       "subject_en": "Approval for Asian Development Bank (ADB) assisted 'Agribusiness Infrastructure Development Investment Program (ABIDIP)' project"
@@ -519,7 +572,13 @@
         "date": "2010-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "cooperation",
+          "mr": "सहकार",
+          "en": "Cooperation"
+        }
+      ],
       "department_printed": null,
       "subject": "उभारणीखालील १२५० टी.सी.डी. क्षमतेच्या सहकारी साखर कारखान्यांच्या प्रकल्प किमतीत वाढ",
       "subject_in_index": null,
@@ -598,8 +657,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Increase in project cost of cooperative sugar factories with 1250 TCD capacity under erection"
     },
@@ -611,7 +670,18 @@
         "date": "2010-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "energy",
+          "mr": "ऊर्जा",
+          "en": "Energy"
+        },
+        {
+          "code": "revenue",
+          "mr": "महसूल",
+          "en": "Revenue"
+        }
+      ],
       "department_printed": null,
       "subject": "सातारा, सांगली जिल्ह्यातील पवनऊर्जा प्रकल्पग्रस्त शेतकऱ्यांच्या मागण्यांबाबत निर्णय",
       "subject_in_index": null,
@@ -667,8 +737,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision regarding demands of wind power project affected farmers in Satara and Sangli districts"
     },
@@ -680,7 +750,13 @@
         "date": "2010-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "law_judiciary",
+          "mr": "विधि व न्याय",
+          "en": "Law and Judiciary"
+        }
+      ],
       "department_printed": null,
       "subject": "वाशिम येथे जिल्हा न्यायालय स्थापन करण्याचा निर्णय",
       "subject_in_index": null,
@@ -722,8 +798,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to establish a District Court at Washim"
     },
@@ -735,7 +811,13 @@
         "date": "2010-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यातील ३१ जिल्ह्यात १०० टक्क्यांपेक्षा अधिक पाऊस ज्वारी, बाजरी पिकांच्या काढणीस सुरुवात",
       "subject_in_index": null,
@@ -768,8 +850,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "More than 100 percent rainfall in 31 districts of the state, harvesting of jowar and bajra crops begins"
     },
@@ -781,7 +863,13 @@
         "date": "2010-10-06"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "agriculture",
+          "mr": "कृषी",
+          "en": "Agriculture"
+        }
+      ],
       "department_printed": null,
       "subject": "राज्यात १४० लाख हेक्टर क्षेत्रात पेरणी",
       "subject_in_index": null,
@@ -914,8 +1002,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Sowing in 140 lakh hectares of area in the state"
     }

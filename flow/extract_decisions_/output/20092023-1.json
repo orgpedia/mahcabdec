@@ -1600,7 +1600,13 @@
         "date": "2023-09-20"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "planning",
+          "mr": "नियोजन",
+          "en": "Planning"
+        }
+      ],
       "department_printed": null,
       "subject": "मंत्रिमंडळ बैठक (छत्रपती संभाजीनगर)",
       "subject_in_index": null,
@@ -1632,8 +1638,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Cabinet meeting (Chhatrapati Sambhajinagar)"
     },
@@ -1645,9 +1651,20 @@
         "date": "2023-09-20"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "planning",
+          "mr": "नियोजन",
+          "en": "Planning"
+        },
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
       "department_printed": null,
-      "subject": "मराठवाड्यात विकास कामे,योजनांसाठी ३७ हजार १६ कोटी रु खर्च करणार कॅबिनेटमध्ये राज्य/मराठवाड्यासाठी ९ हजार ४३७ कोटी ९० लाख खर्चाचे निर्णय मराठवाड्याच्या विकासासाठी एकूण ४६ हजार ५७९ कोटी ३४ लाख खर्च करणार",
+      "subject": "मराठवाड्याच्या विकासासाठी एकूण ४६ हजार ५७९ कोटी ३४ लाख खर्च करणार",
       "subject_in_index": null,
       "kicker": null,
       "outcome": "approved",
@@ -2369,10 +2386,12 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "subject_inferred",
+        "department_inferred"
       ],
-      "subject_en": "Rs 37 thousand 16 crore to be spent for development works and schemes in Marathwada; decisions of expenditure of 9 thousand 437 crore 90 lakh for the state/Marathwada in cabinet; a total of 46 thousand 579 crore 34 lakh to be spent for the development of Marathwada"
+      "subject_printed": "मराठवाड्यात विकास कामे,योजनांसाठी ३७ हजार १६ कोटी रु खर्च करणार कॅबिनेटमध्ये राज्य/मराठवाड्यासाठी ९ हजार ४३७ कोटी ९० लाख खर्चाचे निर्णय मराठवाड्याच्या विकासासाठी एकूण ४६ हजार ५७९ कोटी ३४ लाख खर्च करणार",
+      "subject_en": "A total of 46 thousand 579 crore 34 lakh will be spent for the development of Marathwada"
     }
   ]
 }

@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"महाराष्ट्र फळांचे रोपमळे (नियमन) अधिनियम, १९६९ मध्ये सुधारणा करण्यास मान्यता\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2069,"out":56,"thinking":0}}}

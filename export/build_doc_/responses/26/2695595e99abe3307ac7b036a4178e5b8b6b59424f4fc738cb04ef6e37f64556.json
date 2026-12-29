@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"महाराष्ट्र विधानमंडळाचे सन २०२४ चे विशेष अधिवेशन अभिनिमंत्रित व संस्थगित करण्यास मान्यता\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":1678,"out":53,"thinking":0}}}

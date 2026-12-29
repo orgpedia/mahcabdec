@@ -38,7 +38,13 @@
         "date": "2011-08-24"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "cooperation",
+          "mr": "सहकार",
+          "en": "Cooperation"
+        }
+      ],
       "department_printed": null,
       "subject": "१९८ सहकारी साखर कारखान्यांना पूर्व हंगामी कर्ज आणि त्यावरील व्याजास शासन थकहमी देण्याचा निर्णय",
       "subject_in_index": null,
@@ -145,8 +151,8 @@
       ],
       "text_from": "ocr",
       "flags": [
-        "no_department",
-        "read_by_ocr"
+        "read_by_ocr",
+        "department_inferred"
       ],
       "subject_en": "Decision to provide government guarantee for pre-seasonal loans and interest thereon to 198 cooperative sugar factories"
     }

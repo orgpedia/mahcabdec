@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"sentences\": [\n    {\n      \"id\": 0,\n      \"en\": \"Chief Minister's Gallantry Medal for courageous performance to officers and personnel in the police force\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":489,"out":51,"thinking":0}}}

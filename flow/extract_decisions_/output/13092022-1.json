@@ -485,7 +485,13 @@
         "date": "2022-09-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "animal_husbandry",
+          "mr": "पशुसंवर्धन, दुग्धव्यवसाय विकास व मत्स्यव्यवसाय",
+          "en": "Animal Husbandry, Dairy Development and Fisheries"
+        }
+      ],
       "department_printed": null,
       "subject": "इतर महत्त्वाचे : लम्पी आजारापासून पशुधन वाचविण्यासाठी यंत्रणेने तातडीने पाऊले उचलावीत - मुख्यमंत्री एकनाथ शिंदे",
       "subject_in_index": null,
@@ -520,8 +526,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Other important: Administration must take immediate steps to save livestock from lumpy disease - Chief Minister Eknath Shinde"
     },
@@ -533,7 +539,13 @@
         "date": "2022-09-13"
       },
       "index_serial": null,
-      "departments": [],
+      "departments": [
+        {
+          "code": "public_health",
+          "mr": "सार्वजनिक आरोग्य",
+          "en": "Public Health"
+        }
+      ],
       "department_printed": null,
       "subject": "कोविड काळात कंत्राटी वैद्यकीय सेवा बजावलेल्यांना राज्य मंत्रिमंडळाचा दिलासा",
       "subject_in_index": null,
@@ -573,8 +585,8 @@
       ],
       "text_from": "text_layer",
       "flags": [
-        "no_department",
-        "not_in_index"
+        "not_in_index",
+        "department_inferred"
       ],
       "subject_en": "Relief from State Cabinet for those who rendered contractual medical services during Covid period"
     }

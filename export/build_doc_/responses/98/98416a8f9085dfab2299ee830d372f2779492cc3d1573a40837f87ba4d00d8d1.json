@@ -1,0 +1,1 @@
+{"model":"gemini","version":"genai-1","response":{"text":"{\n  \"decisions\": [\n    {\n      \"id\": 1,\n      \"subject\": \"पोलीस दलातील अधिकारी, कर्मचाऱ्यांना साहसी कामगिरीसाठी मुख्यमंत्री शौर्य पदक\"\n    }\n  ]\n}","model_version":"gemini-3.8-flash","tokens":{"in":2067,"out":52,"thinking":0}}}

@@ -65,7 +65,7 @@
         }
       ],
       "department_printed": "उच्च व तंत्र शिक्षण विभाग",
-      "subject": "महाराष्ट्र राष्ट्रीय विधि विद्यापीठ, अधिनियम, २०१४ च्या अनुसूची अनुक्रमांक २ मधील विद्यापीठाच्या नावामध्ये औरंगाबाद ऐवजी छत्रपती संभाजीनगर असा बदल करण्यास मान्यता.",
+      "subject": "महाराष्ट्र राष्ट्रीय विधि विद्यापीठाच्या नावामध्ये औरंगाबाद ऐवजी छत्रपती संभाजीनगर असा बदल करण्यास मान्यता",
       "subject_in_index": "महाराष्ट्र राष्ट्रीय विधि विद्यापीठ, अधिनियम, २०१४ च्या अनुसूची अनुक्रमांक २ मधील विद्यापीठाच्या नावामध्ये औरंगाबाद ऐवजी छत्रपती संभाजीनगर असा बदल करण्यास मान्यता.",
       "kicker": null,
       "outcome": "approved",
@@ -91,9 +91,11 @@
       ],
       "text_from": null,
       "flags": [
-        "index_only"
+        "index_only",
+        "subject_inferred"
       ],
-      "subject_en": "Approval to change the name of the university in Schedule Serial Number 2 of Maharashtra National Law University Act, 2014 from Aurangabad to Chhatrapati Sambhajinagar"
+      "subject_printed": "महाराष्ट्र राष्ट्रीय विधि विद्यापीठ, अधिनियम, २०१४ च्या अनुसूची अनुक्रमांक २ मधील विद्यापीठाच्या नावामध्ये औरंगाबाद ऐवजी छत्रपती संभाजीनगर असा बदल करण्यास मान्यता.",
+      "subject_en": "Approval to change the name of Maharashtra National Law University by replacing Aurangabad with Chhatrapati Sambhajinagar"
     },
     {
       "number": 2,
