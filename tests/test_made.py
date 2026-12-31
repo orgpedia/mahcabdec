@@ -34,3 +34,24 @@ def test_never_less_for_more(tmp_path):
   task(less, ["a"])
   with pytest.raises(SystemExit):
     made.pack(less, store)
+
+
+def test_the_decisions_by_year_with_their_list(tmp_path):
+  from docflow.util.dataset import read_index, sha1_b32
+  store, here = tmp_path / "store", tmp_path / "here"
+  task(here, ["a"])
+  out = here / made.DECISIONS / "output"
+  out.mkdir(parents=True)
+  for key in ("18072024-1", "01122026-1", "06122026-1"):
+    (out / f"{key}.json").write_text(f'"{key}"\n')
+  (out / "decisions.jsonl").write_text("{}")
+  made.pack(here, store)
+  rows = read_index(store / made.DECISIONS / made.LIST)
+  assert [(r.zip, r.member) for r in rows] == [(f"flow/extract_decisions_/{y}.zip", f"{k}.json") for y, k in (
+    ("2024", "18072024-1"), ("2026", "01122026-1"), ("2026", "06122026-1"))]
+  for r in rows:
+    data = (store / r.zip).read_bytes()[r.start:r.end + 1]
+    assert data == (out / r.member).read_bytes() and sha1_b32(data) == r.sha1 and r.size == len(data)
+  (out / "01122026-1.json").unlink()
+  with pytest.raises(SystemExit):
+    made.pack(here, store)

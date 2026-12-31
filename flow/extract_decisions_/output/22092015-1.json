@@ -44,6 +44,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_22092015-1_01",
+      "search_id": "cab:22092015-1_01",
+      "title_mr": "पाटबंधारे संशोधन व विकास संचालनालयातील संशोधन सहायकांना सुधारित वेतनसंरचना लागू",
+      "title_en": "Revised pay structure applicable to research assistants in Directorate of Irrigation Research and Development",
+      "issue_date": "2015-09-22",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 48,
         "date": "2015-09-22"
@@ -107,6 +114,16 @@
     {
       "number": 2,
       "id": "MAHCABDEC_22092015-1_02",
+      "search_id": "cab:22092015-1_02",
+      "title_mr": "राज्यात पीक-पाण्याच्या परिस्थितीत सुधारणा चांगल्या पावसाने साठ्यात वाढ, पाणी टंचाईचे सावट दूर",
+      "title_en": "Crop and water situation in the state improves; storage increases with good rainfall, shadow of water scarcity averted",
+      "issue_date": "2015-09-22",
+      "kind": "R",
+      "dept": "mahagri",
+      "depts": [
+        "mahrev"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 48,
         "date": "2015-09-22"

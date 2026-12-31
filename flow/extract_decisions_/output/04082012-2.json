@@ -44,6 +44,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_04082012-2_01",
+      "search_id": "cab:04082012-2_01",
+      "title_mr": "मंत्रालय मुख्य इमारतीच्या दुरुस्तीच्या कामास सुरुवात",
+      "title_en": "Commencement of repair work of Mantralaya main building",
+      "issue_date": "2012-08-04",
+      "kind": "A",
+      "dept": "mahpwd",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 84,
         "date": "2012-08-04"

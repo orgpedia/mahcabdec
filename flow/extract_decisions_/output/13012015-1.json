@@ -54,6 +54,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_13012015-1_01",
+      "search_id": "cab:13012015-1_01",
+      "title_mr": "अपद्ग्रस्त शेतकऱ्यांना २६ जानेवारीपर्यंत मदत",
+      "title_en": "Assistance to disaster-affected farmers by 26 January",
+      "issue_date": "2015-01-13",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 13,
         "date": "2015-01-13"
@@ -166,6 +173,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_13012015-1_02",
+      "search_id": "cab:13012015-1_02",
+      "title_mr": "केंद्राच्या धर्तीवर राज्यातही",
+      "title_en": "In the state as well on the lines of the Centre",
+      "issue_date": "2015-01-13",
+      "kind": "U",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 13,
         "date": "2015-01-13"
@@ -203,6 +217,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_13012015-1_03",
+      "search_id": "cab:13012015-1_03",
+      "title_mr": "कौशल्य विकास व उद्योजकता या स्वतंत्र विभागाची निर्मिती",
+      "title_en": "Creation of an independent Department of Skill Development and Entrepreneurship",
+      "issue_date": "2015-01-13",
+      "kind": "A",
+      "dept": "mahskill",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 13,
         "date": "2015-01-13"

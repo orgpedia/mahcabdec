@@ -35,6 +35,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_07092011-1_01",
+      "search_id": "cab:07092011-1_01",
+      "title_mr": "मंत्रिमंडळ बैठकीतील निर्णय",
+      "title_en": "Cabinet meeting decisions",
+      "issue_date": "2011-09-07",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 42,
         "date": "2011-09-07"
@@ -77,6 +84,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_07092011-1_02",
+      "search_id": "cab:07092011-1_02",
+      "title_mr": "शासकोय अधिकारी व कर्मचाऱ्यांच्या प्रशिक्षण धोरणास मंजुरी",
+      "title_en": "Approval for training policy of government officers and employees",
+      "issue_date": "2011-09-07",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 42,
         "date": "2011-09-07"
@@ -147,6 +161,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_07092011-1_03",
+      "search_id": "cab:07092011-1_03",
+      "title_mr": "\"महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार हमी योजना-महाराष्ट्र\" नावाने स्वतंत्र आयुक्तालय",
+      "title_en": "Independent commissionerate under the name \"Mahatma Gandhi National Rural Employment Guarantee Scheme-Maharashtra\"",
+      "issue_date": "2011-09-07",
+      "kind": "A",
+      "dept": "mahplan",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 42,
         "date": "2011-09-07"
@@ -300,6 +321,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_07092011-1_04",
+      "search_id": "cab:07092011-1_04",
+      "title_mr": "राज्यातील कंत्राटी ग्रामसेवकांच्या मानधनात वाढ",
+      "title_en": "Hike in honorarium of contractual gram sevaks in the state",
+      "issue_date": "2011-09-07",
+      "kind": "A",
+      "dept": "mahrural",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 42,
         "date": "2011-09-07"

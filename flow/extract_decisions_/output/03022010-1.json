@@ -30,6 +30,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_03022010-1_01",
+      "search_id": "cab:03022010-1_01",
+      "title_mr": "संघटित व असंघटित कामगारांना धनादेश किवा बँकेद्वारे रक्कम देण्यात येणार",
+      "title_en": "Organized and unorganized workers to be paid amount by cheque or through bank",
+      "issue_date": "2010-02-03",
+      "kind": "A",
+      "dept": "mahind",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -106,6 +113,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_03022010-1_02",
+      "search_id": "cab:03022010-1_02",
+      "title_mr": "भाईंदर येथील शासकीय जमीन दाऊदी बोहरा समाजाच्या दफनभूमीस देण्यास मान्यता",
+      "title_en": "Approval to grant government land at Bhayandar for burial ground of Dawoodi Bohra community",
+      "issue_date": "2010-02-03",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -161,6 +175,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_03022010-1_03",
+      "search_id": "cab:03022010-1_03",
+      "title_mr": "मागास विभागातील रिक्त पदे भरण्यासाठी नियमावली",
+      "title_en": "Rules for filling vacant posts in backward regions",
+      "issue_date": "2010-02-03",
+      "kind": "U",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -213,6 +234,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_03022010-1_04",
+      "search_id": "cab:03022010-1_04",
+      "title_mr": "नियुक्तीसाठी राज्यामध्ये ६ महसुली विभागांनुसार १) नागपूर २)अमरावती ३)औरंगाबाद ४)कोकण ५) नाशिक व ६) पुणे असे ६ विभागीय संवर्ग निर्माण करण्यात यावेत. या",
+      "title_en": "6 divisional cadres to be created in the state according to 6 revenue divisions: 1) Nagpur 2) Amravati 3) Aurangabad 4) Konkan 5) Nashik and 6) Pune for appointment",
+      "issue_date": "2010-02-03",
+      "kind": "U",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -298,6 +326,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_03022010-1_05",
+      "search_id": "cab:03022010-1_05",
+      "title_mr": "मौजे पाचगणी (खालची) गावातील ७ घरांचे खास बाब म्हणून पुनर्वसन",
+      "title_en": "Rehabilitation of 7 houses in Mauje Panchgani (Khalchi) village as a special case",
+      "issue_date": "2010-02-03",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null

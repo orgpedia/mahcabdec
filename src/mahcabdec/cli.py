@@ -5,7 +5,7 @@
   extract   the decisions of each GovDoc file in input/ as output/<key>.json, and all of them, one a line, in
             output/decisions.jsonl (run in flow/extract_decisions_/)
   pages     a web page of each decision and a picture of the PDF's page it starts on (run in flow/build_pages_/)
-  pack      what the flow made that is not in git, as two archives in LFS/mahcabdec/flow/ for the dataset (made.py)
+  pack      what the flow made that is not in git, and the decisions by year with their list, in LFS/mahcabdec/flow/ for the dataset (made.py)
   unpack    those archives' files into flow/build_doc_/, only what is new here
 """
 
@@ -14,6 +14,7 @@ import json
 import os
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
+from functools import partial
 from pathlib import Path
 from typing import Any, Optional
 
@@ -38,8 +39,9 @@ def sources(root: Path) -> int:
   return 0
 
 
-def _extract(path: Path) -> dict[str, Any]:
+def _extract(path: Path, infos: Path) -> dict[str, Any]:
   from govdoc import GovFile
+  from mahcabdec import search
   from mahcabdec.extract import extract
 
   with path.open("rb") as f:
@@ -47,6 +49,7 @@ def _extract(path: Path) -> dict[str, Any]:
   out, key = extract(file, path.name), path.name.removesuffix(SUFFIX)
   if out["record_key"] != key:  # its pages would get another address
     raise SystemExit(f"{key}: imported without its record of import/infos/urlinfos/ (it says {out['record_key']})")
+  search.add(out, search.landed(infos)[key])
   return out
 
 
@@ -65,14 +68,14 @@ def link_files(link: Optional[Path], source: Path) -> None:
         (source / path.name).symlink_to(os.path.relpath(path.absolute(), source.absolute()))
 
 
-def extract_all(source: Path, target: Path, jobs: int, link: Optional[Path] = None) -> int:
+def extract_all(source: Path, target: Path, infos: Path, jobs: int, link: Optional[Path] = None) -> int:
   link_files(link, source)
   files = sorted(source.glob(f"*{SUFFIX}"), key=lambda p: _order(p.name.removesuffix(SUFFIX)))
   target.mkdir(parents=True, exist_ok=True)
   counts: Counter[str] = Counter()
   flags: Counter[str] = Counter()
   with ProcessPoolExecutor(jobs) as pool, (target / "decisions.jsonl").open("w", encoding="utf-8") as lines:
-    for path, out in zip(files, pool.map(_extract, files, chunksize=4)):
+    for path, out in zip(files, pool.map(partial(_extract, infos=infos), files, chunksize=4)):
       key = path.name.removesuffix(SUFFIX)
       (target / f"{key}.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
       for d in out["decisions"]:
@@ -96,6 +99,7 @@ def main() -> int:
   ex.add_argument("--source", type=Path, default=Path("input"))
   ex.add_argument("--link", type=Path, help="first link this folder's GovDoc files into the source folder")
   ex.add_argument("--target", type=Path, default=Path("output"))
+  ex.add_argument("--infos", type=Path, default=Path("../../import/infos"))
   ex.add_argument("--jobs", type=int, default=6)
   pg = sub.add_parser("pages")
   pg.add_argument("--source", type=Path, default=Path("input"))
@@ -114,4 +118,4 @@ def main() -> int:
     from mahcabdec.made import COMMANDS
 
     return COMMANDS[args.program](Path.cwd(), Path("LFS/mahcabdec"))
-  return sources(Path.cwd()) if args.program == "sources" else extract_all(args.source, args.target, args.jobs, args.link)
+  return sources(Path.cwd()) if args.program == "sources" else extract_all(args.source, args.target, args.infos, args.jobs, args.link)

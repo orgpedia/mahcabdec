@@ -41,6 +41,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_09042020-1_01",
+      "search_id": "cab:09042020-1_01",
+      "title_mr": "राज्यपाल नियुक्त एका जागेसाठी शिफारस",
+      "title_en": "Recommendation for one Governor-nominated seat",
+      "issue_date": "2020-04-09",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 25,
         "date": "2020-04-09"

@@ -30,6 +30,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_25112009-1_01",
+      "search_id": "cab:25112009-1_01",
+      "title_mr": "चक्रीवादळ, अवेळी पाऊस आणि अतिवृष्टीमुळे झालेल्या नुकसानीसाठी शेतकऱ्यांना भरीव मदत",
+      "title_en": "Substantial assistance to farmers for losses caused by cyclone, unseasonal rain and heavy rainfall",
+      "issue_date": "2009-11-25",
+      "kind": "R",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -96,6 +103,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_25112009-1_02",
+      "search_id": "cab:25112009-1_02",
+      "title_mr": "कोकणात चक्रीवादळामुळे झालेल्या नुकसानीची भरपाई",
+      "title_en": "Compensation for damage caused by cyclone in Konkan",
+      "issue_date": "2009-11-25",
+      "kind": "U",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -162,6 +176,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_25112009-1_03",
+      "search_id": "cab:25112009-1_03",
+      "title_mr": "राज्य सार्वजनिक उपक्रमातील कर्मचाऱ्यांना सुधारित वेतनश्रेणी",
+      "title_en": "Revised pay scale for employees in state public undertakings",
+      "issue_date": "2009-11-25",
+      "kind": "A",
+      "dept": "mahfin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -220,6 +241,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_25112009-1_04",
+      "search_id": "cab:25112009-1_04",
+      "title_mr": "प्राथमिक शिक्षणाची व्याख्या स्पष्ट",
+      "title_en": "Definition of primary education clarified",
+      "issue_date": "2009-11-25",
+      "kind": "A",
+      "dept": "mahedu",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null

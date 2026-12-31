@@ -52,6 +52,7 @@
     {
       "number": 1,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 5,
         "date": "2024-12-19"
@@ -100,6 +101,7 @@
     {
       "number": 2,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 5,
         "date": "2024-12-19"

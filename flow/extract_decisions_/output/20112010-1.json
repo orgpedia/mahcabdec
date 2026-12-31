@@ -30,6 +30,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_20112010-1_01",
+      "search_id": "cab:20112010-1_01",
+      "title_mr": "सर्वसामान्यांच्या अपेक्षा पूर्ण करण्यासाठी काम करू या, पहिल्या मंत्री परिषदेत मुख्यमंत्र्यांचे आवाहन.",
+      "title_en": "Let us work to fulfill the expectations of the common people, Chief Minister's appeal in the first Council of Ministers",
+      "issue_date": "2010-11-20",
+      "kind": "U",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-11-20"
@@ -74,6 +81,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_20112010-1_02",
+      "search_id": "cab:20112010-1_02",
+      "title_mr": "सर्वसामान्यांच्या अपेक्षा पूर्ण करण्यासाठी काम करू या पहिल्या मंत्री परिषदेत मुख्यमंत्र्यांचे आवाहन",
+      "title_en": "Let us work to fulfill the expectations of the common people, Chief Minister's appeal in the first Council of Ministers",
+      "issue_date": "2010-11-20",
+      "kind": "U",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-11-20"
@@ -160,6 +174,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_20112010-1_03",
+      "search_id": "cab:20112010-1_03",
+      "title_mr": "राज्यात रब्बी पिकाच्या पेरण्या लांबल्या पाणीसाठा समाधानकारक",
+      "title_en": "Rabi crop sowing delayed in the state; water storage satisfactory",
+      "issue_date": "2010-11-20",
+      "kind": "R",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-11-20"

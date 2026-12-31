@@ -54,6 +54,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_25082015-1_01",
+      "search_id": "cab:25082015-1_01",
+      "title_mr": "समता व सामाजिक न्याय वर्षांनिमित्तच्या कार्यक्रमांसाठी सव्वाशे कोटींचा निधी",
+      "title_en": "Funds of 125 crore for programmes on the occasion of Equality and Social Justice Year",
+      "issue_date": "2015-08-25",
+      "kind": "A",
+      "dept": "mahsoc",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 44,
         "date": "2015-08-25"
@@ -123,6 +130,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_25082015-1_02",
+      "search_id": "cab:25082015-1_02",
+      "title_mr": "साखर कारखान्यांना राज्य शासनाचा दिलासा",
+      "title_en": "State Government relief to sugar factories",
+      "issue_date": "2015-08-25",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 44,
         "date": "2015-08-25"
@@ -195,6 +209,16 @@
     {
       "number": 3,
       "id": "MAHCABDEC_25082015-1_03",
+      "search_id": "cab:25082015-1_03",
+      "title_mr": "राज्यात सरासरीच्या ५८ टक्के पाऊस, ४८ टक्के पाणीसाठा, ९३ टक्के क्षेत्रावर पेरणी",
+      "title_en": "58 percent of average rainfall, 48 percent water storage, sowing on 93 percent area in the state",
+      "issue_date": "2015-08-25",
+      "kind": "R",
+      "dept": "mahagri",
+      "depts": [
+        "mahrev"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 44,
         "date": "2015-08-25"

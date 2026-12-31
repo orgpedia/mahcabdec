@@ -55,6 +55,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_03072018-1_01",
+      "search_id": "cab:03072018-1_01",
+      "title_mr": "कालावधीतील बैठका ) दिनांक : ३ जुलै ते २० जुलै २०१८",
+      "title_en": "Meetings during the period) Date: 3 July to 20 July 2018",
+      "issue_date": "2018-07-03",
+      "kind": "U",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -138,6 +145,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_03072018-1_02",
+      "search_id": "cab:03072018-1_02",
+      "title_mr": "आयटीआयमधील तासिका तत्त्वावरील निदेशकांच्या मानधनात वाढीचा निर्णय",
+      "title_en": "Decision to increase honorarium of clock hour basis instructors in ITIs",
+      "issue_date": "2018-07-03",
+      "kind": "A",
+      "dept": "mahskill",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 182,
         "date": "2018-07-03"
@@ -211,6 +225,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_03072018-1_03",
+      "search_id": "cab:03072018-1_03",
+      "title_mr": "शासकीय महिला कर्मचाऱ्यांना १८० दिवसांची बालसंगोपन रजा",
+      "title_en": "180 days child care leave for female government employees",
+      "issue_date": "2018-07-03",
+      "kind": "A",
+      "dept": "mahfin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 182,
         "date": "2018-07-03"
@@ -271,6 +292,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_03072018-1_04",
+      "search_id": "cab:03072018-1_04",
+      "title_mr": "शासकीय वैद्यकीय व दंत महाविद्यालयातील अध्यापकीय पदे २०२० पर्यंतच निवड मंडळातर्फे भरणार",
+      "title_en": "Teaching posts in government medical and dental colleges to be filled through selection board only till 2020",
+      "issue_date": "2018-07-03",
+      "kind": "A",
+      "dept": "mahmed",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 182,
         "date": "2018-07-03"
@@ -321,6 +349,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_03072018-1_05",
+      "search_id": "cab:03072018-1_05",
+      "title_mr": "पीएमआरडीए, ग्रामपंचायतींना अतिरिक्त निधी मिळणार",
+      "title_en": "PMRDA, gram panchayats to get additional funds",
+      "issue_date": "2018-07-03",
+      "kind": "A",
+      "dept": "mahrural",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 182,
         "date": "2018-07-03"
@@ -403,6 +438,13 @@
     {
       "number": 6,
       "id": "MAHCABDEC_03072018-1_06",
+      "search_id": "cab:03072018-1_06",
+      "title_mr": "अहमदनगर जिल्ह्यातील श्रीगोंदा येथे अतिरिक्त जिल्हा व सत्र न्यायालय स्थापणार",
+      "title_en": "Additional District and Sessions Court to be established at Shrigonda in Ahmednagar district",
+      "issue_date": "2018-07-03",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 182,
         "date": "2018-07-03"
@@ -465,6 +507,13 @@
     {
       "number": 7,
       "id": "MAHCABDEC_03072018-1_07",
+      "search_id": "cab:03072018-1_07",
+      "title_mr": "सेवा कालावधीत मृत्यू झाल्यास कर्मचाऱ्याच्या कुटुंबीयांना सानुग्रह अनुदान",
+      "title_en": "Ex-gratia grant to family of employee in case of death during service period",
+      "issue_date": "2018-07-03",
+      "kind": "A",
+      "dept": "mahfin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 182,
         "date": "2018-07-03"
@@ -534,6 +583,13 @@
     {
       "number": 8,
       "id": "MAHCABDEC_03072018-1_08",
+      "search_id": "cab:03072018-1_08",
+      "title_mr": "फौजदारी प्रक्रिया संहितेमध्ये सुधारणा करण्यास मान्यता",
+      "title_en": "Approval to amend the Code of Criminal Procedure",
+      "issue_date": "2018-07-05",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 183,
         "date": "2018-07-05"
@@ -633,6 +689,13 @@
     {
       "number": 9,
       "id": "MAHCABDEC_03072018-1_09",
+      "search_id": "cab:03072018-1_09",
+      "title_mr": "निम्न वर्धा प्रकल्पास ३६१५ कोटींची चतुर्थ सुधारित प्रशासकीय मान्यता",
+      "title_en": "Fourth revised administrative approval of Rs 3615 crore for Lower Wardha Project",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -711,6 +774,13 @@
     {
       "number": 10,
       "id": "MAHCABDEC_03072018-1_10",
+      "search_id": "cab:03072018-1_10",
+      "title_mr": "वृक्षारोपणासह संगोपनासाठी अर्थसंकल्पीय तरतुदीच्या ०.५ टक्के निधी",
+      "title_en": "0.5 percent of budget provision for tree plantation and nurturing",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -759,6 +829,13 @@
     {
       "number": 11,
       "id": "MAHCABDEC_03072018-1_11",
+      "search_id": "cab:03072018-1_11",
+      "title_mr": "चंद्रपूर जिल्ह्याच्या विसापूरमधील बॉटनिकल गार्डनच्या सविस्तर आराखड्यासह आर्थिक तरतुदीस मान्यता",
+      "title_en": "Approval for detailed plan along with financial provision for Botanical Garden at Visapur in Chandrapur district",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -809,6 +886,13 @@
     {
       "number": 12,
       "id": "MAHCABDEC_03072018-1_12",
+      "search_id": "cab:03072018-1_12",
+      "title_mr": "शासकीय जमिनी मुल्यविरहित उपलब्ध करुन देण्यास मान्यता",
+      "title_en": "Approval to provide government land free of cost",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahrural",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -866,6 +950,13 @@
     {
       "number": 13,
       "id": "MAHCABDEC_03072018-1_13",
+      "search_id": "cab:03072018-1_13",
+      "title_mr": "महाराष्ट्र ॲक्युपंक्चर परिषदेवर सदस्यांच्या नामनिर्देशनाचे अधिकार आता शासनास",
+      "title_en": "Government now gets powers of nominating members to Maharashtra Acupuncture Council",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahmed",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -931,6 +1022,13 @@
     {
       "number": 14,
       "id": "MAHCABDEC_03072018-1_14",
+      "search_id": "cab:03072018-1_14",
+      "title_mr": "शाळांच्या भरमसाठ शुल्क आकारणीविरोधात पालकांना अधिकचे अधिकार मिळणार",
+      "title_en": "Parents to get more powers against exorbitant fee charging by schools",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahedu",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -997,6 +1095,13 @@
     {
       "number": 15,
       "id": "MAHCABDEC_03072018-1_15",
+      "search_id": "cab:03072018-1_15",
+      "title_mr": "गोरेवाडा प्राणी संग्रहालयाच्या व्यवहार्यतेसाठी जमिनीच्या हस्तांतरणातील बदलास मान्यता",
+      "title_en": "Approval for change in land transfer for feasibility of Gorewada Zoo",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -1049,6 +1154,13 @@
     {
       "number": 16,
       "id": "MAHCABDEC_03072018-1_16",
+      "search_id": "cab:03072018-1_16",
+      "title_mr": "ग्रामीण पाणीपुरवठा योजनांच्या पाणी आरक्षणासाठी जलसंपदा विभागाच्या पूर्व मंजुरीची आवश्यकता नाही",
+      "title_en": "Prior approval of Water Resources Department not required for water reservation of rural water supply schemes",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahsanit",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -1101,6 +1213,13 @@
     {
       "number": 17,
       "id": "MAHCABDEC_03072018-1_17",
+      "search_id": "cab:03072018-1_17",
+      "title_mr": "सांगली जिल्ह्यात कृषी महाविद्यालय स्थापण्यास मान्यता",
+      "title_en": "Approval to establish agriculture college in Sangli district",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -1178,6 +1297,13 @@
     {
       "number": 18,
       "id": "MAHCABDEC_03072018-1_18",
+      "search_id": "cab:03072018-1_18",
+      "title_mr": "यवतमाळ जिल्ह्यात कृषी महाविद्यालय स्थापण्यास मान्यता",
+      "title_en": "Approval to establish agriculture college in Yavatmal district",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -1255,6 +1381,13 @@
     {
       "number": 19,
       "id": "MAHCABDEC_03072018-1_19",
+      "search_id": "cab:03072018-1_19",
+      "title_mr": "विधानमंडळाचे हिवाळी अधिवेशन १९ नोव्हेंबर २०१८ रोजी मुंबईमध्ये होणार",
+      "title_en": "Winter session of legislature to be held in Mumbai on 19 November 2018",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahpar",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -1300,6 +1433,13 @@
     {
       "number": 20,
       "id": "MAHCABDEC_03072018-1_20",
+      "search_id": "cab:03072018-1_20",
+      "title_mr": "शालेय पोषण आहार योजनेंतर्गत विद्यार्थ्यांना चॉकलेट फ्लेवर दुध भुकटी",
+      "title_en": "Chocolate flavoured milk powder for students under School Nutrition Diet Scheme",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahedu",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -1355,6 +1495,13 @@
     {
       "number": 21,
       "id": "MAHCABDEC_03072018-1_21",
+      "search_id": "cab:03072018-1_21",
+      "title_mr": "दुध व दुध भुकटी निर्यातीस प्रोत्साहनपर अनुदान",
+      "title_en": "Incentive subsidy for export of milk and milk powder",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -1435,6 +1582,13 @@
     {
       "number": 22,
       "id": "MAHCABDEC_03072018-1_22",
+      "search_id": "cab:03072018-1_22",
+      "title_mr": "छत्रपती शिवाजी महाराज शेतकरी सन्मान योजनेतील कुटुंबाची अट शिथिल करण्यास मान्यता",
+      "title_en": "Approval to relax family condition in Chhatrapati Shivaji Maharaj Shetkari Sanman Yojana",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -1512,6 +1666,13 @@
     {
       "number": 23,
       "id": "MAHCABDEC_03072018-1_23",
+      "search_id": "cab:03072018-1_23",
+      "title_mr": "निम्न पेढी प्रकल्पास १६३९ कोटींची द्वितीय सुधारित प्रशासकीय मान्यता",
+      "title_en": "Second revised administrative approval of Rs 1639 crore for Lower Pedhi Project",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -1594,6 +1755,13 @@
     {
       "number": 24,
       "id": "MAHCABDEC_03072018-1_24",
+      "search_id": "cab:03072018-1_24",
+      "title_mr": "वैद्यकीय अधिकाऱ्यांचे सेवानिवृत्तीचे वय ५८ वरुन ६० वर्षे करण्यास मान्यता",
+      "title_en": "Approval to increase retirement age of medical officers from 58 to 60 years",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahhea",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -1646,6 +1814,13 @@
     {
       "number": 25,
       "id": "MAHCABDEC_03072018-1_25",
+      "search_id": "cab:03072018-1_25",
+      "title_mr": "मनमाड-इंदौर रेल्वेमार्गाची संयुक्त भागीदारीतून उभारणी",
+      "title_en": "Construction of Manmad-Indore railway line through joint venture",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahhome",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -1705,6 +1880,13 @@
     {
       "number": 26,
       "id": "MAHCABDEC_03072018-1_26",
+      "search_id": "cab:03072018-1_26",
+      "title_mr": "गाळ व गाळमिश्रित वाळू काढण्याबाबतच्या धोरणामध्ये सुधारणा",
+      "title_en": "Amendment in policy regarding extraction of silt and silt-mixed sand",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"
@@ -1772,6 +1954,13 @@
     {
       "number": 27,
       "id": "MAHCABDEC_03072018-1_27",
+      "search_id": "cab:03072018-1_27",
+      "title_mr": "नागपूर येथील राष्ट्रीय क्रीडा प्रशिक्षण संस्थेच्या भाडेकरारावरील मुद्रांक शुल्क माफ करण्यास मान्यता",
+      "title_en": "Approval to waive stamp duty on lease agreement of National Sports Training Institute at Nagpur",
+      "issue_date": "2018-07-12",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 184,
         "date": "2018-07-12"

@@ -92,6 +92,7 @@
     {
       "number": 1,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 4,
         "date": "2024-12-15"
@@ -131,6 +132,7 @@
     {
       "number": 2,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 4,
         "date": "2024-12-15"
@@ -175,6 +177,7 @@
     {
       "number": 3,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 4,
         "date": "2024-12-15"
@@ -224,6 +227,7 @@
     {
       "number": 4,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 4,
         "date": "2024-12-15"
@@ -268,6 +272,7 @@
     {
       "number": 5,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 4,
         "date": "2024-12-15"
@@ -311,6 +316,7 @@
     {
       "number": 6,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 4,
         "date": "2024-12-15"
@@ -357,6 +363,7 @@
     {
       "number": 7,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 4,
         "date": "2024-12-15"

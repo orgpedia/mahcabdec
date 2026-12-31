@@ -44,6 +44,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_25112021-1_01",
+      "search_id": "cab:25112021-1_01",
+      "title_mr": "विधानमंडळाचे हिवाळी अधिवेशन मुंबई येथे घेण्याबाबत मंत्रिमंडळ बैठकीत चर्चा",
+      "title_en": "Discussion in cabinet meeting regarding holding the winter session of the legislature in Mumbai",
+      "issue_date": "2021-11-25",
+      "kind": "A",
+      "dept": "mahpar",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 89,
         "date": "2021-11-25"

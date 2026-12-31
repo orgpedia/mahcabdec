@@ -64,6 +64,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_18082021-1_01",
+      "search_id": "cab:18082021-1_01",
+      "title_mr": "बीडीडी चाळीतील मूळ सदनिकाधारकांसाठी नाममात्र मुद्रांक शुल्क",
+      "title_en": "Nominal stamp duty for original flat owners in BDD chawls",
+      "issue_date": "2021-08-18",
+      "kind": "A",
+      "dept": "mahhouse",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 78,
         "date": "2021-08-18"
@@ -127,6 +134,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_18082021-1_02",
+      "search_id": "cab:18082021-1_02",
+      "title_mr": "लॉकडाऊनच्या काळातील उर्वरित दूध भूकटी आणि बटर महानंदला वकींग स्टॉक म्हणून देणार",
+      "title_en": "Remaining milk powder and butter from lockdown period to be provided to Mahanand as working stock",
+      "issue_date": "2021-08-18",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 78,
         "date": "2021-08-18"
@@ -175,6 +189,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_18082021-1_03",
+      "search_id": "cab:18082021-1_03",
+      "title_mr": "कोविड सद्यस्थिती",
+      "title_en": "Current Covid situation",
+      "issue_date": "2021-08-18",
+      "kind": "U",
+      "dept": "mahhea",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 78,
         "date": "2021-08-18"

@@ -108,7 +108,8 @@ def _correct(d: dict[str, Any], subject: str) -> None:
   """The heading as printed, and the facts read from it again: OCR takes १ for ९ in some headings."""
   if subject != d["subject"]:
     d["subject"] = subject
-    d["flags"].append("subject_corrected")
+    d["flags"] = [f for f in d["flags"] if f != "subject_inferred"] + ["subject_corrected"]
+    d.pop("subject_printed", None)
   whole = "\n".join([subject, *(p.get("text") or p.get("heading") or "" for p in d["paragraphs"])])
   d["amounts"] = [{"rupees": a.rupees, "text": a.text} for a in facts.amounts(whole)]
   d["posts"], d["acts"] = facts.posts(whole), facts.acts(whole)

@@ -75,6 +75,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_11082015-1_01",
+      "search_id": "cab:11082015-1_01",
+      "title_mr": "बाजार समित्यांमध्ये तज्ज्ञांच्या नियुक्तीचा अध्यादेश पुन:प्रख्यापित करण्याचा निर्णय",
+      "title_en": "Decision to re-promulgate ordinance for appointment of experts in market committees",
+      "issue_date": "2015-08-11",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 43,
         "date": "2015-08-11"
@@ -135,6 +142,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_11082015-1_02",
+      "search_id": "cab:11082015-1_02",
+      "title_mr": "जमीन मालकाच्या नोटिशीनंतर आरक्षण व्यपगत करण्यास मुदतवाढ",
+      "title_en": "Extension of time limit for lapsing of reservation after land owner's notice",
+      "issue_date": "2015-08-11",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 43,
         "date": "2015-08-11"
@@ -195,6 +209,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_11082015-1_03",
+      "search_id": "cab:11082015-1_03",
+      "title_mr": "प्राधिकरणस्तरावर दुरूस्तीसाठी एमआरटीपी अधिनियमात सुधारणा",
+      "title_en": "Amendment to MRTP Act for rectification at authority level",
+      "issue_date": "2015-08-11",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 43,
         "date": "2015-08-11"
@@ -261,6 +282,16 @@
     {
       "number": 4,
       "id": "MAHCABDEC_11082015-1_04",
+      "search_id": "cab:11082015-1_04",
+      "title_mr": "राज्यात सरासरीच्या ६१ टक्के पाऊस, ४४ टक्के पाणीसाठा, ८७ टक्के क्षेत्रावर पेरणी",
+      "title_en": "61 percent of average rainfall in the state, 44 percent water storage, sowing on 87 percent area",
+      "issue_date": "2015-08-11",
+      "kind": "R",
+      "dept": "mahagri",
+      "depts": [
+        "mahrev"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 43,
         "date": "2015-08-11"

@@ -33,6 +33,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_11112014-1_01",
+      "search_id": "cab:11112014-1_01",
+      "title_mr": "दि. १० ते १२ नोव्हेंबर २०१४ चे तीन दिवसाचे विशेष अधिवेशन",
+      "title_en": "Three-day special session from 10 to 12 November 2014",
+      "issue_date": "2014-11-11",
+      "kind": "U",
+      "dept": "mahpar",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 4,
         "date": "2014-11-11"

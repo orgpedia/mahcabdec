@@ -64,6 +64,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_10112021-1_01",
+      "search_id": "cab:10112021-1_01",
+      "title_mr": "मुंबई महापालिकेच्या निर्वाचित सदस्य संख्या वाढीस मान्यता",
+      "title_en": "Approval to increase number of elected members of Mumbai Municipal Corporation",
+      "issue_date": "2021-11-10",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 88,
         "date": "2021-11-10"
@@ -120,6 +127,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_10112021-1_02",
+      "search_id": "cab:10112021-1_02",
+      "title_mr": "अतिरिक्त विकास आयुक्त पद निर्माण करण्यास मान्यता",
+      "title_en": "Approval to create post of Additional Development Commissioner",
+      "issue_date": "2021-11-10",
+      "kind": "A",
+      "dept": "mahind",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 88,
         "date": "2021-11-10"
@@ -178,6 +192,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_10112021-1_03",
+      "search_id": "cab:10112021-1_03",
+      "title_mr": "कोकणातील सहा प्रकल्पांच्या निविदा विखंडनाचे आदेश रद्द",
+      "title_en": "Orders for termination of tenders of six projects in Konkan cancelled",
+      "issue_date": "2021-11-10",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 88,
         "date": "2021-11-10"

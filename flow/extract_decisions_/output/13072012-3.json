@@ -33,6 +33,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_13072012-3_01",
+      "search_id": "cab:13072012-3_01",
+      "title_mr": "जलसंपदा विभागाच्या सादरीकरणासाठी मंत्रिमंडळाची विशेष बैठक. (सह्याद्री अतिथीगृह – सायं. ७.०० वा.)",
+      "title_en": "Special cabinet meeting for the presentation of the Water Resources Department (Sahyadri Guest House – 7.00 pm)",
+      "issue_date": "2012-07-13",
+      "kind": "U",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 79,
         "date": "2012-07-13"

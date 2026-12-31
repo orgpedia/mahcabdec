@@ -75,6 +75,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_12092012-1_01",
+      "search_id": "cab:12092012-1_01",
+      "title_mr": "अभियांत्रिकी प्रवेशासाठी राष्ट्रीय पातळीवरील संयुक्त परीक्षेत सामील होण्याचा निर्णय",
+      "title_en": "Decision to join national level joint entrance examination for engineering admissions",
+      "issue_date": "2012-09-12",
+      "kind": "A",
+      "dept": "mahtech",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 90,
         "date": "2012-09-12"
@@ -173,6 +180,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_12092012-1_02",
+      "search_id": "cab:12092012-1_02",
+      "title_mr": "चुकविलेल्या जकातीसाठी दंडाच्या रकमेसह तडजोड करण्याची तरतूद",
+      "title_en": "Provision for compounding along with penalty amount for evaded octroi",
+      "issue_date": "2012-09-12",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 90,
         "date": "2012-09-12"
@@ -231,6 +245,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_12092012-1_03",
+      "search_id": "cab:12092012-1_03",
+      "title_mr": "कोकणातील आंबा बागायतदारांना ७८.३८ कोटी रुपये नुकसानभरपाई",
+      "title_en": "Compensation of 78.38 crore rupees to mango growers in Konkan",
+      "issue_date": "2012-09-12",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 90,
         "date": "2012-09-12"
@@ -303,6 +324,16 @@
     {
       "number": 4,
       "id": "MAHCABDEC_12092012-1_04",
+      "search_id": "cab:12092012-1_04",
+      "title_mr": "राज्यात सर्वदूर समाधानकारक पाऊस १३३.१० लाख हेक्टर क्षेत्रावर पेरणी",
+      "title_en": "Widespread satisfactory rainfall in the state; sowing on 133.10 lakh hectares area",
+      "issue_date": "2012-09-12",
+      "kind": "R",
+      "dept": "mahagri",
+      "depts": [
+        "mahrev"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 90,
         "date": "2012-09-12"

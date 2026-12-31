@@ -93,6 +93,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_20102010-1_01",
+      "search_id": "cab:20102010-1_01",
+      "title_mr": "वाळू उपशाच्या नवीन धोरणाला राज्यमंत्रीमंडळाची मान्यता",
+      "title_en": "State Cabinet approval to new sand dredging policy",
+      "issue_date": "2010-10-20",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-20"
@@ -252,6 +259,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_20102010-1_02",
+      "search_id": "cab:20102010-1_02",
+      "title_mr": "'झोपु' योजनेतील घरांच्या हस्तांतरणास १० वर्षापर्यंत मनाई",
+      "title_en": "Prohibition on transfer of houses under SRA scheme for up to 10 years",
+      "issue_date": "2010-10-20",
+      "kind": "A",
+      "dept": "mahhouse",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-20"
@@ -326,6 +340,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_20102010-1_03",
+      "search_id": "cab:20102010-1_03",
+      "title_mr": "शिक्षण प्रतिपूर्तीची शुल्क योजना मार्च २०११ पर्यंत सुरु ठेवण्याचा निर्णय",
+      "title_en": "Decision to continue education fee reimbursement scheme till March 2011",
+      "issue_date": "2010-10-20",
+      "kind": "A",
+      "dept": "mahtech",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-20"
@@ -386,6 +407,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_20102010-1_04",
+      "search_id": "cab:20102010-1_04",
+      "title_mr": "खाजगी साखर कारखान्यांना सहवीजनिर्मिती प्रकल्पासाठी ऊस खरेदीच्या ३ टक्के करात सवलत",
+      "title_en": "Concession of 3 percent in sugarcane purchase tax for private sugar factories for co-generation projects",
+      "issue_date": "2010-10-20",
+      "kind": "A",
+      "dept": "mahind",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-20"
@@ -443,6 +471,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_20102010-1_05",
+      "search_id": "cab:20102010-1_05",
+      "title_mr": "राज्याचे नाव उज्ज्वल केलेल्या खेळाडूंना शासकीय सेवेत थेट नियुक्ती",
+      "title_en": "Direct appointment in government service for sportspersons who bring glory to the state",
+      "issue_date": "2010-10-20",
+      "kind": "U",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-20"
@@ -505,6 +540,13 @@
     {
       "number": 6,
       "id": "MAHCABDEC_20102010-1_06",
+      "search_id": "cab:20102010-1_06",
+      "title_mr": "माध्यमिक, उच्च माध्यमिक शाळांमध्ये `पर्यावरण सेवा योजना राबविण्याचा निर्णय",
+      "title_en": "Decision to implement 'Paryavaran Seva Yojana' in secondary and higher secondary schools",
+      "issue_date": "2010-10-20",
+      "kind": "A",
+      "dept": "mahenv",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-20"
@@ -590,6 +632,13 @@
     {
       "number": 7,
       "id": "MAHCABDEC_20102010-1_07",
+      "search_id": "cab:20102010-1_07",
+      "title_mr": "ग्रामीण दुर्गम भागात ग्राम न्यायालये स्थापन करण्याचा निर्णय",
+      "title_en": "Decision to establish Gram Nyayalayas in rural and remote areas",
+      "issue_date": "2010-10-20",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-20"
@@ -685,6 +734,13 @@
     {
       "number": 8,
       "id": "MAHCABDEC_20102010-1_08",
+      "search_id": "cab:20102010-1_08",
+      "title_mr": "सीबीआयचे खटले चालविण्यासाठी राज्यात सहा न्यायालये स्थापन करण्यास राज्य मंत्रीमंडळाची मान्यता",
+      "title_en": "State Cabinet approval to establish six courts in the state to conduct CBI cases",
+      "issue_date": "2010-10-20",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-20"

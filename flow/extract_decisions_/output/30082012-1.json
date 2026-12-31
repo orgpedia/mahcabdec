@@ -44,6 +44,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_30082012-1_01",
+      "search_id": "cab:30082012-1_01",
+      "title_mr": "१५ सप्टेंबरपूर्वी नजर पैसेवारीची प्रक्रिया पूर्ण करणार",
+      "title_en": "Process of Nazar Paisewari to be completed before 15 September",
+      "issue_date": "2012-08-30",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 88,
         "date": "2012-08-30"
@@ -200,6 +207,7 @@
     {
       "number": 2,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 88,
         "date": "2012-08-30"

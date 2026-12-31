@@ -63,6 +63,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_04102012-1_01",
+      "search_id": "cab:04102012-1_01",
+      "title_mr": "ग्रामपंचायतीच्या राखीव जागांकरिता जात वैधता प्रमाणपत्र सहा महिन्यात सादर करण्यास मान्यता",
+      "title_en": "Approval to submit caste validity certificate within six months for reserved seats of Gram Panchayats",
+      "issue_date": "2012-10-04",
+      "kind": "A",
+      "dept": "mahrural",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 91,
         "date": "2012-10-04"
@@ -123,6 +130,16 @@
     {
       "number": 2,
       "id": "MAHCABDEC_04102012-1_02",
+      "search_id": "cab:04102012-1_02",
+      "title_mr": "राज्यात सरासरीच्या ८९ टक्के पाऊस",
+      "title_en": "89 percent of average rainfall in the state",
+      "issue_date": "2012-10-04",
+      "kind": "R",
+      "dept": "mahagri",
+      "depts": [
+        "mahwater"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 91,
         "date": "2012-10-04"
@@ -228,6 +245,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_04102012-1_03",
+      "search_id": "cab:04102012-1_03",
+      "title_mr": "बाबासाहेब कुपेकर यांना मंत्रिमंडळाची श्रद्धांजली",
+      "title_en": "Cabinet pays tribute to Babasaheb Kupekar",
+      "issue_date": "2012-10-04",
+      "kind": "R",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 91,
         "date": "2012-10-04"

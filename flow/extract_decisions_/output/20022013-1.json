@@ -62,6 +62,16 @@
     {
       "number": 1,
       "id": "MAHCABDEC_20022013-1_01",
+      "search_id": "cab:20022013-1_01",
+      "title_mr": "मंत्र्यांचे एक महिन्याचे वेतन दुष्काळग्रस्तांसाठी व मार्चअखेरपर्यंत रात्री भारनियमन नाही",
+      "title_en": "Ministers' one month's salary for drought-affected people and no load shedding at night until the end of March",
+      "issue_date": "2013-02-20",
+      "kind": "A",
+      "dept": "mahrev",
+      "depts": [
+        "mahind"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 108,
         "date": "2013-02-20"
@@ -189,6 +199,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_20022013-1_02",
+      "search_id": "cab:20022013-1_02",
+      "title_mr": "प्रकल्प बाधितांचे पुनर्वसन करताना बहिणींना मिळणार समान हक्क",
+      "title_en": "Sisters to get equal rights while rehabilitating project-affected persons",
+      "issue_date": "2013-02-20",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 108,
         "date": "2013-02-20"
@@ -242,6 +259,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_20022013-1_03",
+      "search_id": "cab:20022013-1_03",
+      "title_mr": "पामतेलाचा पुरवठा ५० रूपये प्रतिलिटर दराने करण्याचा निर्णय",
+      "title_en": "Decision to supply palm oil at the rate of 50 rupees per litre",
+      "issue_date": "2013-02-20",
+      "kind": "A",
+      "dept": "mahfood",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 108,
         "date": "2013-02-20"

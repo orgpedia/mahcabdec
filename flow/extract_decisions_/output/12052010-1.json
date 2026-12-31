@@ -30,6 +30,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_12052010-1_01",
+      "search_id": "cab:12052010-1_01",
+      "title_mr": "महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार हमी योजनेत सुधारणा करण्याचा निर्णय काजू प्रक्रिया उद्योगास प्रोत्साहन.",
+      "title_en": "Decision to amend Mahatma Gandhi National Rural Employment Guarantee Scheme, boost to cashew processing industry",
+      "issue_date": "2010-05-12",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-05-12"
@@ -93,6 +100,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_12052010-1_02",
+      "search_id": "cab:12052010-1_02",
+      "title_mr": "महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार हमी योजनेत सुधारणा करण्याचा निर्णय",
+      "title_en": "Decision to amend Mahatma Gandhi National Rural Employment Guarantee Scheme",
+      "issue_date": "2010-05-12",
+      "kind": "A",
+      "dept": "mahplan",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-05-12"
@@ -201,6 +215,16 @@
     {
       "number": 3,
       "id": "MAHCABDEC_12052010-1_03",
+      "search_id": "cab:12052010-1_03",
+      "title_mr": "काजू प्रक्रिया उद्योगास प्रोत्साहन",
+      "title_en": "Boost to cashew processing industry",
+      "issue_date": "2010-05-12",
+      "kind": "A",
+      "dept": "mahind",
+      "depts": [
+        "mahfin"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-05-12"
@@ -265,6 +289,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_12052010-1_04",
+      "search_id": "cab:12052010-1_04",
+      "title_mr": "बेदाणा व मनुका वरील मूल्यवर्धित कराचा दर शुन्य टक्के",
+      "title_en": "Value Added Tax rate on bedana and raisins zero percent",
+      "issue_date": "2010-05-12",
+      "kind": "A",
+      "dept": "mahfin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-05-12"
@@ -311,6 +342,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_12052010-1_05",
+      "search_id": "cab:12052010-1_05",
+      "title_mr": "शासकीय वैद्यकीय महाविद्यालयात १४ नवीन पदे",
+      "title_en": "14 new posts in Government Medical College",
+      "issue_date": "2010-05-12",
+      "kind": "A",
+      "dept": "mahmed",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-05-12"
@@ -380,6 +418,13 @@
     {
       "number": 6,
       "id": "MAHCABDEC_12052010-1_06",
+      "search_id": "cab:12052010-1_06",
+      "title_mr": "इमारत व इतर बांधकाम कामगार कल्याण उपकर राज्यात प्रभावीपणे वसूल करण्यासंदर्भातील कार्यपध्दती निश्चित करणेबाबत",
+      "title_en": "Regarding determination of procedure for effective recovery of Building and Other Construction Workers' Welfare Cess in the state",
+      "issue_date": "2010-05-12",
+      "kind": "A",
+      "dept": "mahind",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-05-12"

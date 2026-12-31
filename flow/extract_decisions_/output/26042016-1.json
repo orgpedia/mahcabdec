@@ -84,6 +84,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_26042016-1_01",
+      "search_id": "cab:26042016-1_01",
+      "title_mr": "पुनर्गठित पीक कर्जाच्या पहिल्या हप्त्यास मुदतवाढीसह खरीप-२०१५ च्या कर्जाचे पुनर्गठन करून शासन व्याज भरणार",
+      "title_en": "Extension for first installment of restructured crop loan, government to pay interest by restructuring Kharif-2015 loan",
+      "issue_date": "2016-04-26",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 81,
         "date": "2016-04-26"
@@ -174,6 +181,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_26042016-1_02",
+      "search_id": "cab:26042016-1_02",
+      "title_mr": "राज्यातील डाळींच्या दरावर नियंत्रणासाठी सरकारचे पाऊल",
+      "title_en": "Government's step to control pulse prices in the state",
+      "issue_date": "2016-04-26",
+      "kind": "A",
+      "dept": "mahfood",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 81,
         "date": "2016-04-26"
@@ -235,6 +249,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_26042016-1_03",
+      "search_id": "cab:26042016-1_03",
+      "title_mr": "सोनसाखळी हिसकावून चोरणाऱ्यांना आता कडक शिक्षा",
+      "title_en": "Strict punishment now for those snatching and stealing gold chains",
+      "issue_date": "2016-04-26",
+      "kind": "A",
+      "dept": "mahhome",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 81,
         "date": "2016-04-26"
@@ -319,6 +340,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_26042016-1_04",
+      "search_id": "cab:26042016-1_04",
+      "title_mr": "वन विकास महामंडळाच्या कर्मचाऱ्यांना पाचव्या वेतन आयोगानुसार थकबाकी मंजूर",
+      "title_en": "Arrears as per Fifth Pay Commission approved for Forest Development Corporation employees",
+      "issue_date": "2016-04-26",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 81,
         "date": "2016-04-26"
@@ -369,6 +397,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_26042016-1_05",
+      "search_id": "cab:26042016-1_05",
+      "title_mr": "उप अभियंता/कनिष्ठ अभियंता/आरेखक/लेखा सहाय्यक संवर्गातील कर्मचाऱ्यांना चौथ्या वेतन आयोगानुसार थकबाकी मिळणार",
+      "title_en": "Employees in Deputy Engineer/Junior Engineer/Draftsman/Accounts Assistant cadre will get arrears as per Fourth Pay Commission",
+      "issue_date": "2016-04-26",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 81,
         "date": "2016-04-26"
@@ -419,6 +454,18 @@
     {
       "number": 6,
       "id": "MAHCABDEC_26042016-1_06",
+      "search_id": "cab:26042016-1_06",
+      "title_mr": "राज्यात १७ टक्के पाणीसाठा शिल्लक, साडेतीन हजार गावे, सहा हजार वाड्यांना टँकरने पाणीपुरवठा",
+      "title_en": "17 percent water storage remains in the state, water supply by tankers to three and a half thousand villages, six thousand wadis",
+      "issue_date": "2016-04-26",
+      "kind": "R",
+      "dept": "mahwater",
+      "depts": [
+        "mahsanit",
+        "mahplan",
+        "mahagri"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 81,
         "date": "2016-04-26"

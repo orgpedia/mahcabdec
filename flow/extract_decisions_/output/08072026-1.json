@@ -165,6 +165,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_08072026-1_01",
+      "search_id": "cab:08072026-1_01",
+      "title_mr": "कल्याण डोंबिवलीतील दावडी येथील खेळाच्या जागेच्या आरक्षणात बदल",
+      "title_en": "Change in reservation of playground at Davdi in Kalyan Dombivli",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -227,6 +234,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_08072026-1_02",
+      "search_id": "cab:08072026-1_02",
+      "title_mr": "नाशिकमधील मौजे चेहेडी येथील क्रोडांगणाच्या आरक्षणात बदल",
+      "title_en": "Change in reservation of playground at Mauje Chehedi in Nashik",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -280,6 +294,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_08072026-1_03",
+      "search_id": "cab:08072026-1_03",
+      "title_mr": "महाराष्ट्र फळांचे रोपमळे (नियमन) अधिनियम, १९६९ मध्ये सुधारणा करण्यास मान्यता",
+      "title_en": "Approval to amend the Maharashtra Fruit Nurseries (Regulation) Act, 1969",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -361,6 +382,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_08072026-1_04",
+      "search_id": "cab:08072026-1_04",
+      "title_mr": "उद्योग विभागाच्या संस्थात्मक पुनर॑चनेस मान्यता",
+      "title_en": "Approval for institutional restructuring of Industries Department",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahind",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -438,6 +466,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_08072026-1_05",
+      "search_id": "cab:08072026-1_05",
+      "title_mr": "\"विकसित महाराष्ट्र-२०३०' कृती आराखड्यास तत्त्वतः मान्यता",
+      "title_en": "In-principle approval to 'Viksit Maharashtra-2030' action plan",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahplan",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -506,6 +541,13 @@
     {
       "number": 6,
       "id": "MAHCABDEC_08072026-1_06",
+      "search_id": "cab:08072026-1_06",
+      "title_mr": "नागपूर-रामटेक येथील श्री राम मंदिर देवस्थानासाठी स्वतंत्र विशवस्तव्यवस्था",
+      "title_en": "Independent trust system for Shri Ram Mandir Devasthan at Nagpur-Ramtek",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -559,6 +601,13 @@
     {
       "number": 7,
       "id": "MAHCABDEC_08072026-1_07",
+      "search_id": "cab:08072026-1_07",
+      "title_mr": "तिरूपती देवस्थानास वांद्रे येथील जमीन देण्यास मान्यता",
+      "title_en": "Approval to allot land at Bandra to Tirupati Devasthan",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -610,6 +659,13 @@
     {
       "number": 8,
       "id": "MAHCABDEC_08072026-1_08",
+      "search_id": "cab:08072026-1_08",
+      "title_mr": "स्वामित्व योजनेसाठी वितरित निधी भूमी अभिलेख विभागाकडेच",
+      "title_en": "Funds disbursed for SVAMITVA scheme to remain with Land Records Department",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -674,6 +730,13 @@
     {
       "number": 9,
       "id": "MAHCABDEC_08072026-1_09",
+      "search_id": "cab:08072026-1_09",
+      "title_mr": "सोलापूरातील ८१३ मिळकती अधिमूल्य आकारून फ्री होल्ड करण्यास मान्यता",
+      "title_en": "Approval to make 813 properties in Solapur freehold by charging premium",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -724,6 +787,13 @@
     {
       "number": 10,
       "id": "MAHCABDEC_08072026-1_10",
+      "search_id": "cab:08072026-1_10",
+      "title_mr": "महसूल अधिकाऱ्यांच्या सेवाप्रवेश नियमास मान्यता",
+      "title_en": "Approval to service recruitment rules of revenue officers",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -774,6 +844,13 @@
     {
       "number": 11,
       "id": "MAHCABDEC_08072026-1_11",
+      "search_id": "cab:08072026-1_11",
+      "title_mr": "महाराष्ट्र अनुसूचित जाती,जमाती अधिनियमामध्ये सुधारणा करण्यास मान्यता",
+      "title_en": "Approval to amend Maharashtra Scheduled Castes and Scheduled Tribes Act",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahtrib",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -828,6 +905,13 @@
     {
       "number": 12,
       "id": "MAHCABDEC_08072026-1_12",
+      "search_id": "cab:08072026-1_12",
+      "title_mr": "उल्लेखनीय कामगिरी करणाऱ्या खेळाडूंना पुरस्काराच्या सुधारित योजनेस मान्यता",
+      "title_en": "Approval to revised award scheme for sportspersons with remarkable achievements",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahedu",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -878,6 +962,13 @@
     {
       "number": 13,
       "id": "MAHCABDEC_08072026-1_13",
+      "search_id": "cab:08072026-1_13",
+      "title_mr": "महिलांसाठीच्या पिंक ई-रिक्षासाठीचे अनुदान दुप्पट करणार अनुदान २० टक्क्यांवरून ४० टक्के करण्यास मान्यता",
+      "title_en": "Subsidy for pink e-rickshaws for women to be doubled, approval to increase subsidy from 20 percent to 40 percent",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahwom",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"
@@ -943,6 +1034,13 @@
     {
       "number": 14,
       "id": "MAHCABDEC_08072026-1_14",
+      "search_id": "cab:08072026-1_14",
+      "title_mr": "नाशिक येथे भुजबळ स्कील टेक विद्यापीठ स्थापन करण्यास मान्यता",
+      "title_en": "Approval to establish Bhujbal Skill Tech University at Nashik",
+      "issue_date": "2026-07-08",
+      "kind": "A",
+      "dept": "mahskill",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2026-07-08"

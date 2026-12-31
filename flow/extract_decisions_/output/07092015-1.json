@@ -54,6 +54,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_07092015-1_01",
+      "search_id": "cab:07092015-1_01",
+      "title_mr": "परभणी, अहमदनगर, सोलापूर जिल्ह्यात चारा छावण्या सुरू करण्याचा निर्णय",
+      "title_en": "Decision to start fodder camps in Parbhani, Ahmednagar and Solapur districts",
+      "issue_date": "2015-09-07",
+      "kind": "R",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 46,
         "date": "2015-09-07"
@@ -119,6 +126,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_07092015-1_02",
+      "search_id": "cab:07092015-1_02",
+      "title_mr": "एमआयडीसीची परवानगी घेतलेल्या उद्योगांना पालिकांच्या परवानगीची आवश्यकता नाही",
+      "title_en": "Industries having taken MIDC permission do not require permission of municipal bodies",
+      "issue_date": "2015-09-07",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 46,
         "date": "2015-09-07"
@@ -196,6 +210,16 @@
     {
       "number": 3,
       "id": "MAHCABDEC_07092015-1_03",
+      "search_id": "cab:07092015-1_03",
+      "title_mr": "राज्यात सरासरीच्या ५५ टक्के पाऊस, ४९ टक्के पाणीसाठा",
+      "title_en": "55 percent of average rainfall in state, 49 percent water storage",
+      "issue_date": "2015-09-07",
+      "kind": "R",
+      "dept": "mahagri",
+      "depts": [
+        "mahrev"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 46,
         "date": "2015-09-07"

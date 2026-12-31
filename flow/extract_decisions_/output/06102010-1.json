@@ -30,6 +30,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_06102010-1_01",
+      "search_id": "cab:06102010-1_01",
+      "title_mr": "सवलतीच्या दरात ५ जीवनावश्यक वस्तूंच्या वितरणाची योजना डिसेंबर, २०१० पर्यन्त चालू राहणार.",
+      "title_en": "Scheme for distribution of 5 essential commodities at concessional rates to continue till December, 2010",
+      "issue_date": "2010-10-06",
+      "kind": "U",
+      "dept": "mahfood",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-06"
@@ -115,6 +122,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_06102010-1_02",
+      "search_id": "cab:06102010-1_02",
+      "title_mr": "सवलतीच्या दरात ५ जीवनावश्यक वस्तूंच्या वितरणाची योजना डिसेबर, २०१० पर्यन्त चालू राहणार",
+      "title_en": "Scheme for distribution of 5 essential commodities at concessional rates to continue till December, 2010",
+      "issue_date": "2010-10-06",
+      "kind": "A",
+      "dept": "mahfood",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-06"
@@ -206,6 +220,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_06102010-1_03",
+      "search_id": "cab:06102010-1_03",
+      "title_mr": "ट्रायसेम व लघु औद्योगिक प्रशिक्षण संस्थेतील कंत्राटी कर्मचाऱ्यांच्या मानधनात वाढ",
+      "title_en": "Increase in honorarium of contractual employees in TRYSEM and Small Industrial Training Institutes",
+      "issue_date": "2010-10-06",
+      "kind": "A",
+      "dept": "mahrural",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-06"
@@ -302,6 +323,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_06102010-1_04",
+      "search_id": "cab:06102010-1_04",
+      "title_mr": "औष्णिक विद्युत व नैसर्गिक वायुवर आधारित प्रकल्प उभारणीसाठी संयुक्त उपक्रम कंपनी स्थापण्यास मान्यता",
+      "title_en": "Approval to establish a joint venture company for setting up thermal power and natural gas-based projects",
+      "issue_date": "2010-10-06",
+      "kind": "A",
+      "dept": "mahind",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-06"
@@ -369,6 +397,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_06102010-1_05",
+      "search_id": "cab:06102010-1_05",
+      "title_mr": "केद्र पुरस्कृत आणि राज्याच्या योजनांच्या प्रभावी अंमलबजावणीच्या संनियंत्रणाकरिता कार्यक्रम सनियंत्रण व मूल्यमापन प्रणाली",
+      "title_en": "Programme Monitoring and Evaluation System for monitoring effective implementation of Centrally sponsored and state schemes",
+      "issue_date": "2010-10-06",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-06"
@@ -428,6 +463,16 @@
     {
       "number": 6,
       "id": "MAHCABDEC_06102010-1_06",
+      "search_id": "cab:06102010-1_06",
+      "title_mr": "ग्रामीण भागातील रस्त्यांवर सौर दिव्याचे खांब बसविण्याच्या योजनेला मान्यता",
+      "title_en": "Approval to scheme for installing solar street light poles on roads in rural areas",
+      "issue_date": "2010-10-06",
+      "kind": "A",
+      "dept": "mahrural",
+      "depts": [
+        "mahind"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-06"
@@ -510,6 +555,16 @@
     {
       "number": 7,
       "id": "MAHCABDEC_06102010-1_07",
+      "search_id": "cab:06102010-1_07",
+      "title_mr": "आशियायी विकास बॅक (D8) सहाय्यीत 'कृषि व्यापारविषयक पायाभूत सुविधा विकास गुंतवणूक कार्यक्रम (AB1D1P)' या प्रकल्पास मान्यता",
+      "title_en": "Approval for Asian Development Bank (ADB) assisted 'Agribusiness Infrastructure Development Investment Program (ABIDIP)' project",
+      "issue_date": "2010-10-06",
+      "kind": "A",
+      "dept": "mahcoop",
+      "depts": [
+        "mahagri"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-06"
@@ -567,6 +622,13 @@
     {
       "number": 8,
       "id": "MAHCABDEC_06102010-1_08",
+      "search_id": "cab:06102010-1_08",
+      "title_mr": "उभारणीखालील १२५० टी.सी.डी. क्षमतेच्या सहकारी साखर कारखान्यांच्या प्रकल्प किमतीत वाढ",
+      "title_en": "Increase in project cost of cooperative sugar factories with 1250 TCD capacity under erection",
+      "issue_date": "2010-10-06",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-06"
@@ -665,6 +727,16 @@
     {
       "number": 9,
       "id": "MAHCABDEC_06102010-1_09",
+      "search_id": "cab:06102010-1_09",
+      "title_mr": "सातारा, सांगली जिल्ह्यातील पवनऊर्जा प्रकल्पग्रस्त शेतकऱ्यांच्या मागण्यांबाबत निर्णय",
+      "title_en": "Decision regarding demands of wind power project affected farmers in Satara and Sangli districts",
+      "issue_date": "2010-10-06",
+      "kind": "A",
+      "dept": "mahind",
+      "depts": [
+        "mahrev"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-06"
@@ -745,6 +817,13 @@
     {
       "number": 10,
       "id": "MAHCABDEC_06102010-1_10",
+      "search_id": "cab:06102010-1_10",
+      "title_mr": "वाशिम येथे जिल्हा न्यायालय स्थापन करण्याचा निर्णय",
+      "title_en": "Decision to establish a District Court at Washim",
+      "issue_date": "2010-10-06",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-06"
@@ -806,6 +885,13 @@
     {
       "number": 11,
       "id": "MAHCABDEC_06102010-1_11",
+      "search_id": "cab:06102010-1_11",
+      "title_mr": "राज्यातील ३१ जिल्ह्यात १०० टक्क्यांपेक्षा अधिक पाऊस ज्वारी, बाजरी पिकांच्या काढणीस सुरुवात",
+      "title_en": "More than 100 percent rainfall in 31 districts of the state, harvesting of jowar and bajra crops begins",
+      "issue_date": "2010-10-06",
+      "kind": "R",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-06"
@@ -858,6 +944,13 @@
     {
       "number": 12,
       "id": "MAHCABDEC_06102010-1_12",
+      "search_id": "cab:06102010-1_12",
+      "title_mr": "राज्यात १४० लाख हेक्टर क्षेत्रात पेरणी",
+      "title_en": "Sowing in 140 lakh hectares of area in the state",
+      "issue_date": "2010-10-06",
+      "kind": "R",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-10-06"

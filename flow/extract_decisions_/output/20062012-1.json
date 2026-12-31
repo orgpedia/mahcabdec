@@ -52,6 +52,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_20062012-1_01",
+      "search_id": "cab:20062012-1_01",
+      "title_mr": "वैद्यकीय अध्यापकांना व्यवसायरोध भत्ता देण्याचा निर्णय",
+      "title_en": "Decision to grant Non-Practicing Allowance to medical teachers",
+      "issue_date": "2012-06-20",
+      "kind": "A",
+      "dept": "mahmed",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 76,
         "date": "2012-06-20"
@@ -115,6 +122,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_20062012-1_02",
+      "search_id": "cab:20062012-1_02",
+      "title_mr": "सार्वजनिक आरोग्य सेवेतील वैद्यकीय अधिकाऱ्यांना व्यवसायरोध भत्ता देण्याचा निर्णय",
+      "title_en": "Decision to grant Non-Practicing Allowance to medical officers in Public Health Service",
+      "issue_date": "2012-06-20",
+      "kind": "A",
+      "dept": "mahhea",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 76,
         "date": "2012-06-20"
@@ -167,6 +181,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_20062012-1_03",
+      "search_id": "cab:20062012-1_03",
+      "title_mr": "राज्यात सरासरीच्या ७४ टक्के पाऊस २ टक्के पेरण्या, ९३ टक्के धरण पाणीसाठा",
+      "title_en": "74 percent of average rainfall in state, 2 percent sowing, 93 percent dam water storage",
+      "issue_date": "2012-06-20",
+      "kind": "R",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 76,
         "date": "2012-06-20"

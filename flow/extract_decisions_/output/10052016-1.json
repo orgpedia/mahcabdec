@@ -54,6 +54,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_10052016-1_01",
+      "search_id": "cab:10052016-1_01",
+      "title_mr": "केंद्र पुरस्कृत कृषी योजनांच्या केंद्र-राज्य हिश्शाची ६०:४० सुत्रानुसार राज्यात अंमलबजावणी करण्यास मान्यता",
+      "title_en": "Approval to implement 60:40 formula for Centre-State share in centrally sponsored agriculture schemes in the state",
+      "issue_date": "2016-05-10",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 83,
         "date": "2016-05-10"
@@ -119,6 +126,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_10052016-1_02",
+      "search_id": "cab:10052016-1_02",
+      "title_mr": "खाजगी मिळकत आरक्षणातून वगळण्याचा निर्णय",
+      "title_en": "Decision to delete private property from reservation",
+      "issue_date": "2016-05-10",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 83,
         "date": "2016-05-10"
@@ -170,6 +184,18 @@
     {
       "number": 3,
       "id": "MAHCABDEC_10052016-1_03",
+      "search_id": "cab:10052016-1_03",
+      "title_mr": "राज्यात १५ टक्के पाणीसाठा शिल्लक, साडेदहा हजार गावे-वाड्यांना टँकरने पाणीपुरवठा",
+      "title_en": "15 percent water storage left in the state, water supply by tankers to ten and a half thousand villages and hamlets",
+      "issue_date": "2016-05-10",
+      "kind": "R",
+      "dept": "mahwater",
+      "depts": [
+        "mahsanit",
+        "mahplan",
+        "mahagri"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 83,
         "date": "2016-05-10"

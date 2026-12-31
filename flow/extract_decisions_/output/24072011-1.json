@@ -28,6 +28,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_24072011-1_01",
+      "search_id": "cab:24072011-1_01",
+      "title_mr": "२४ जुलै २०१९ ते १२ आँगस्ट २०१९ पर्यंत",
+      "title_en": "From 24 July 2019 to 12 August 2019",
+      "issue_date": "2011-07-24",
+      "kind": "U",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null

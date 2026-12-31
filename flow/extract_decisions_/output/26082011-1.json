@@ -35,6 +35,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_26082011-1_01",
+      "search_id": "cab:26082011-1_01",
+      "title_mr": "राज्य मंत्रिमंडळाचे निर्णय",
+      "title_en": "State cabinet decisions",
+      "issue_date": "2011-08-26",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 41,
         "date": "2011-08-26"
@@ -76,6 +83,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_26082011-1_02",
+      "search_id": "cab:26082011-1_02",
+      "title_mr": "नागपूर महापालिकेमध्ये आता १४५ सदस्य राज्य मंत्रिमंडळाची मान्यता",
+      "title_en": "Now 145 members in Nagpur Municipal Corporation, state cabinet's approval",
+      "issue_date": "2011-08-26",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 41,
         "date": "2011-08-26"

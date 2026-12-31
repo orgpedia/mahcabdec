@@ -91,6 +91,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_05102011-1_01",
+      "search_id": "cab:05102011-1_01",
+      "title_mr": "भूसंपादन मोबदल्याबाबतची न्यायालयात प्रलंबित प्रकरणे निकाली काढण्यासाठी उच्चाधिकार समिती",
+      "title_en": "High-powered committee to dispose of court-pending cases regarding land acquisition compensation",
+      "issue_date": "2011-10-05",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 46,
         "date": "2011-10-05"
@@ -195,6 +202,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_05102011-1_02",
+      "search_id": "cab:05102011-1_02",
+      "title_mr": "महादई खोऱ्याच्या बृहत आराखडा आणि पाणी तंटा विशेष कक्ष उभारण्यास मान्यता",
+      "title_en": "Approval to establish a master plan and water dispute special cell for the Mahadayi basin",
+      "issue_date": "2011-10-05",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 46,
         "date": "2011-10-05"
@@ -263,6 +277,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_05102011-1_03",
+      "search_id": "cab:05102011-1_03",
+      "title_mr": "आठ अनुदानित अशासकीय शारीरिक शिक्षण महाविद्यालयातील शिक्षक कर्मचाऱ्यांना सहावा वेतन आयोग लागू करण्याचा निर्णय",
+      "title_en": "Decision to implement the Sixth Pay Commission for teaching staff in eight aided non-government physical education colleges",
+      "issue_date": "2011-10-05",
+      "kind": "A",
+      "dept": "mahedu",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 46,
         "date": "2011-10-05"
@@ -317,6 +338,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_05102011-1_04",
+      "search_id": "cab:05102011-1_04",
+      "title_mr": "राज्य निवडणूक आयुक्तांच्या अतिरिक्त निवृत्तीवेतनाच्या दरात सुधारणा",
+      "title_en": "Revision in the rate of additional pension of the State Election Commissioner",
+      "issue_date": "2011-10-05",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 46,
         "date": "2011-10-05"
@@ -400,6 +428,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_05102011-1_05",
+      "search_id": "cab:05102011-1_05",
+      "title_mr": "रोहा येथील पदव्युत्तर काढणी पश्चात व्यवस्थापन संस्थेसाठी पदे निर्माण करण्यास मान्यता",
+      "title_en": "Approval to create posts for Post Graduate Institute of Post Harvest Management at Roha",
+      "issue_date": "2011-10-05",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 46,
         "date": "2011-10-05"
@@ -607,6 +642,7 @@
     {
       "number": 6,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 46,
         "date": "2011-10-05"

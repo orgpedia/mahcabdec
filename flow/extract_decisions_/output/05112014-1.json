@@ -33,6 +33,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_05112014-1_01",
+      "search_id": "cab:05112014-1_01",
+      "title_mr": "मा.राज्यपालांच्या अभिभाषणाबाबत बैठक.",
+      "title_en": "Meeting regarding the Hon'ble Governor's address",
+      "issue_date": "2014-11-05",
+      "kind": "U",
+      "dept": "mahpar",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 3,
         "date": "2014-11-05"

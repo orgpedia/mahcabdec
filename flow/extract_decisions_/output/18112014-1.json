@@ -75,6 +75,16 @@
     {
       "number": 1,
       "id": "MAHCABDEC_18112014-1_01",
+      "search_id": "cab:18112014-1_01",
+      "title_mr": "अवकाळी पावसामुळे झालेल्या नुकसानाच्या मदतीसाठी केंद्राकडे आठवडाभरात प्रतिवेदन पाठविण्याचा मंत्रिमंडळाचा निर्णय",
+      "title_en": "Cabinet decision to send memorandum to the Centre within a week for assistance regarding losses caused by unseasonal rains",
+      "issue_date": "2014-11-18",
+      "kind": "R",
+      "dept": "mahrev",
+      "depts": [
+        "mahagri"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 5,
         "date": "2014-11-18"
@@ -178,6 +188,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_18112014-1_02",
+      "search_id": "cab:18112014-1_02",
+      "title_mr": "महाअधिवक्तापदी सुनिल मनोहर यांच्या नियुक्तीस मान्यता",
+      "title_en": "Approval to appointment of Sunil Manohar as Advocate General",
+      "issue_date": "2014-11-18",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 5,
         "date": "2014-11-18"
@@ -237,6 +254,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_18112014-1_03",
+      "search_id": "cab:18112014-1_03",
+      "title_mr": "राज्यात १७९ न्यायाधीशांची पदे निर्माण करणार",
+      "title_en": "179 posts of judges to be created in the state",
+      "issue_date": "2014-11-18",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 5,
         "date": "2014-11-18"
@@ -302,6 +326,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_18112014-1_04",
+      "search_id": "cab:18112014-1_04",
+      "title_mr": "अ आणि ब सहकारी संस्थांच्या निवडणुका जून २०१५ पर्यंत पूर्ण करणार",
+      "title_en": "Elections of A and B cooperative societies to be completed by June 2015",
+      "issue_date": "2014-11-18",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 5,
         "date": "2014-11-18"

@@ -1,0 +1,95 @@
+{
+  "format": "mahcabdec-decisions/1",
+  "record_key": "23062026-1",
+  "title": {
+    "mr": "विधानमंडळाचे पावसाळी अधिवेशन – जून - जुलै २०२६ (बैठक क्र. २४ ते २७)",
+    "en": "Monsoon Session of the Legislature – June–July 2026 (Meeting No. 24 to 27)"
+  },
+  "date": "2026-06-23",
+  "meetings": [
+    {
+      "number": 24,
+      "date": null
+    },
+    {
+      "number": 25,
+      "date": null
+    },
+    {
+      "number": 26,
+      "date": null
+    },
+    {
+      "number": 27,
+      "date": null
+    }
+  ],
+  "source": {
+    "url": "https://maharashtra.gov.in/Upload/PDF/Monsoon-Session-Legislature%20%E2%80%93June%E2%80%93July-2026-Meeting-24-to-27.pdf",
+    "sha256": "11e38ee24d26b431100f4bb3193b173fb0679f937151bebd37913ff342665b22",
+    "pages": 1
+  },
+  "govdoc": {
+    "file": "23062026-1.pdf.govdoc.json.zst",
+    "file_id": "f_11e38ee24d26b431"
+  },
+  "text_from": "ocr",
+  "counts": {
+    "index_entries": 0,
+    "index_entries_matched": 0,
+    "decisions": 1
+  },
+  "flags": [],
+  "index": [],
+  "decisions": [
+    {
+      "number": 1,
+      "id": "MAHCABDEC_23062026-1_01",
+      "left_out": "the PDF has no decisions yet",
+      "meeting": {
+        "number": null,
+        "date": null
+      },
+      "index_serial": null,
+      "departments": [
+        {
+          "code": "general_administration",
+          "mr": "सामान्य प्रशासन",
+          "en": "General Administration"
+        }
+      ],
+      "department_printed": null,
+      "subject": "विधानमंडळाचे पावसाळी अधिवेशन – जून - जुलै २०२६ (बैठक क्र. २४ ते २७)",
+      "subject_in_index": null,
+      "kicker": null,
+      "outcome": "approved",
+      "topics": [],
+      "decision_text": [
+        "(या कालावधीतील मंत्रिमंडळ निर्णय अद्यावत करण्यात येत आहेत)"
+      ],
+      "amounts": [],
+      "posts": [],
+      "acts": [],
+      "districts": [],
+      "paragraphs": [
+        {
+          "block": "r6.b4",
+          "page": 1,
+          "text": "(या कालावधीतील मंत्रिमंडळ निर्णय अद्यावत करण्यात येत आहेत)"
+        }
+      ],
+      "pages": [
+        1,
+        1
+      ],
+      "text_from": "ocr",
+      "flags": [
+        "read_by_ocr",
+        "department_inferred",
+        "subject_corrected",
+        "subject_en_corrected"
+      ],
+      "subject_en": "Monsoon Session of the Legislature – June–July 2026 (Meeting No. 24 to 27)"
+    }
+  ]
+}

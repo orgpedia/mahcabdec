@@ -158,6 +158,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_28102025-1_01",
+      "search_id": "cab:28102025-1_01",
+      "title_mr": "विकसित महाराष्ट्र - २०४७ व्हिजन डॉक्युमेंटला मान्यता अंमलबजावणीसाठी मुख्यमंत्री यांच्या अध्यक्षतेखाली व्हिजन मॅनेजमेंट युनिट",
+      "title_en": "Approval for Developed Maharashtra - 2047 Vision Document, Vision Management Unit under the chairmanship of Chief Minister for implementation",
+      "issue_date": "2025-10-28",
+      "kind": "A",
+      "dept": "mahplan",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 42,
         "date": "2025-10-28"
@@ -256,6 +263,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_28102025-1_02",
+      "search_id": "cab:28102025-1_02",
+      "title_mr": "सोलापूर-तुळजापूर-धाराशिव नवीन ब्रॉडगेज रेल्वे मार्गाकरीता ९ हजार ६४७ कोटी ८७ लाखांचा अधिकचा निधी",
+      "title_en": "Additional funds of 9 thousand 647 crore 87 lakh for Solapur-Tuljapur-Dharashiv new broad gauge railway line",
+      "issue_date": "2025-10-28",
+      "kind": "A",
+      "dept": "mahhome",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 42,
         "date": "2025-10-28"
@@ -334,6 +348,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_28102025-1_03",
+      "search_id": "cab:28102025-1_03",
+      "title_mr": "राजशिष्टाचार उपविभागाचा विस्तार, तीन नवीन कार्यासने गुंतवणूक, आंतरराष्ट्रीय संपर्क, परदेशस्थ नागरिकांसाठी सुविधा",
+      "title_en": "Expansion of Protocol Sub-Division, three new desks, facilities for investment, international contact, overseas citizens",
+      "issue_date": "2025-10-28",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 42,
         "date": "2025-10-28"
@@ -396,6 +417,16 @@
     {
       "number": 4,
       "id": "MAHCABDEC_28102025-1_04",
+      "search_id": "cab:28102025-1_04",
+      "title_mr": "(नगरविकास विभाग ग्रामविकास विभाग) स्थानिक स्वराज्य संस्था निवडणुकीत उमेदवारांना जात वैधता प्रमाणपत्र सादर करण्यास सहा महिन्यांची मुदत मिळणार",
+      "title_en": "(Urban Development Department Rural Development Department) Candidates to get six months' time to submit caste validity certificate in local self-government body elections",
+      "issue_date": "2025-10-28",
+      "kind": "A",
+      "dept": "mahurb",
+      "depts": [
+        "mahrural"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 42,
         "date": "2025-10-28"
@@ -484,6 +515,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_28102025-1_05",
+      "search_id": "cab:28102025-1_05",
+      "title_mr": "शिरपूर येथे जिल्हा व अतिरिक्त सत्र न्यायालयासह दिवाणी न्यायालय वरिष्ठ स्तर स्थापन करणार",
+      "title_en": "District and Additional Sessions Court along with Civil Court Senior Division to be established at Shirpur",
+      "issue_date": "2025-10-28",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 42,
         "date": "2025-10-28"
@@ -546,6 +584,13 @@
     {
       "number": 6,
       "id": "MAHCABDEC_28102025-1_06",
+      "search_id": "cab:28102025-1_06",
+      "title_mr": "वाशिम जिल्ह्यातील सुविदे फाउंडेशनच्या जमीन भाडेपट्टयाच्या नुतनीकरणास मान्यता",
+      "title_en": "Approval for renewal of land lease of Suvide Foundation in Washim district",
+      "issue_date": "2025-10-28",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 42,
         "date": "2025-10-28"

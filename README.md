@@ -65,7 +65,7 @@ orgpedia/template.mahdept) need a GitHub login that can read them.
 
 <!-- status: written by `make status` -->
 
-As of 2026-12-31T10:13:52Z.
+As of 2026-12-31T10:24:13Z.
 
 | year | decisions | downloaded | on the dataset | on the Wayback Machine | on archive.org | download failed | Wayback pending |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -86,7 +86,7 @@ As of 2026-12-31T10:13:52Z.
 | 2023 | 25 | 25 | 25 | 25 | 0 | 0 | 0 |
 | 2024 | 31 | 31 | 31 | 31 | 0 | 0 | 0 |
 | 2025 | 47 | 47 | 47 | 47 | 11 | 0 | 0 |
-| 2026 | 50 | 49 | 49 | 41 | 44 | 0 | 3 |
-| **all** | **601** | **598** | **598** | **587** | **55** | **2** | **4** |
+| 2026 | 50 | 50 | 50 | 41 | 44 | 0 | 3 |
+| **all** | **601** | **599** | **599** | **587** | **55** | **2** | **4** |
 
 <!-- /status -->

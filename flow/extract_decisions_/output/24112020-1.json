@@ -64,6 +64,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_24112020-1_01",
+      "search_id": "cab:24112020-1_01",
+      "title_mr": "धान उत्पादकांना ७०० रुपये प्रति क्विंटल प्रोत्साहन",
+      "title_en": "Incentive of Rs 700 per quintal to paddy producers",
+      "issue_date": "2020-11-24",
+      "kind": "A",
+      "dept": "mahfood",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 45,
         "date": "2020-11-24"
@@ -140,6 +147,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_24112020-1_02",
+      "search_id": "cab:24112020-1_02",
+      "title_mr": "शुक्रवारपासून (२७ नोव्हेंबर २०२०) कापूस खरेदी केंद्रे सुरु",
+      "title_en": "Cotton procurement centres open from Friday (27 November 2020)",
+      "issue_date": "2020-11-24",
+      "kind": "U",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 45,
         "date": "2020-11-24"
@@ -197,6 +211,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_24112020-1_03",
+      "search_id": "cab:24112020-1_03",
+      "title_mr": "सिंधुदूर्ग येथे नवीन शासकीय वैद्यकीय महाविद्यालय आणि ५०० रुग्ण खाटांचे रुग्णालय",
+      "title_en": "New Government Medical College and 500-bed hospital at Sindhudurg",
+      "issue_date": "2020-11-24",
+      "kind": "A",
+      "dept": "mahmed",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 45,
         "date": "2020-11-24"

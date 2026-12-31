@@ -54,6 +54,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_01092015-1_01",
+      "search_id": "cab:01092015-1_01",
+      "title_mr": "वाळू तस्करी, अत्यावश्यक वस्तूंचा काळाबाजार रोखण्यासाठी अध्यादेश",
+      "title_en": "Ordinance to curb sand smuggling and black marketing of essential commodities",
+      "issue_date": "2015-09-01",
+      "kind": "A",
+      "dept": "mahhome",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 45,
         "date": "2015-09-01"
@@ -109,6 +116,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_01092015-1_02",
+      "search_id": "cab:01092015-1_02",
+      "title_mr": "मागासवर्गीय सूत गिरण्यांची अर्थसहाय्यासाठी निवड",
+      "title_en": "Selection of backward class spinning mills for financial assistance",
+      "issue_date": "2015-09-01",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 45,
         "date": "2015-09-01"
@@ -181,6 +195,16 @@
     {
       "number": 3,
       "id": "MAHCABDEC_01092015-1_03",
+      "search_id": "cab:01092015-1_03",
+      "title_mr": "राज्यात सरासरीच्या ५७ टक्के पाऊस, ४९ टक्के पाणीसाठा",
+      "title_en": "57 percent of average rainfall, 49 percent water storage in state",
+      "issue_date": "2015-09-01",
+      "kind": "R",
+      "dept": "mahagri",
+      "depts": [
+        "mahrev"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 45,
         "date": "2015-09-01"

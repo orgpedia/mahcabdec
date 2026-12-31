@@ -95,6 +95,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_09102012-1_01",
+      "search_id": "cab:09102012-1_01",
+      "title_mr": "भाडेपट्ट्यांच्या नुतनीकरणाबाबतचे नवीन धोरण मंजूर",
+      "title_en": "Approval to new policy regarding renewal of leases",
+      "issue_date": "2012-10-09",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 92,
         "date": "2012-10-09"
@@ -198,6 +205,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_09102012-1_02",
+      "search_id": "cab:09102012-1_02",
+      "title_mr": "संरक्षित क्षेत्रातील पुनर्वसन धोरणाला केंद्र शासनाच्या पुनर्वसन धोरणाशी सुसंगत करण्याचा निर्णय",
+      "title_en": "Decision to bring rehabilitation policy in protected areas in line with central government's rehabilitation policy",
+      "issue_date": "2012-10-09",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 92,
         "date": "2012-10-09"
@@ -271,6 +285,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_09102012-1_03",
+      "search_id": "cab:09102012-1_03",
+      "title_mr": "महाराष्ट्र वनविकास महामंडळ आर्थिकदृष्ट्या सक्षम करण्याच्या दृष्टीने शासन ऋण देयतेची पुनर्रचना करण्याचा निर्णय",
+      "title_en": "Decision to restructure government debt liability with a view to making Forest Development Corporation of Maharashtra financially viable",
+      "issue_date": "2012-10-09",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 92,
         "date": "2012-10-09"
@@ -359,6 +380,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_09102012-1_04",
+      "search_id": "cab:09102012-1_04",
+      "title_mr": "साहित्य क्षेत्राशी संबंधित ३ पुरस्काराच्या योजना मराठी भाषा विभागाकडे हस्तांतरित",
+      "title_en": "3 award schemes related to literature sector transferred to Marathi Language Department",
+      "issue_date": "2012-10-09",
+      "kind": "A",
+      "dept": "mahtour",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 92,
         "date": "2012-10-09"
@@ -409,6 +437,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_09102012-1_05",
+      "search_id": "cab:09102012-1_05",
+      "title_mr": "मुळा-प्रवरा वीज सहकारी सोसायटीच्या क्षेत्रातील कृषी पंपधारकांच्या वीज देयकातील इंधन व समायोजन आकार माफ",
+      "title_en": "Fuel and adjustment charge in electricity bills of agricultural pump holders in Mula-Pravara Electric Cooperative Society area waived",
+      "issue_date": "2012-10-09",
+      "kind": "A",
+      "dept": "mahind",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 92,
         "date": "2012-10-09"
@@ -462,6 +497,16 @@
     {
       "number": 6,
       "id": "MAHCABDEC_09102012-1_06",
+      "search_id": "cab:09102012-1_06",
+      "title_mr": "राज्यात सरासरीच्या ९४ टक्के पावसाची नोंद",
+      "title_en": "State records 94 percent of average rainfall",
+      "issue_date": "2012-10-09",
+      "kind": "R",
+      "dept": "mahagri",
+      "depts": [
+        "mahwater"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 92,
         "date": "2012-10-09"
@@ -564,6 +609,13 @@
     {
       "number": 7,
       "id": "MAHCABDEC_09102012-1_07",
+      "search_id": "cab:09102012-1_07",
+      "title_mr": "आधार नोंदणी कार्यक्रमात महाराष्ट्र राज्य देशात प्रथम",
+      "title_en": "Maharashtra state first in the country in Aadhaar registration programme",
+      "issue_date": "2012-10-09",
+      "kind": "U",
+      "dept": "mahit",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 92,
         "date": "2012-10-09"

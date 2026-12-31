@@ -21,6 +21,8 @@ Each decision:
 | Field | What it is |
 |---|---|
 | `number`, `id` | its place in the PDF; its GovDoc document id. `number` 0 and no id: only the index names it |
+| `search_id`, `title_mr`, `title_en`, `issue_date`, `kind`, `dept`, `depts`, `landed_at` | the same decision under mahSearch's names (`src/mahcabdec/search.py`): `cab:` and the page's key, the subjects in one line, the meeting's date or else the file's, `A` approved `R` reported `U` not said, its department codes, when the crawl first saw the PDF |
+| `left_out` | in place of those eight: why it is not for the search (no page; a heading taken for a decision; a PDF with no decisions yet) |
 | `meeting`, `index_serial` | the meeting; the serial in `index` |
 | `departments[]`, `department_printed` | `code`, `mr`, `en`; the line as printed |
 | `subject_en` | the subject in English, by Gemini 3.8 Flash from the Marathi alone; null when not translated yet |

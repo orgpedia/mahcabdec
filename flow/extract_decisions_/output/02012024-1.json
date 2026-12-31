@@ -55,6 +55,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_02012024-1_01",
+      "search_id": "cab:02012024-1_01",
+      "title_mr": "मुंबईतील मेट्रो-३साठी माहिमधील जागा",
+      "title_en": "Land in Mahim for Metro-3 in Mumbai",
+      "issue_date": "2023-12-06",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 55,
         "date": "2023-12-06"
@@ -108,6 +115,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_02012024-1_02",
+      "search_id": "cab:02012024-1_02",
+      "title_mr": "कौशल्य विकास योजनांची सांगड घालण्यासाठी जागतिक बँकेच्या सहकार्याने ‘दक्ष’ प्रकल्प",
+      "title_en": "'Daksha' project in collaboration with World Bank to integrate skill development schemes",
+      "issue_date": "2023-12-06",
+      "kind": "U",
+      "dept": "mahskill",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 55,
         "date": "2023-12-06"
@@ -169,6 +183,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_02012024-1_03",
+      "search_id": "cab:02012024-1_03",
+      "title_mr": "नागपूर एम्प्रेस मिलच्या जमीन विक्री निविदा प्रक्रियेस मान्यता",
+      "title_en": "Approval to land sale tender process of Nagpur Empress Mill",
+      "issue_date": "2023-12-06",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 55,
         "date": "2023-12-06"
@@ -222,6 +243,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_02012024-1_04",
+      "search_id": "cab:02012024-1_04",
+      "title_mr": "संत्रा निर्यातदारांना दिलासा देण्यासाठी पन्नास टक्के अनुदान",
+      "title_en": "Fifty per cent subsidy to provide relief to orange exporters",
+      "issue_date": "2023-12-06",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 55,
         "date": "2023-12-06"
@@ -286,6 +314,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_02012024-1_05",
+      "search_id": "cab:02012024-1_05",
+      "title_mr": "संतसेनाजी महाराज केशशिल्पी महामंडळास मंजूरी",
+      "title_en": "Approval to Sant Senaji Maharaj Keshshilpi Corporation",
+      "issue_date": "2023-12-07",
+      "kind": "A",
+      "dept": "mahbah",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 56,
         "date": "2023-12-07"
@@ -345,6 +380,13 @@
     {
       "number": 6,
       "id": "MAHCABDEC_02012024-1_06",
+      "search_id": "cab:02012024-1_06",
+      "title_mr": "राज्यातील ११६ बाजार समित्यांमध्ये राष्ट्रसंत तुकडोजी महाराज शेतकरी भवन उभारणार",
+      "title_en": "Rashtrasant Tukadoji Maharaj Shetkari Bhavan to be set up in 116 market committees in the state",
+      "issue_date": "2023-12-07",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 56,
         "date": "2023-12-07"
@@ -398,6 +440,13 @@
     {
       "number": 7,
       "id": "MAHCABDEC_02012024-1_07",
+      "search_id": "cab:02012024-1_07",
+      "title_mr": "परिविक्षा व अनुरक्षण संघटनेतील कर्मचाऱ्यांना आश्वासित प्रगती योजना",
+      "title_en": "Assured Career Progression Scheme for employees in Probation and Aftercare Association",
+      "issue_date": "2023-12-07",
+      "kind": "A",
+      "dept": "mahwom",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 56,
         "date": "2023-12-07"
@@ -453,6 +502,13 @@
     {
       "number": 8,
       "id": "MAHCABDEC_02012024-1_08",
+      "search_id": "cab:02012024-1_08",
+      "title_mr": "पीडीत महिला, बालकांसाठी आता सुधारित मनोधैर्य योजना",
+      "title_en": "Now revised Manodhairya Scheme for victim women and children",
+      "issue_date": "2023-12-07",
+      "kind": "A",
+      "dept": "mahwom",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 56,
         "date": "2023-12-07"
@@ -543,6 +599,13 @@
     {
       "number": 9,
       "id": "MAHCABDEC_02012024-1_09",
+      "search_id": "cab:02012024-1_09",
+      "title_mr": "महाराष्ट्र ड्रोन मिशन राबवणार",
+      "title_en": "Maharashtra Drone Mission to be implemented",
+      "issue_date": "2023-12-14",
+      "kind": "A",
+      "dept": "mahtech",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 57,
         "date": "2023-12-14"
@@ -600,6 +663,13 @@
     {
       "number": 10,
       "id": "MAHCABDEC_02012024-1_10",
+      "search_id": "cab:02012024-1_10",
+      "title_mr": "रिद्धपूर येथे मराठी भाषा विद्यापीठ",
+      "title_en": "Marathi Language University at Riddhapur",
+      "issue_date": "2023-12-14",
+      "kind": "A",
+      "dept": "mahtech",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 57,
         "date": "2023-12-14"
@@ -674,6 +744,13 @@
     {
       "number": 11,
       "id": "MAHCABDEC_02012024-1_11",
+      "search_id": "cab:02012024-1_11",
+      "title_mr": "नागपूर, पुणे येथे खासगी कौशल्य विद्यापीठ स्थापनेस मान्यता",
+      "title_en": "Approval for establishment of private skill universities at Nagpur and Pune",
+      "issue_date": "2023-12-14",
+      "kind": "A",
+      "dept": "mahskill",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 57,
         "date": "2023-12-14"
@@ -728,6 +805,13 @@
     {
       "number": 12,
       "id": "MAHCABDEC_02012024-1_12",
+      "search_id": "cab:02012024-1_12",
+      "title_mr": "स्वयं अर्थसहाय्यित विद्यापीठांसाठी आता एकच कायदा",
+      "title_en": "Now a single Act for self-financed universities",
+      "issue_date": "2023-12-14",
+      "kind": "A",
+      "dept": "mahtech",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 57,
         "date": "2023-12-14"
@@ -792,6 +876,13 @@
     {
       "number": 13,
       "id": "MAHCABDEC_02012024-1_13",
+      "search_id": "cab:02012024-1_13",
+      "title_mr": "महाराष्ट्र राज्य कला शिक्षण मंडळ अधिनियमास मान्यता",
+      "title_en": "Approval to Maharashtra State Board of Art Education Act",
+      "issue_date": "2023-12-14",
+      "kind": "A",
+      "dept": "mahtech",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 57,
         "date": "2023-12-14"
@@ -865,6 +956,13 @@
     {
       "number": 14,
       "id": "MAHCABDEC_02012024-1_14",
+      "search_id": "cab:02012024-1_14",
+      "title_mr": "यात्रास्थळे, तीर्थक्षेत्रांच्या विकासासाठी आता पुण्यश्लोक अहिल्यादेवी होळकर योजना",
+      "title_en": "Now Punyashlok Ahilyadevi Holkar Scheme for development of pilgrimage and tourism sites",
+      "issue_date": "2023-12-14",
+      "kind": "A",
+      "dept": "mahrural",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 57,
         "date": "2023-12-14"
@@ -932,6 +1030,13 @@
     {
       "number": 15,
       "id": "MAHCABDEC_02012024-1_15",
+      "search_id": "cab:02012024-1_15",
+      "title_mr": "पुणे मेट्रो टप्पा-१ च्या सुधारित खर्चास मान्यता",
+      "title_en": "Approval to revised expenditure of Pune Metro Phase-1",
+      "issue_date": "2023-12-14",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 57,
         "date": "2023-12-14"
@@ -1002,6 +1107,13 @@
     {
       "number": 16,
       "id": "MAHCABDEC_02012024-1_16",
+      "search_id": "cab:02012024-1_16",
+      "title_mr": "अमरावतीतील वासुदेव सहकारी सूतगिरणीस अर्थसहाय्य",
+      "title_en": "Financial assistance to Vasudev Cooperative Spinning Mill in Amravati",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1057,6 +1169,13 @@
     {
       "number": 17,
       "id": "MAHCABDEC_02012024-1_17",
+      "search_id": "cab:02012024-1_17",
+      "title_mr": "धुळे जिल्ह्यातील न्याहळोद योजनेस मान्यता",
+      "title_en": "Approval to Nyahalod Scheme in Dhule district",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahsoil",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1115,6 +1234,13 @@
     {
       "number": 18,
       "id": "MAHCABDEC_02012024-1_18",
+      "search_id": "cab:02012024-1_18",
+      "title_mr": "पाडळसे निम्न तापी प्रकल्पास सुधारित मान्यता",
+      "title_en": "Revised approval to Padalse Lower Tapi Project",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1171,6 +1297,13 @@
     {
       "number": 19,
       "id": "MAHCABDEC_02012024-1_19",
+      "search_id": "cab:02012024-1_19",
+      "title_mr": "हनुमान व्यायाम प्रसारक मंडळाच्या अभिमत क्रीडा विद्यापीठासाठी शासन हमी",
+      "title_en": "Government guarantee for deemed sports university of Hanuman Vyayam Prasarak Mandal",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahedu",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1225,6 +1358,13 @@
     {
       "number": 20,
       "id": "MAHCABDEC_02012024-1_20",
+      "search_id": "cab:02012024-1_20",
+      "title_mr": "झोपडपट्टी पुनर्वसनातील सदनिका पाच वर्षानंतर विक्री करता येणार",
+      "title_en": "Flats in slum rehabilitation can be sold after five years",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahhouse",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1275,6 +1415,13 @@
     {
       "number": 21,
       "id": "MAHCABDEC_02012024-1_21",
+      "search_id": "cab:02012024-1_21",
+      "title_mr": "पोलीस दळणवळण, मोटार परिवहन विभागासाठी आस्थापना मंडळे",
+      "title_en": "Establishment boards for Police Wireless and Motor Transport departments",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahhome",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1323,6 +1470,13 @@
     {
       "number": 22,
       "id": "MAHCABDEC_02012024-1_22",
+      "search_id": "cab:02012024-1_22",
+      "title_mr": "वसईतील युनिव्हर्सल स्किल टेक विद्यापीठास मान्यता",
+      "title_en": "Approval to Universal SkillTech University in Vasai",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahskill",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1374,6 +1528,13 @@
     {
       "number": 23,
       "id": "MAHCABDEC_02012024-1_23",
+      "search_id": "cab:02012024-1_23",
+      "title_mr": "अतिवृद्ध निवृत्तीवेतनधारकांच्या वेतनात भरीव वाढ",
+      "title_en": "Substantial increase in pension of very elderly pensioners",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahfin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1429,6 +1590,13 @@
     {
       "number": 24,
       "id": "MAHCABDEC_02012024-1_24",
+      "search_id": "cab:02012024-1_24",
+      "title_mr": "समाजकल्याण बोर्ड कर्मचाऱ्यांचे वेतन राज्य शासनाकडून",
+      "title_en": "Salaries of Social Welfare Board employees from the state government",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahwom",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1484,6 +1652,13 @@
     {
       "number": 25,
       "id": "MAHCABDEC_02012024-1_25",
+      "search_id": "cab:02012024-1_25",
+      "title_mr": "ऑलिम्पिक दर्जाचे खेळाडू घडविण्यासाठी ‘मिशन लक्ष्यवेध",
+      "title_en": "'Mission Lakshyavedh' to groom Olympic-standard athletes",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahedu",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1539,6 +1714,13 @@
     {
       "number": 26,
       "id": "MAHCABDEC_02012024-1_26",
+      "search_id": "cab:02012024-1_26",
+      "title_mr": "टेंभू उपसा सिंचन योजनेसाठी सुधारित मान्यता",
+      "title_en": "Revised approval for Tembhu Lift Irrigation Scheme",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1599,6 +1781,13 @@
     {
       "number": 27,
       "id": "MAHCABDEC_02012024-1_27",
+      "search_id": "cab:02012024-1_27",
+      "title_mr": "चासकमान सिंचन प्रकल्पास सुधारित मान्यता",
+      "title_en": "Revised approval to Chasakaman Irrigation Project",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1661,6 +1850,13 @@
     {
       "number": 28,
       "id": "MAHCABDEC_02012024-1_28",
+      "search_id": "cab:02012024-1_28",
+      "title_mr": "करारावरील वैद्यकीय प्राध्यापकांच्या मानधनात वाढ",
+      "title_en": "Increase in honorarium of contractual medical professors",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahmed",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1728,6 +1924,13 @@
     {
       "number": 29,
       "id": "MAHCABDEC_02012024-1_29",
+      "search_id": "cab:02012024-1_29",
+      "title_mr": "प्रत्येक जिल्ह्यातील युवकांना पर्यटन, आदरार्तिथ्य क्षेत्रातील प्रशिक्षण",
+      "title_en": "Youth in every district to get training in tourism and hospitality sectors",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahtour",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1787,6 +1990,13 @@
     {
       "number": 30,
       "id": "MAHCABDEC_02012024-1_30",
+      "search_id": "cab:02012024-1_30",
+      "title_mr": "राज्यातील सर्व मिनी अंगणवाड्यांचे होणार श्रेणीवर्धन",
+      "title_en": "All mini Anganwadis in the state to be upgraded",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahwom",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"
@@ -1847,6 +2057,13 @@
     {
       "number": 31,
       "id": "MAHCABDEC_02012024-1_31",
+      "search_id": "cab:02012024-1_31",
+      "title_mr": "शहरांधील पायाभूत सुविधांच्या कामांसाठी आता राष्ट्रीय आवास बँकेकडूनही कर्ज",
+      "title_en": "Loans now from National Housing Bank as well for infrastructure works in cities",
+      "issue_date": "2023-12-19",
+      "kind": "A",
+      "dept": "mahfin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 58,
         "date": "2023-12-19"

@@ -74,6 +74,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_24052016-1_01",
+      "search_id": "cab:24052016-1_01",
+      "title_mr": "प्रचार, प्रसार व समन्वयासाठी जिल्हास्तरीय समिती",
+      "title_en": "District-level committee for publicity, dissemination and coordination",
+      "issue_date": "2016-05-24",
+      "kind": "A",
+      "dept": "mahplan",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 85,
         "date": "2016-05-24"
@@ -144,6 +151,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_24052016-1_02",
+      "search_id": "cab:24052016-1_02",
+      "title_mr": "केंद्र शासनाशी संबंधित प्रकल्प जलद गतीने मार्गी लागण्यासाठी सचिव पदाची निर्मिती",
+      "title_en": "Creation of post of Secretary for speedy execution of projects related to the Central Government",
+      "issue_date": "2016-05-24",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 85,
         "date": "2016-05-24"
@@ -192,6 +206,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_24052016-1_03",
+      "search_id": "cab:24052016-1_03",
+      "title_mr": "आदिवासी अनुदानित आश्रमशाळांतील पहारेकऱ्यांच्या मानधनात वाढ",
+      "title_en": "Increase in honorarium of watchmen in tribal aided ashram schools",
+      "issue_date": "2016-05-24",
+      "kind": "A",
+      "dept": "mahtrib",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 85,
         "date": "2016-05-24"
@@ -256,6 +277,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_24052016-1_04",
+      "search_id": "cab:24052016-1_04",
+      "title_mr": "एकात्मिक नगर वसाहत प्रकल्पांच्या विकासासाठी विनियमात सुधारणा",
+      "title_en": "Amendment in regulations for development of Integrated Township Projects",
+      "issue_date": "2016-05-24",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 85,
         "date": "2016-05-24"
@@ -319,6 +347,18 @@
     {
       "number": 5,
       "id": "MAHCABDEC_24052016-1_05",
+      "search_id": "cab:24052016-1_05",
+      "title_mr": "राज्यात केवळ १२ टक्के पाणीसाठा शिल्लक, बारा हजार गावे-वाड्यांना टँकरने पाणीपुरवठा",
+      "title_en": "Only 12 percent water stock left in the state, water supply by tankers to twelve thousand villages and hamlets",
+      "issue_date": "2016-05-24",
+      "kind": "R",
+      "dept": "mahwater",
+      "depts": [
+        "mahsanit",
+        "mahplan",
+        "mahagri"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 85,
         "date": "2016-05-24"

@@ -35,6 +35,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_12102011-1_01",
+      "search_id": "cab:12102011-1_01",
+      "title_mr": "कायम विनाअनुदानित तत्वावर परवानगी दिलेल्या शाळांना अनुदान निकष निश्चित करण्याचा निर्णय",
+      "title_en": "Decision to determine grant criteria for schools permitted on permanently unaided basis",
+      "issue_date": "2011-10-12",
+      "kind": "A",
+      "dept": "mahedu",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 47,
         "date": "2011-10-12"
@@ -153,6 +160,16 @@
     {
       "number": 2,
       "id": "MAHCABDEC_12102011-1_02",
+      "search_id": "cab:12102011-1_02",
+      "title_mr": "शैक्षणिक शुल्क प्रतिपूती योजना २०१९-१२ मध्ये सुरु ठेवण्याचा निर्णय",
+      "title_en": "Decision to continue Tuition Fee Reimbursement Scheme in 2011-12",
+      "issue_date": "2011-10-12",
+      "kind": "A",
+      "dept": "mahsoc",
+      "depts": [
+        "mahtech"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 47,
         "date": "2011-10-12"
@@ -220,6 +237,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_12102011-1_03",
+      "search_id": "cab:12102011-1_03",
+      "title_mr": "डॉ.पंजाबराव देशमुख व्याज सवलत योजनेच्या व्याप्तीत सुधारणा करण्याचा निर्णय",
+      "title_en": "Decision to revise scope of Dr. Panjabrao Deshmukh Interest Concession Scheme",
+      "issue_date": "2011-10-12",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 47,
         "date": "2011-10-12"
@@ -353,6 +377,16 @@
     {
       "number": 4,
       "id": "MAHCABDEC_12102011-1_04",
+      "search_id": "cab:12102011-1_04",
+      "title_mr": "गाळपा विना शिल्लक राहिलेल्या ऊसासाठी २५ हजार रुपये प्रति हेक्टर अनुदान देण्याचा निर्णय",
+      "title_en": "Decision to grant subsidy of Rs 25 thousand per hectare for sugarcane remaining uncrushed",
+      "issue_date": "2011-10-12",
+      "kind": "A",
+      "dept": "mahcoop",
+      "depts": [
+        "mahagri"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 47,
         "date": "2011-10-12"

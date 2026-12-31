@@ -35,6 +35,7 @@
     {
       "number": 1,
       "id": "MAHCABDEC_18062012-1_01",
+      "left_out": "a heading, no decision",
       "meeting": {
         "number": 74,
         "date": "2012-06-18"
@@ -75,6 +76,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_18062012-1_02",
+      "search_id": "cab:18062012-1_02",
+      "title_mr": "पुणे मेट्रो : बनाझ ते रामवाडी या उन्नत मार्गास मंजुरी",
+      "title_en": "Pune Metro: Approval to the elevated route from Vanaz to Ramwadi",
+      "issue_date": "2012-06-18",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 74,
         "date": "2012-06-18"
@@ -235,6 +243,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_18062012-1_03",
+      "search_id": "cab:18062012-1_03",
+      "title_mr": "सोलापूर, कळमनुरी, पुसद, भंडारा, धुळे येथे आदिवासी विकास प्रकल्प निर्माण करणार",
+      "title_en": "Tribal development projects to be created at Solapur, Kalamnuri, Pusad, Bhandara, Dhule",
+      "issue_date": "2012-06-18",
+      "kind": "A",
+      "dept": "mahtrib",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 74,
         "date": "2012-06-18"
@@ -391,6 +406,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_18062012-1_04",
+      "search_id": "cab:18062012-1_04",
+      "title_mr": "उप सचिवांची श्रेणीवाढ करून सह सचिव करण्यास मान्यता",
+      "title_en": "Approval to upgrade Deputy Secretaries to Joint Secretaries",
+      "issue_date": "2012-06-18",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 74,
         "date": "2012-06-18"

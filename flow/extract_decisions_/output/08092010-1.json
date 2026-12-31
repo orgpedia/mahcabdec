@@ -30,6 +30,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_08092010-1_01",
+      "search_id": "cab:08092010-1_01",
+      "title_mr": "मंत्रिमंडळ बैठक निर्णय",
+      "title_en": "Cabinet meeting decisions",
+      "issue_date": "2010-09-08",
+      "kind": "U",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -71,6 +78,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_08092010-1_02",
+      "search_id": "cab:08092010-1_02",
+      "title_mr": "महाराष्ट्र प्रादेशिक व नगररचना अधिनियमातील बदलास मान्यता",
+      "title_en": "Approval to change in Maharashtra Regional and Town Planning Act",
+      "issue_date": "2010-09-08",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-09-08"
@@ -137,6 +151,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_08092010-1_03",
+      "search_id": "cab:08092010-1_03",
+      "title_mr": "मानवी अवयव प्रत्यारोपण सुधारित कायदा राज्य विधी मंडळात मंजूर करण्यास मान्यता",
+      "title_en": "Approval to pass Transplantation of Human Organs Amendment Act in the State Legislature",
+      "issue_date": "2010-09-08",
+      "kind": "A",
+      "dept": "mahhea",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-09-08"
@@ -190,6 +211,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_08092010-1_04",
+      "search_id": "cab:08092010-1_04",
+      "title_mr": "एशियन डेव्हलपमेंट बँक अर्थसहाय्यित शाश्वत किनारा संरक्षण व व्यवस्थापन प्रकल्प राबविण्यास मान्यता",
+      "title_en": "Approval to implement Asian Development Bank assisted Sustainable Coastal Protection and Management Project",
+      "issue_date": "2010-09-08",
+      "kind": "A",
+      "dept": "mahhome",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-09-08"
@@ -281,6 +309,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_08092010-1_05",
+      "search_id": "cab:08092010-1_05",
+      "title_mr": "तळाशी ३६० मी. लांबीर्च Offshore Submerged Cup Shaped Geotextile Reef",
+      "title_en": "360 m. length Offshore Submerged Cup Shaped Geotextile Reef at the bottom",
+      "issue_date": "2010-09-08",
+      "kind": "A",
+      "dept": "mahhome",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-09-08"
@@ -385,6 +420,13 @@
     {
       "number": 6,
       "id": "MAHCABDEC_08092010-1_06",
+      "search_id": "cab:08092010-1_06",
+      "title_mr": "राज्यात खरीप पिकांची वाढ समाधानकारक",
+      "title_en": "Growth of kharif crops in the State satisfactory",
+      "issue_date": "2010-09-08",
+      "kind": "U",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-09-08"
@@ -438,6 +480,13 @@
     {
       "number": 7,
       "id": "MAHCABDEC_08092010-1_07",
+      "search_id": "cab:08092010-1_07",
+      "title_mr": "राज्यात १४० लाख हेक्टर क्षेत्रात पेरणी",
+      "title_en": "Sowing in 140 lakh hectares of area in the state",
+      "issue_date": "2010-09-08",
+      "kind": "R",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": "2010-09-08"

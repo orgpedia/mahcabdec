@@ -104,6 +104,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_16072019-1_01",
+      "search_id": "cab:16072019-1_01",
+      "title_mr": "शहीद आणि जखमी जवानांच्या मदतीत मोठी वाढ",
+      "title_en": "Big increase in assistance to martyred and injured soldiers",
+      "issue_date": "2019-07-16",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 229,
         "date": "2019-07-16"
@@ -189,6 +196,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_16072019-1_02",
+      "search_id": "cab:16072019-1_02",
+      "title_mr": "गोंदिया तंत्रनिकेतन आणि कराड अभियांत्रिकीसाठी पदनिर्मिती",
+      "title_en": "Creation of posts for Gondia Polytechnic and Karad Engineering",
+      "issue_date": "2019-07-16",
+      "kind": "A",
+      "dept": "mahtech",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 229,
         "date": "2019-07-16"
@@ -255,6 +269,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_16072019-1_03",
+      "search_id": "cab:16072019-1_03",
+      "title_mr": "सर्व शिक्षा अभियानातील विशेष शिक्षकांना २१५०० मानधन",
+      "title_en": "Honorarium of 21500 to special teachers in Sarva Shiksha Abhiyan",
+      "issue_date": "2019-07-16",
+      "kind": "A",
+      "dept": "mahedu",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 229,
         "date": "2019-07-16"
@@ -323,6 +344,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_16072019-1_04",
+      "search_id": "cab:16072019-1_04",
+      "title_mr": "विधि व न्याय विभागात दोन पदांची निर्मिती",
+      "title_en": "Creation of two posts in Law and Judiciary Department",
+      "issue_date": "2019-07-16",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 229,
         "date": "2019-07-16"
@@ -375,6 +403,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_16072019-1_05",
+      "search_id": "cab:16072019-1_05",
+      "title_mr": "राष्ट्रीय आधुनिक कला संग्रहालयाच्या भाडेपट्टा नूतनीकरणास मंजुरी",
+      "title_en": "Approval for renewal of lease of National Gallery of Modern Art",
+      "issue_date": "2019-07-16",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 229,
         "date": "2019-07-16"
@@ -464,6 +499,13 @@
     {
       "number": 6,
       "id": "MAHCABDEC_16072019-1_06",
+      "search_id": "cab:16072019-1_06",
+      "title_mr": "औरंगाबादच्या विधि विद्यापीठास वाल्मीची कांचनवाडी येथील जमीन",
+      "title_en": "Land of WALMI at Kanchanwadi to Law University of Aurangabad",
+      "issue_date": "2019-07-16",
+      "kind": "A",
+      "dept": "mahsoil",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 229,
         "date": "2019-07-16"
@@ -521,6 +563,7 @@
     {
       "number": 7,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 229,
         "date": "2019-07-16"

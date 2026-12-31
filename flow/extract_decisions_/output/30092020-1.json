@@ -80,6 +80,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_30092020-1_01",
+      "search_id": "cab:30092020-1_01",
+      "title_mr": "सहकारी संस्थांच्या वार्षिक सर्वसाधारण सभांसाठी ३1 मार्चपर्यंत मुदतवाढ",
+      "title_en": "Extension till 31st March for annual general meetings of cooperative societies",
+      "issue_date": "2020-09-30",
+      "kind": "U",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 39,
         "date": "2020-09-30"
@@ -148,6 +155,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_30092020-1_02",
+      "search_id": "cab:30092020-1_02",
+      "title_mr": "वृक्ष संरक्षण व जतनासंदर्भात विषयक",
+      "title_en": "Regarding protection and conservation of trees",
+      "issue_date": "2020-09-30",
+      "kind": "A",
+      "dept": "mahenv",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 39,
         "date": "2020-09-30"
@@ -205,6 +219,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_30092020-1_03",
+      "search_id": "cab:30092020-1_03",
+      "title_mr": "केंद्राच्या कृषिविषयक कायद्यांच्या अंमलबजावणीसंदर्भात",
+      "title_en": "Regarding implementation of Centre's agriculture laws",
+      "issue_date": "2020-09-30",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 39,
         "date": "2020-09-30"
@@ -268,6 +289,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_30092020-1_04",
+      "search_id": "cab:30092020-1_04",
+      "title_mr": "वृंदावन चॅरिटेबल ट्रस्टच्या भाडेपद््याचे सुधारीत दराने नुतनीकरण",
+      "title_en": "Renewal of lease of Vrindavan Charitable Trust at revised rates",
+      "issue_date": "2020-09-30",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 39,
         "date": "2020-09-30"
@@ -315,6 +343,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_30092020-1_05",
+      "search_id": "cab:30092020-1_05",
+      "title_mr": "महात्मा फुले कृषि विद्यापीठास शेती महामंडळाची शेतजमीन",
+      "title_en": "Agricultural land of Farming Corporation to Mahatma Phule Krishi Vidyapeeth",
+      "issue_date": "2020-09-30",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 39,
         "date": "2020-09-30"

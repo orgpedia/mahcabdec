@@ -44,6 +44,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_26052022-1_01",
+      "search_id": "cab:26052022-1_01",
+      "title_mr": "सारथी संस्थेस खारघरमध्ये भूखंड उपलब्ध करुन देणार",
+      "title_en": "Plot to be made available to SARTHI organization in Kharghar",
+      "issue_date": "2022-05-26",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 114,
         "date": "2022-05-26"
@@ -108,6 +115,16 @@
     {
       "number": 2,
       "id": "MAHCABDEC_26052022-1_02",
+      "search_id": "cab:26052022-1_02",
+      "title_mr": "राज्यातील धरणांमध्ये ३७ टक्के जलसाठा शिल्लक ४०१ टँकर्सद्वारे टंचाईग्रस्त भागात पाणीपुरवठा सुरु",
+      "title_en": "37 percent water storage remaining in dams in the state, water supply underway through 401 tankers in scarcity-hit areas",
+      "issue_date": "2022-05-26",
+      "kind": "R",
+      "dept": "mahrev",
+      "depts": [
+        "mahwater"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 114,
         "date": "2022-05-26"
@@ -185,6 +202,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_26052022-1_03",
+      "search_id": "cab:26052022-1_03",
+      "title_mr": "हरभऱ्याची खरेदी २८ जून पर्यंत वाढविण्यासाठी पाठपुरावा सुरु",
+      "title_en": "Follow-up underway to extend gram procurement up to June 28",
+      "issue_date": "2022-05-26",
+      "kind": "U",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 114,
         "date": "2022-05-26"
@@ -244,6 +268,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_26052022-1_04",
+      "search_id": "cab:26052022-1_04",
+      "title_mr": "कोरोना वाढतोय, मास्क वापरा - मुख्यमंत्री उद्धव ठाकरे",
+      "title_en": "Corona is increasing, use masks - Chief Minister Uddhav Thackeray",
+      "issue_date": "2022-05-26",
+      "kind": "U",
+      "dept": "mahhea",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 114,
         "date": "2022-05-26"

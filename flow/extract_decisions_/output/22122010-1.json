@@ -30,6 +30,7 @@
     {
       "number": 1,
       "id": "MAHCABDEC_22122010-1_01",
+      "left_out": "a heading, no decision",
       "meeting": {
         "number": null,
         "date": null
@@ -71,6 +72,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_22122010-1_02",
+      "search_id": "cab:22122010-1_02",
+      "title_mr": "अतिवृष्टी आणि अवेळी पावसामुळे नुकसान झालेल्या शेती आणि फळ पिकांसाठी भरीव मदत",
+      "title_en": "Substantial relief for farm and fruit crops damaged due to heavy rainfall and unseasonal rains",
+      "issue_date": "2010-12-22",
+      "kind": "R",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null

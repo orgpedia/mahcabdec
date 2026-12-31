@@ -94,6 +94,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_03102023-1_01",
+      "search_id": "cab:03102023-1_01",
+      "title_mr": "दिवाळीनिमित्त शंभर रुपयात आनंदाचा शिधा मैदा, पोह्याचा देखील समावेश",
+      "title_en": "Anandacha Shidha for hundred rupees on the occasion of Diwali, maida and poha also included",
+      "issue_date": "2023-10-03",
+      "kind": "A",
+      "dept": "mahfood",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 48,
         "date": "2023-10-03"
@@ -157,6 +164,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_03102023-1_02",
+      "search_id": "cab:03102023-1_02",
+      "title_mr": "कृषी पंप वीज जोडण्या वेगाने पूर्ण करणार उच्च दाब वितरण प्रणाली योजनेला मुदतवाढ",
+      "title_en": "Agricultural pump power connections to be completed speedily, extension to High Voltage Distribution System scheme",
+      "issue_date": "2023-10-03",
+      "kind": "A",
+      "dept": "mahind",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 48,
         "date": "2023-10-03"
@@ -216,6 +230,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_03102023-1_03",
+      "search_id": "cab:03102023-1_03",
+      "title_mr": "अल्पसंख्याक विद्यार्थ्यांकरिता परदेशी शिक्षणासाठी शिष्यवृत्ती योजना दरवर्षी २७ विद्यार्थ्यांना मिळणार लाभ",
+      "title_en": "Scholarship scheme for minority students for foreign education, 27 students to receive benefit every year",
+      "issue_date": "2023-10-03",
+      "kind": "A",
+      "dept": "mahmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 48,
         "date": "2023-10-03"
@@ -276,6 +297,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_03102023-1_04",
+      "search_id": "cab:03102023-1_04",
+      "title_mr": "गारगोटीच्या श्री मौनी विद्यापीठाच्या तंत्रनिकेतनला विनाअनुदानित शाखांना ९० टक्के शासन अनुदान",
+      "title_en": "90 percent government grant for unaided branches of Shri Mouni Vidyapeeth's Polytechnic in Gargoti",
+      "issue_date": "2023-10-03",
+      "kind": "A",
+      "dept": "mahtech",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 48,
         "date": "2023-10-03"
@@ -338,6 +366,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_03102023-1_05",
+      "search_id": "cab:03102023-1_05",
+      "title_mr": "नागपूरला पाच अतिरिक्त कौटुंबिक न्यायालये ४५ पदांनाही मंजुरी",
+      "title_en": "Five additional family courts in Nagpur, approval also for 45 posts",
+      "issue_date": "2023-10-03",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 48,
         "date": "2023-10-03"
@@ -405,6 +440,13 @@
     {
       "number": 6,
       "id": "MAHCABDEC_03102023-1_06",
+      "search_id": "cab:03102023-1_06",
+      "title_mr": "ओनरशिपमधील इमारतींच्या पुनर्विकासाला वेग येणार विरोध करणाऱ्या सदनिका मालकांच्या निष्कासनाची तरतूद",
+      "title_en": "Redevelopment of ownership buildings to gain momentum, provision for eviction of flat owners who oppose",
+      "issue_date": "2023-10-03",
+      "kind": "A",
+      "dept": "mahhouse",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 48,
         "date": "2023-10-03"
@@ -466,6 +508,16 @@
     {
       "number": 7,
       "id": "MAHCABDEC_03102023-1_07",
+      "search_id": "cab:03102023-1_07",
+      "title_mr": "सोयाबीनवरील रोगाच्या प्रादुर्भावाचे तातडीने पंचनामे करा विमा मिळण्यासाठी शेतकऱ्यांना दिलासा राज्य मंत्रिमंडळ बैठकीत कृषी, मदत व पुनर्वसनला निर्देश",
+      "title_en": "Conduct panchnamas of pest infestation on soybean immediately, relief to farmers to get insurance, directions to Agriculture, Relief and Rehabilitation in State Cabinet meeting",
+      "issue_date": "2023-10-03",
+      "kind": "U",
+      "dept": "mahagri",
+      "depts": [
+        "mahrev"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 48,
         "date": "2023-10-03"

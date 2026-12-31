@@ -64,6 +64,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_05122014-1_01",
+      "search_id": "cab:05122014-1_01",
+      "title_mr": "ऑनलाईन तिकीटावरील सेवाआकार कमी होणार",
+      "title_en": "Service charges on online tickets to be reduced",
+      "issue_date": "2014-12-05",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 8,
         "date": "2014-12-05"
@@ -134,6 +141,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_05122014-1_02",
+      "search_id": "cab:05122014-1_02",
+      "title_mr": "वैद्यकीय अध्यापकांना विभागीय संवर्ग संरचनेतून वगळले",
+      "title_en": "Medical teachers excluded from divisional cadre structure",
+      "issue_date": "2014-12-05",
+      "kind": "A",
+      "dept": "mahmed",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 8,
         "date": "2014-12-05"
@@ -184,6 +198,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_05122014-1_03",
+      "search_id": "cab:05122014-1_03",
+      "title_mr": "ग्रामीण भागातील अनधिकृत बांधकामे रोखण्यासाठी एमआरटीपी कायद्यात सुधारणा करणार",
+      "title_en": "MRTP Act to be amended to curb unauthorized constructions in rural areas",
+      "issue_date": "2014-12-05",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 8,
         "date": "2014-12-05"
@@ -223,6 +244,16 @@
     {
       "number": 4,
       "id": "MAHCABDEC_05122014-1_04",
+      "search_id": "cab:05122014-1_04",
+      "title_mr": "ग्रामीण भागातील अनधिकृत बांधकामे रोखण्यासाठी अधिनियमांमध्ये सुधारणा",
+      "title_en": "Amendment in Acts to curb unauthorized constructions in rural areas",
+      "issue_date": "2014-12-05",
+      "kind": "A",
+      "dept": "mahurb",
+      "depts": [
+        "mahrural"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 8,
         "date": "2014-12-05"

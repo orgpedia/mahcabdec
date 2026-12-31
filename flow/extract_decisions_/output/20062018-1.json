@@ -134,6 +134,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_20062018-1_01",
+      "search_id": "cab:20062018-1_01",
+      "title_mr": "जात वैधता प्रमाणपत्रासंदर्भात विद्यार्थ्यांना सरकारचा दिलासा",
+      "title_en": "Government relief to students regarding caste validity certificate",
+      "issue_date": "2018-06-20",
+      "kind": "A",
+      "dept": "mahtech",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 180,
         "date": "2018-06-20"
@@ -194,6 +201,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_20062018-1_02",
+      "search_id": "cab:20062018-1_02",
+      "title_mr": "राज्यात नवीन फळबाग लागवड योजना लागू",
+      "title_en": "New fruit orchard plantation scheme implemented in the state",
+      "issue_date": "2018-06-20",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 180,
         "date": "2018-06-20"
@@ -255,6 +269,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_20062018-1_03",
+      "search_id": "cab:20062018-1_03",
+      "title_mr": "कृषि उत्पन्न बाजार समितीमधील ई-ट्रेडिंगच्या नियमनासाठी अध्यादेश",
+      "title_en": "Ordinance for regulation of e-trading in Agriculture Produce Market Committees",
+      "issue_date": "2018-06-20",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 180,
         "date": "2018-06-20"
@@ -311,6 +332,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_20062018-1_04",
+      "search_id": "cab:20062018-1_04",
+      "title_mr": "राज्यातील १४५ मोठ्या बाजार समित्या राष्ट्रीय कृषि बाजार (ई-नाम) पोर्टलशी जोडणार",
+      "title_en": "145 major market committees in the state to be connected to National Agriculture Market (e-NAM) portal",
+      "issue_date": "2018-06-20",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 180,
         "date": "2018-06-20"
@@ -366,6 +394,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_20062018-1_05",
+      "search_id": "cab:20062018-1_05",
+      "title_mr": "दुय्यम न्यायालयातील अधिकाऱ्यांना दुसरा राष्ट्रीय न्यायिक वेतन आयोग लागू",
+      "title_en": "Second National Judicial Pay Commission applicable to subordinate court officers",
+      "issue_date": "2018-06-20",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 180,
         "date": "2018-06-20"
@@ -426,6 +461,13 @@
     {
       "number": 6,
       "id": "MAHCABDEC_20062018-1_06",
+      "search_id": "cab:20062018-1_06",
+      "title_mr": "श्री शनैश्वर देवस्थानच्या व्यवस्थापनासाठी स्वतंत्र कायदा करण्यास मान्यता",
+      "title_en": "Approval to enact separate Act for management of Shri Shanaishwar Devasthan",
+      "issue_date": "2018-06-20",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 180,
         "date": "2018-06-20"
@@ -483,6 +525,13 @@
     {
       "number": 7,
       "id": "MAHCABDEC_20062018-1_07",
+      "search_id": "cab:20062018-1_07",
+      "title_mr": "वेल्हे तालुक्यातील गुंजवणी प्रकल्पास द्वितीय सुधारित प्रशासकीय मान्यता प्रदान",
+      "title_en": "Second revised administrative approval granted to Gunjawani project in Velhe taluka",
+      "issue_date": "2018-06-20",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 180,
         "date": "2018-06-20"
@@ -557,6 +606,13 @@
     {
       "number": 8,
       "id": "MAHCABDEC_20062018-1_08",
+      "search_id": "cab:20062018-1_08",
+      "title_mr": "काटोल विकास योजनेतील आरक्षण बदलास मान्यता",
+      "title_en": "Approval to change of reservation in Katol development plan",
+      "issue_date": "2018-06-20",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 180,
         "date": "2018-06-20"
@@ -609,6 +665,13 @@
     {
       "number": 9,
       "id": "MAHCABDEC_20062018-1_09",
+      "search_id": "cab:20062018-1_09",
+      "title_mr": "स्थावर मालमत्तांच्या भाडेपट्याचे नुतनीकरण करण्याची तरतूद समाविष्ट",
+      "title_en": "Provision included for renewal of lease of immovable properties",
+      "issue_date": "2018-06-20",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 180,
         "date": "2018-06-20"
@@ -663,6 +726,13 @@
     {
       "number": 10,
       "id": "MAHCABDEC_20062018-1_10",
+      "search_id": "cab:20062018-1_10",
+      "title_mr": "मारुफ करारातील ६१६ कर्मचाऱ्यांना कालेलकर करारातील तरतुदी लागू",
+      "title_en": "Provisions of Kalelkar agreement applicable to 616 employees under Maruf agreement",
+      "issue_date": "2018-06-20",
+      "kind": "A",
+      "dept": "mahrural",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 180,
         "date": "2018-06-20"

@@ -62,6 +62,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_06052020-1_01",
+      "search_id": "cab:06052020-1_01",
+      "title_mr": "सांबरकुंड मध्यम प्रकल्पास सुधारित मान्यता",
+      "title_en": "Revised approval to Sambarkund Medium Project",
+      "issue_date": "2020-05-06",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2020-05-06"
@@ -120,6 +127,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_06052020-1_02",
+      "search_id": "cab:06052020-1_02",
+      "title_mr": "येलोंदवाडी पाटबंधारे प्रकल्पास सुधारित मान्यता",
+      "title_en": "Revised approval to Yelongwadi Irrigation Project",
+      "issue_date": "2020-05-06",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2020-05-06"
@@ -175,6 +189,16 @@
     {
       "number": 3,
       "id": "MAHCABDEC_06052020-1_03",
+      "search_id": "cab:06052020-1_03",
+      "title_mr": "कोरोना: परराज्यात परतणाऱ्या मजुरांच्या वाहतूक व्यवस्थेचे नियोजन मंत्रिमंडळाने व्यक्त केले समाधान",
+      "title_en": "Corona: planning of transport arrangements for labourers returning to other states; Cabinet expresses satisfaction",
+      "issue_date": "2020-05-06",
+      "kind": "U",
+      "dept": "mahrev",
+      "depts": [
+        "mahhome"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2020-05-06"
@@ -219,6 +243,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_06052020-1_04",
+      "search_id": "cab:06052020-1_04",
+      "title_mr": "परराज्यात परतणाऱ्या मजुरांच्या वाहतूक व्यवस्थेचा मंत्रिमंडळाकडून आढावा",
+      "title_en": "Cabinet reviews transportation arrangements for labourers returning to other states",
+      "issue_date": "2020-05-06",
+      "kind": "U",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 27,
         "date": "2020-05-06"

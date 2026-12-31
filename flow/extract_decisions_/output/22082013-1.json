@@ -84,6 +84,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_22082013-1_01",
+      "search_id": "cab:22082013-1_01",
+      "title_mr": "उस्मानाबाद वगळता सर्व जिल्ह्यांमध्ये शंभर टक्के पाऊस",
+      "title_en": "Hundred percent rainfall in all districts except Osmanabad",
+      "issue_date": "2013-08-22",
+      "kind": "R",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 129,
         "date": "2013-08-22"
@@ -190,6 +197,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_22082013-1_02",
+      "search_id": "cab:22082013-1_02",
+      "title_mr": "मत्स्य अभियांत्रिकी पदविका अभ्यासक्रमास मान्यता",
+      "title_en": "Approval for Diploma course in Fisheries Engineering",
+      "issue_date": "2013-08-22",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 129,
         "date": "2013-08-22"
@@ -256,6 +270,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_22082013-1_03",
+      "search_id": "cab:22082013-1_03",
+      "title_mr": "चाकूर येथील पदव्युत्तर कृषि व्यवसाय व्यवस्थापन संस्थेच्या पदनिर्मितीस मान्यता",
+      "title_en": "Approval for creation of posts for Post Graduate Institute of Agri-Business Management at Chakur",
+      "issue_date": "2013-08-22",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 129,
         "date": "2013-08-22"
@@ -327,6 +348,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_22082013-1_04",
+      "search_id": "cab:22082013-1_04",
+      "title_mr": "जैविक उत्पादन युनिट उभारणीस अर्थसहाय्य देण्याचा निर्णय",
+      "title_en": "Decision to provide financial assistance for setting up biological production units",
+      "issue_date": "2013-08-22",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 129,
         "date": "2013-08-22"
@@ -386,6 +414,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_22082013-1_05",
+      "search_id": "cab:22082013-1_05",
+      "title_mr": "मनरेगासाठी स्वतंत्र सामाजिक अंकेक्षण संचालनालय",
+      "title_en": "Independent Social Audit Directorate for MGNREGA",
+      "issue_date": "2013-08-22",
+      "kind": "A",
+      "dept": "mahplan",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 129,
         "date": "2013-08-22"

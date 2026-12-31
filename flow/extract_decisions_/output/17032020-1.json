@@ -64,6 +64,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_17032020-1_01",
+      "search_id": "cab:17032020-1_01",
+      "title_mr": "अपार्टमेंट्स मालकांना अपिलाचा अधिकार",
+      "title_en": "Apartment owners get right of appeal",
+      "issue_date": "2020-03-17",
+      "kind": "A",
+      "dept": "mahhouse",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 23,
         "date": "2020-03-17"
@@ -127,6 +134,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_17032020-1_02",
+      "search_id": "cab:17032020-1_02",
+      "title_mr": "कल्याण डोंबिवली मनपा हद्दीतून वगळलेल्या १८ गावांची नगर परिषद",
+      "title_en": "Municipal council for 18 villages excluded from Kalyan Dombivli Municipal Corporation limits",
+      "issue_date": "2020-03-17",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 23,
         "date": "2020-03-17"
@@ -185,6 +199,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_17032020-1_03",
+      "search_id": "cab:17032020-1_03",
+      "title_mr": "महाराष्ट्र आंतरराष्ट्रीय शिक्षण मंडळ माध्यमिक व उच्च माध्यमिक शिक्षण मंडळात समाविष्ट",
+      "title_en": "Maharashtra International Education Board merged into Board of Secondary and Higher Secondary Education",
+      "issue_date": "2020-03-17",
+      "kind": "A",
+      "dept": "mahedu",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 23,
         "date": "2020-03-17"
@@ -238,6 +259,16 @@
     {
       "number": 4,
       "id": "MAHCABDEC_17032020-1_04",
+      "search_id": "cab:17032020-1_04",
+      "title_mr": "कोरोना संदर्भात मंत्रिमंडळ बैठकीत चर्चा शासकीय कार्यालये, सार्वजनिक वाहतूक बंद राहणार नाहीत अनावश्यक गर्दी, प्रवास टाळण्याचे मुख्यमंत्रयांचे आवाहन",
+      "title_en": "Discussion in cabinet meeting regarding Corona; government offices, public transport will not remain closed; Chief Minister's appeal to avoid unnecessary crowd and travel",
+      "issue_date": "2020-03-17",
+      "kind": "A",
+      "dept": "mahhea",
+      "depts": [
+        "mahrev"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 23,
         "date": "2020-03-17"

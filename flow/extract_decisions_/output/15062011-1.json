@@ -30,6 +30,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_15062011-1_01",
+      "search_id": "cab:15062011-1_01",
+      "title_mr": "मंत्रिमंडळ बैठकीतील निर्णय",
+      "title_en": "Cabinet meeting decisions",
+      "issue_date": "2011-06-15",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -71,6 +78,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_15062011-1_02",
+      "search_id": "cab:15062011-1_02",
+      "title_mr": "मानव विकास कार्यक्रमाची व्याप्ती वाढवून पहिल्या टप्प्यात १२५ तालुक्यात राबविणार",
+      "title_en": "Scope of Human Development Programme to be expanded and implemented in 125 talukas in the first phase",
+      "issue_date": "2011-06-15",
+      "kind": "A",
+      "dept": "mahplan",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -244,6 +258,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_15062011-1_03",
+      "search_id": "cab:15062011-1_03",
+      "title_mr": "नाशिक येथील औष्णिक वीजनिर्मिती संचाच्या सुधारीकरण व आधुनिकीकरणास मान्यता",
+      "title_en": "Approval for renovation and modernization of thermal power generation set at Nashik",
+      "issue_date": "2011-06-15",
+      "kind": "A",
+      "dept": "mahind",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -330,6 +351,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_15062011-1_04",
+      "search_id": "cab:15062011-1_04",
+      "title_mr": "राज्यातील ७ नगरपालिकांच्या यात्राकर अनुदानात वाढ करण्याचा निर्णय",
+      "title_en": "Decision to increase pilgrim tax grant for 7 municipal councils in the state",
+      "issue_date": "2011-06-15",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -499,6 +527,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_15062011-1_05",
+      "search_id": "cab:15062011-1_05",
+      "title_mr": "राज्यात आतापर्यंत २.१८ लाख हेक्टर क्षेत्रात पेरणी",
+      "title_en": "Sowing in 2.18 lakh hectare area so far in the state",
+      "issue_date": "2011-06-15",
+      "kind": "R",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null
@@ -573,6 +608,13 @@
     {
       "number": 6,
       "id": "MAHCABDEC_15062011-1_06",
+      "search_id": "cab:15062011-1_06",
+      "title_mr": "आतापर्यंत ४३ लाख मेट्रिक टन खत साठा मंजूर",
+      "title_en": "43 lakh metric tonnes of fertilizer stock sanctioned so far",
+      "issue_date": "2011-06-15",
+      "kind": "A",
+      "dept": "mahagri",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": null,
         "date": null

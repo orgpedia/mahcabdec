@@ -64,6 +64,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_06102015-1_01",
+      "search_id": "cab:06102015-1_01",
+      "title_mr": "मुंबई मेट्रो मार्ग सात आणि दोनच्या अंमलबजावणीस मंत्रिमंडळाची मान्यता",
+      "title_en": "Cabinet approval for implementation of Mumbai Metro Lines 7 and 2",
+      "issue_date": "2015-10-06",
+      "kind": "A",
+      "dept": "mahurb",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 50,
         "date": "2015-10-06"
@@ -201,6 +208,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_06102015-1_02",
+      "search_id": "cab:06102015-1_02",
+      "title_mr": "दाभोळ प्रकल्पाच्या पुनरूज्जीवनासाठी राज्य शासनाचे महत्त्वाचे निर्णय",
+      "title_en": "Important decisions of state government for revival of Dabhol project",
+      "issue_date": "2015-10-06",
+      "kind": "A",
+      "dept": "mahind",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 50,
         "date": "2015-10-06"
@@ -295,6 +309,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_06102015-1_03",
+      "search_id": "cab:06102015-1_03",
+      "title_mr": "आगामी ऊस गाळप हंगामासाठी अल्प मुदत कर्जासह थकहमी देणार",
+      "title_en": "Short-term loan along with default guarantee to be provided for upcoming sugarcane crushing season",
+      "issue_date": "2015-10-06",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 50,
         "date": "2015-10-06"
@@ -386,6 +407,16 @@
     {
       "number": 4,
       "id": "MAHCABDEC_06102015-1_04",
+      "search_id": "cab:06102015-1_04",
+      "title_mr": "राज्यात सरासरीच्या ६२ टक्के पाऊस, ५६ टक्के पाणीसाठा",
+      "title_en": "62 percent of average rainfall, 56 percent water storage in state",
+      "issue_date": "2015-10-06",
+      "kind": "R",
+      "dept": "mahagri",
+      "depts": [
+        "mahrev"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 50,
         "date": "2015-10-06"

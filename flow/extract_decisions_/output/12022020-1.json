@@ -70,6 +70,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_12022020-1_01",
+      "search_id": "cab:12022020-1_01",
+      "title_mr": "राज्य शासकीय कार्यालयांसाठी पाच दिवसांचा आठवडा",
+      "title_en": "Five-day week for state government offices",
+      "issue_date": "2020-02-12",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 15,
         "date": "2020-02-12"
@@ -164,6 +171,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_12022020-1_02",
+      "search_id": "cab:12022020-1_02",
+      "title_mr": "महाराष्ट्र राज्याचा हीरक महोत्सव होणार थाटात साजरा १ मे २०२० पासून राज्यात विविध कार्यक्रमांचे आयोजन",
+      "title_en": "Diamond Jubilee of Maharashtra State to be celebrated in grand style; various programmes organized across the state from 1 May 2020",
+      "issue_date": "2020-02-12",
+      "kind": "A",
+      "dept": "mahtour",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 15,
         "date": "2020-02-12"
@@ -222,6 +236,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_12022020-1_03",
+      "search_id": "cab:12022020-1_03",
+      "title_mr": "बालकांच्या कल्याणासाठी न्याय निधी",
+      "title_en": "Justice fund for child welfare",
+      "issue_date": "2020-02-12",
+      "kind": "A",
+      "dept": "mahwom",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 15,
         "date": "2020-02-12"
@@ -285,6 +306,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_12022020-1_04",
+      "search_id": "cab:12022020-1_04",
+      "title_mr": "इतर मागासवर्ग विभागाचे नाव आता बहुजन कल्याण विभाग करण्यास मान्यता",
+      "title_en": "Approval to rename the Other Backward Classes Department as Bahujan Kalyan Department now",
+      "issue_date": "2020-02-12",
+      "kind": "A",
+      "dept": "mahbah",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 15,
         "date": "2020-02-12"

@@ -64,6 +64,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_01032016-1_01",
+      "search_id": "cab:01032016-1_01",
+      "title_mr": "सामाजिक बहिष्कारापासून संरक्षणासाठी विधेयक",
+      "title_en": "Bill for protection from social boycott",
+      "issue_date": "2016-03-01",
+      "kind": "A",
+      "dept": "mahhome",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 70,
         "date": "2016-03-01"
@@ -129,6 +136,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_01032016-1_02",
+      "search_id": "cab:01032016-1_02",
+      "title_mr": "आयआयएम, एम्स, अभियांत्रिकी महाविद्यालयास नागपूरच्या मिहान प्रकल्पातील जमीन देण्यास मान्यता",
+      "title_en": "Approval to allot land in Nagpur's MIHAN project to IIM, AIIMS, Engineering College",
+      "issue_date": "2016-03-01",
+      "kind": "A",
+      "dept": "mahadmin",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 70,
         "date": "2016-03-01"
@@ -191,6 +205,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_01032016-1_03",
+      "search_id": "cab:01032016-1_03",
+      "title_mr": "रोहयोवरील हजेरी सहाय्यकांच्या वेतनश्रेणीत सुधारणा करण्यास मंत्रिमंडळाची मंजुरी",
+      "title_en": "Cabinet approval to revise pay scale of attendance assistants on EGS",
+      "issue_date": "2016-03-01",
+      "kind": "A",
+      "dept": "mahplan",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 70,
         "date": "2016-03-01"

@@ -74,6 +74,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_06092020-1_01",
+      "search_id": "cab:06092020-1_01",
+      "title_mr": "राज्याच्या कृषी पर्यटन धोरणास मान्यता",
+      "title_en": "Approval to state's agro-tourism policy",
+      "issue_date": "2020-09-06",
+      "kind": "A",
+      "dept": "mahtour",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 36,
         "date": "2020-09-06"
@@ -148,6 +155,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_06092020-1_02",
+      "search_id": "cab:06092020-1_02",
+      "title_mr": "उल्हासनगर महापालिकेला घनकचरा व्यवस्थापनासाठी जमीन",
+      "title_en": "Land to Ulhasnagar Municipal Corporation for solid waste management",
+      "issue_date": "2020-09-06",
+      "kind": "U",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 36,
         "date": "2020-09-06"
@@ -204,6 +218,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_06092020-1_03",
+      "search_id": "cab:06092020-1_03",
+      "title_mr": "शासकीय वैद्यकीय व दंत महाविद्यालयातील प्राध्यापकांची पदे लोकसेवा आयोगाऐवजी निवड मंडळामार्फत भरणार",
+      "title_en": "Posts of professors in government medical and dental colleges to be filled through selection board instead of Public Service Commission",
+      "issue_date": "2020-09-06",
+      "kind": "A",
+      "dept": "mahmed",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 36,
         "date": "2020-09-06"
@@ -264,6 +285,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_06092020-1_04",
+      "search_id": "cab:06092020-1_04",
+      "title_mr": "नागपूर विभागातून पूरग्रस्तांना वाढीव दराने तातडीने मदत",
+      "title_en": "Immediate assistance at enhanced rates to flood-affected people in Nagpur division",
+      "issue_date": "2020-09-06",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 36,
         "date": "2020-09-06"

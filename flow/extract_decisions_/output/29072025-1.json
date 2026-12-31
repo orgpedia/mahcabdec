@@ -100,6 +100,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_29072025-1_01",
+      "search_id": "cab:29072025-1_01",
+      "title_mr": "राज्यात 'मुख्यमंत्री समृद्ध पंचायतराज अभियान' राबविणार",
+      "title_en": "'Mukhyamantri Samruddha Panchayatraj Abhiyan' to be implemented in the state",
+      "issue_date": "2025-07-29",
+      "kind": "A",
+      "dept": "mahrural",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 30,
         "date": "2025-07-29"
@@ -245,6 +252,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_29072025-1_02",
+      "search_id": "cab:29072025-1_02",
+      "title_mr": "महिला बचत गटांच्या उत्पादनांसाठी १० जिल्ह्यांमध्ये 'उमेद मॉल” ग्रामीण महिलांच्या सबळीकरणासाठी महत्त्वाचे पाऊल, २०० कोटींचा निधी",
+      "title_en": "'Umed Mall' in 10 districts for products of women's self-help groups; important step for empowerment of rural women, fund of 200 crore",
+      "issue_date": "2025-07-29",
+      "kind": "A",
+      "dept": "mahrural",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 30,
         "date": "2025-07-29"
@@ -323,6 +337,13 @@
     {
       "number": 3,
       "id": "MAHCABDEC_29072025-1_03",
+      "search_id": "cab:29072025-1_03",
+      "title_mr": "शेलमालास रास्त भाव मिळण्यासाठी राष्ट्रीय नामांकित बाजारतळ स्थापन करणे सुलभ होणार *ई-नाम' योजनेच्या प्रभावी अंमलबाजवणीसाठी अधिनियमात सुधारणेस मान्यता",
+      "title_en": "Establishment of national designated markets to ensure fair price for farm produce will become easier; approval to amendment of the Act for effective implementation of 'e-NAM' scheme",
+      "issue_date": "2025-07-29",
+      "kind": "A",
+      "dept": "mahcoop",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 30,
         "date": "2025-07-29"
@@ -396,6 +417,13 @@
     {
       "number": 4,
       "id": "MAHCABDEC_29072025-1_04",
+      "search_id": "cab:29072025-1_04",
+      "title_mr": "महिला अत्याचाराची प्रकरणे निकाली काढण्यासाठी गोंदिया, रत्नागिरी, वाशिम येथे विशेष न्यायालये",
+      "title_en": "Special courts in Gondia, Ratnagiri, Washim to dispose of cases of atrocities against women",
+      "issue_date": "2025-07-29",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 30,
         "date": "2025-07-29"
@@ -461,6 +489,13 @@
     {
       "number": 5,
       "id": "MAHCABDEC_29072025-1_05",
+      "search_id": "cab:29072025-1_05",
+      "title_mr": "पिंपरी चिंचवड येथे जिल्हा व अतिरिक्त सत्र तसेच दिवाणी न्यायालयाची स्थापना",
+      "title_en": "Establishment of District and Additional Sessions as well as Civil Court at Pimpri Chinchwad",
+      "issue_date": "2025-07-29",
+      "kind": "A",
+      "dept": "mahlaw",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 30,
         "date": "2025-07-29"
@@ -520,6 +555,13 @@
     {
       "number": 6,
       "id": "MAHCABDEC_29072025-1_06",
+      "search_id": "cab:29072025-1_06",
+      "title_mr": "वर्धा जिल्ह्यातील 'बोर', 'धाम' सिचन प्रकल्पांच्या नुतनीकरणासाठी ४२८ कोटी ९६ लाख",
+      "title_en": "428 crore 96 lakh for renovation of 'Bor' and 'Dham' irrigation projects in Wardha district",
+      "issue_date": "2025-07-29",
+      "kind": "A",
+      "dept": "mahwater",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 30,
         "date": "2025-07-29"
@@ -615,6 +657,13 @@
     {
       "number": 7,
       "id": "MAHCABDEC_29072025-1_07",
+      "search_id": "cab:29072025-1_07",
+      "title_mr": "महाराष्ट्र आणि गोवा वकील परिषदेस अर्केडमीसाठी ठाण्यातील जमीन",
+      "title_en": "Land in Thane for academy of Bar Council of Maharashtra and Goa",
+      "issue_date": "2025-07-29",
+      "kind": "A",
+      "dept": "mahrev",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 30,
         "date": "2025-07-29"
@@ -670,6 +719,7 @@
     {
       "number": 8,
       "id": null,
+      "left_out": "only the PDF's index names it: no page",
       "meeting": {
         "number": 30,
         "date": "2025-07-29"

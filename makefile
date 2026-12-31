@@ -16,7 +16,7 @@ help_flow:
 	@echo '  make flow LIVE=1       the same, and asks Gemini one by one for what is missing (subjects, departments, English),'
 	@echo '                         up to $$1 a run (MAHCABDEC_BUDGET=); without it nothing is paid'
 	@echo '  make pull_made         what earlier runs made (GovDoc files, OCR answers), from the dataset'
-	@echo '  make push_made         the same, to the dataset, when it changed'
+	@echo '  make push_made         the same, and the decisions with their list, to the dataset, when it changed'
 	@echo '  make count | batch     subjects not in English yet: what Gemini would be sent (free) | sent (paid)'
 	@echo '  make review            Studio on the GovDoc files'
 

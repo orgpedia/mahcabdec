@@ -54,6 +54,13 @@
     {
       "number": 1,
       "id": "MAHCABDEC_16092015-1_01",
+      "search_id": "cab:16092015-1_01",
+      "title_mr": "सफाई कामगारांच्या नियुक्तीमध्ये वारसा पद्धत कायम ठेवण्याचा निर्णय",
+      "title_en": "Decision to continue hereditary succession system in appointment of sanitation workers",
+      "issue_date": "2015-09-16",
+      "kind": "A",
+      "dept": "mahsoc",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 47,
         "date": "2015-09-16"
@@ -115,6 +122,13 @@
     {
       "number": 2,
       "id": "MAHCABDEC_16092015-1_02",
+      "search_id": "cab:16092015-1_02",
+      "title_mr": "एमएसआरडीसी प्रकल्पांच्या तांत्रिक नियंत्रणासाठी",
+      "title_en": "For technical control of MSRDC projects",
+      "issue_date": "2015-09-16",
+      "kind": "A",
+      "dept": "mahpwd",
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 47,
         "date": "2015-09-16"
@@ -185,6 +199,16 @@
     {
       "number": 3,
       "id": "MAHCABDEC_16092015-1_03",
+      "search_id": "cab:16092015-1_03",
+      "title_mr": "राज्यात सरासरीच्या ५८ टक्के पाऊस, ४९ टक्के पाणीसाठा",
+      "title_en": "State records 58 percent of average rainfall, 49 percent water storage",
+      "issue_date": "2015-09-16",
+      "kind": "R",
+      "dept": "mahagri",
+      "depts": [
+        "mahrev"
+      ],
+      "landed_at": "2026-12-02T15:40:41Z",
       "meeting": {
         "number": 47,
         "date": "2015-09-16"
