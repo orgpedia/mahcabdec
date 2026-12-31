@@ -12,8 +12,8 @@ meeting, listing several decisions. We split each PDF into its decisions. **Inde
 
 | | |
 |---|---|
-| PDFs | 594, listed from January 2009 to November 2026 |
-| Decisions | 4,063, of which 4,034 have an id and a web page |
+| PDFs | 598, listed from January 2009 to December 2026 |
+| Decisions | 4,103, of which 4,072 have an id and a web page |
 | Language | Marathi; each decision's subject is also in English |
 | Text length | median about 1,000 characters, 90% under 2,400, longest about 16,000; 5.2 million in all |
 | Size | 26 MB of JSON |
@@ -106,7 +106,7 @@ An example, shortened:
 - **2009 to 2011 is the weakest part.** The text there is OCR, with misspelt words and some wrong digits, and most
   departments are a machine's (`department_inferred`). Some entries are news (rain, sowing) and not decisions. Do not hide them, but label them.
 - **69 decisions have no text** (the 29 without an id among them). Index them by subject only.
-- **`subject_en_corrected` (8)**: the English was put right against the decision's text; the Marathi keeps the print or its misreading.
+- **`subject_en_corrected`, `subject_corrected`**: the English, or the Marathi, was put right against the PDF. Without the second the Marathi may keep a misread digit.
 - **`subject_en_numbers_differ` (36)**: the numbers in the Marathi and the English differ. Usually the Marathi was misread.
 - **Digits are Devanagari** in the text (`२०२४`). Fold them to 0–9 for both the text and the query.
 - **Marathi joins endings to words** (`योजना`, `योजनेच्या`, `योजनेसाठी`), so plain whole-word matching misses most forms.
@@ -200,7 +200,7 @@ New PDFs come with each cabinet meeting, and a pipeline fix can change old files
 
 ## 8. Checks before you call it done
 
-- 4,034 rows with a page key, plus 29 without if you choose to index those (use `<record_key>#<number>` as their key).
+- 4,072 rows with a page key, plus 31 without if you choose to index those (use `<record_key>#<number>` as their key).
 - Every row has a title in both languages and a date from 2009 to 2026.
 - Every page key has a file `docs/<page key>.html` and `docs/t/<page key>.webp`.
 - These searches find `18072024-1_33`: `बळीराजा वीज सवलत`, `Baliraja electricity concession`.

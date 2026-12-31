@@ -38,7 +38,7 @@ Each decision:
 
 `subject_inferred`, `department_inferred`, `department_unsure` (Gemini's: `src/mahcabdec/fill.py`), `read_by_ocr`, `no_department`, `department_from_index`, `department_differs_from_index`, `not_in_index` (mostly news
 printed after the decisions), `index_only` and `text_not_found` (in the index, without text), `no_text`, `no_heading`,
-`long_subject`, `weak_index_match`, `subject_en_numbers_differ` (the English has not the same numbers in digits), `subject_en_corrected` (the English put right against the text: `src/mahcabdec/subjects_en.tsv`). On a file: `no_index`, `index_entries_without_text`, `no_decisions`,
+`long_subject`, `weak_index_match`, `subject_en_numbers_differ` (the English has not the same numbers in digits), `subject_corrected`, `subject_en_corrected` (the subject, its English put right against the PDF: `src/mahcabdec/subjects.tsv`). On a file: `no_index`, `index_entries_without_text`, `no_decisions`,
 `printed_twice` (the PDF has the same decisions twice, word for word: each is given once).
 
 ## Known limits

@@ -16,6 +16,7 @@ from mahcabdec import departments, facts, parts
 from mahcabdec.steps import COVER, file_items, record_key
 
 FORMAT = "mahcabdec-decisions/1"
+TITLE_ROW = re.compile(r"मंत्रिमंडळ निर्णय .*\(बैठक क्र")  # the cover's title, when its box touches the index's table
 
 
 def extract(file: GovFile, name: str) -> dict[str, Any]:
@@ -36,6 +37,7 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
 
   covers = [d for d in file.documents if d.doc_type == COVER]
   index = [dict(a.value) for d in covers for a in notes.get(d.id, []) if a.label == "mahcabdec:index_entry"]
+  index = [e for e in index if e.get("decision") or not TITLE_ROW.match(e["subject"])]
   numbers = record.get("Meetings") or []
   meetings = _meetings(items, numbers, record.get("Date"))
   entry_of = {e["decision"]: e for e in index if e.get("decision")}
@@ -59,8 +61,11 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
     _fill(x, filled.get((x["id"] or cover, " ".join((x["subject"] or "").split())), {}))
     mr = " ".join((x["subject"] or "").split())
     x["subject_en"] = english.get(mr)
-    if better := corrected().get(((x["id"] or "").removeprefix("MAHCABDEC_"), mr)):
-      x["subject_en"] = better
+    better = corrected().get(((x["id"] or "").removeprefix("MAHCABDEC_"), mr)) or {}
+    if better.get("subject_mr"):
+      _correct(x, better["subject_mr"])
+    if better.get("subject_en"):
+      x["subject_en"] = better["subject_en"]
       x["flags"].append("subject_en_corrected")
     elif x["subject_en"] and _numbers(x["subject"]) != _numbers(x["subject_en"]):
       x["flags"].append("subject_en_numbers_differ")
@@ -91,11 +96,22 @@ def extract(file: GovFile, name: str) -> dict[str, Any]:
 
 
 @cache
-def corrected() -> dict[tuple[str, str], str]:
-  """English subjects put right against the decision's text (subjects_en.tsv), by the page's key and the Marathi subject
-  each was written for: a key can move to another decision when its PDF is split again."""
-  with Path(__file__).with_name("subjects_en.tsv").open(encoding="utf-8", newline="") as f:
-    return {(r["key"], r["subject"]): r["subject_en"] for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)}
+def corrected() -> dict[tuple[str, str], dict[str, str]]:
+  """Subjects put right against the PDF (subjects.tsv: `subject_mr`, `subject_en`, any may be empty, and `heading`, what the
+  page's headings have wrong: "read>printed|read>printed"), by the page's
+  key and the Marathi subject each was written for: a key can move to another decision when its PDF is split again."""
+  with Path(__file__).with_name("subjects.tsv").open(encoding="utf-8", newline="") as f:
+    return {(r["key"], r["subject"]): r for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)}
+
+
+def _correct(d: dict[str, Any], subject: str) -> None:
+  """The heading as printed, and the facts read from it again: OCR takes १ for ९ in some headings."""
+  if subject != d["subject"]:
+    d["subject"] = subject
+    d["flags"].append("subject_corrected")
+  whole = "\n".join([subject, *(p.get("text") or p.get("heading") or "" for p in d["paragraphs"])])
+  d["amounts"] = [{"rupees": a.rupees, "text": a.text} for a in facts.amounts(whole)]
+  d["posts"], d["acts"] = facts.posts(whole), facts.acts(whole)
 
 
 def _fill(d: dict[str, Any], value: dict[str, Any]) -> None:

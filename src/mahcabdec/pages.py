@@ -29,7 +29,7 @@ import zstandard
 from PIL import Image
 
 from govdoc import GovFile
-from mahcabdec.extract import extract
+from mahcabdec.extract import corrected, extract
 from mahdept import pages as gr_pages
 from mahdept.pages.layout import Doc
 from mahdept.pages.make import TODAY, sitemap, words
@@ -276,6 +276,14 @@ def around(target: Path, changed: set[str], bare: set[str], names: set[str]) -> 
     f'<p><a href="{SEARCH}">महाशोध</a> · <a href="{LISTING}" rel=noopener>maharashtra.gov.in</a></p>').encode())
 
 
+def headings(main: str, wrong: str) -> str:
+  """The page's headings with what OCR misread put right ("read>printed|read>printed", subjects.tsv)."""
+  for pair in filter(None, wrong.split("|")):
+    read, printed = pair.split(">")
+    main = re.sub(r"<h2\b[^>]*>.*?</h2>", lambda m: m[0].replace(read, printed), main, flags=re.S)
+  return main
+
+
 def make_file(args: tuple[Path, Path, Optional[Path], str]) -> tuple[list[str], set[str], set[str], Counter[str]]:
   """The pages and the pictures of one PDF's decisions: their names, those whose text changed, those with hardly any, and
   what was done."""
@@ -293,6 +301,8 @@ def make_file(args: tuple[Path, Path, Optional[Path], str]) -> tuple[list[str], 
       continue
     name = d["id"].removeprefix("MAHCABDEC_")
     main, first = body(GovFile.model_validate_json(data), blocks[d["id"]], inks)
+    fixes = [r["heading"] for (k, _), r in corrected().items() if k == name and d["subject"] in (r["subject"], r["subject_mr"])]
+    main = headings(main, "|".join(fixes))
     names.append(name)
     n["pages"] += 1
     made, at = page(name, d, record, main, first, archive).encode(), target / f"{name}.html"
